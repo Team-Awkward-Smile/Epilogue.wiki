@@ -3,7 +3,7 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 
 # Characters 
 ## Player Character 
-(Note: Current Pictures are there for references only, real concept art will be added later for sprite artist's convenience.)
+(Note: Current Pictures are there for concept art references only, real concept art will be added later for sprite artist's convenience.)
 ![IMG_20230502_103120](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/196bae48-18eb-4fc9-b593-f2b71c9a57cb)
 
 ![Pale-Man-pans-labyrinth-photo-credit-David-Marti](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c0d508ac-1280-4309-9b6f-2b1a4bea1d43)
