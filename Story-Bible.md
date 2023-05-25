@@ -16,29 +16,29 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 
 
 
-Name: Hestmor 
+**Name:** Hestmor 
 
-Biological Name: Semi-Enyo 3, 4 Di-Organism Felis catus  
+**Biological Name:** Semi-Enyo 3, 4 Di-Organism Felis catus  
 
-Possibly Mutated from: A speicies of felines and humans, certain characteristics suggests that DNA's of Pirahanas and Goliath Tiger Fish may also be present.
+**Possibly Mutated from:** A speicies of felines (maybe sphinx cat or calico) and humans, certain characteristics suggests that DNA's of Pirahanas and Goliath Tiger Fish may also be present.
 
-Gender: Unknown 
+**Gender:** Unknown (Possibly female) 
 
-Age: 12 years
+**Age:** 12 years
 
-DOB: August 8 2139  
+**DOB:** August 8 2139  
 
-Height: 7 ft 5 inches (226.06 cm)
+**Height:** 7 ft 5 inches (226.06 cm)
 
-Weight: 158.757 Kilograms (350 lbs)
+**Weight:** 158.757 Kilograms (350 lbs)
 
-Creature Type: Mutated/Altered Humanoid-Cat, Flesh Eating Monster
+**Creature Type:** Mutated/Altered Humanoid-Cat, Flesh Eating Monster
 
-Voice Type: Grunts/Rasps (Normal). Roars (Angry). Hissing (When stalking a prey.) (Note: How all these voice types may sound like, are yet to be determined.)
+**Voice Type:** Grunts/Rasps (Normal). Roars (Angry). Hissing (When stalking a prey.) (Note: How all these voice types may sound like, are yet to be determined.)
 
-Eating Habits: Strictly Carnivore
+**Eating Habits:** Strictly Carnivore
 
-Description: Hestmor is a creature with a somewhat cat like face, that is skinny to the core and possess not a single strand of hair. She is completely skinny, and spends most of her time in her large blood vein nest eating whatever passes by and gets stuck in them. She appears tall by human standards, and possess sharp claws and strong arms that can pierce the body of its target in one go. It also possess suprisingly athelectic legs, and have a femur bone in the legs that 1.75x times bigger than a normal human being. 
+**Description:** Hestmor is a creature with a somewhat cat like face, that is skinny to the core and possess not a single strand of hair. She is completely skinny, and spends most of her time in her large blood vein nest eating whatever passes by and gets stuck in them. She appears tall by human standards, and possess sharp claws and strong arms that can pierce the body of its target in one go. It also possess suprisingly athelectic legs, and have a femur bone in the legs that 1.75x times bigger than a normal human being. 
 
 ### Appearance
 #### Front End
