@@ -1,5 +1,5 @@
 # Synopsis
-Set in the far future, where humanity has perished, and now new breed of creatures roam this world anew, the game follows the protagonist our monster protagonist, who lives deep underground, in his nest of veins, blood, and flesh. He is happy chewing down on creatures -- innocents or otherwise -- that roam down there. However, one day (that is the start of the game), he starts hearing a mysterious song, sung by a melodious and mysterious voice. The entire game is him journeying out of his cave, and into the equally crazy and maddening world to fight through and reach the singing voice. 
+Set in the far future, where humanity has perished, and now new breed of creatures roam this world anew, the game follows our monster protagonist, who lives deep underground, in its nest of veins, blood, and flesh. It is happy chewing down on creatures -- innocents or otherwise -- that roam down there. However, one day (that is the start of the game), it starts hearing a mysterious song, sung by a melodious echoing voice. The entire game is just the creature journeying out of its cave, and into the equally crazy and maddening world to fight through and reach the singing voice. 
 
 # Characters 
 ## Player Character 
