@@ -6,6 +6,11 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 (Note: Current Pictures are there for concept art references only, real concept art will be added later for sprite artist's convenience.)
 ![IMG_20230502_103120](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/196bae48-18eb-4fc9-b593-f2b71c9a57cb)
 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/42fd5a66-bca9-4a88-ac0a-e7f977654ad0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/843b3b44-43c6-40aa-a8b9-0b0997d0eb6d)
+
+
 ![Pale-Man-pans-labyrinth-photo-credit-David-Marti](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c0d508ac-1280-4309-9b6f-2b1a4bea1d43)
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e7cf2c6-429c-4e72-bfdf-b341ef655d98)
@@ -38,7 +43,7 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 
 **Eating Habits:** Strictly Carnivore
 
-**Description:** Hestmor is a creature with a somewhat cat like face, that is skinny to the core and possess not a single strand of hair. She is completely skinny, and spends most of her time in her large blood vein nest eating whatever passes by and gets stuck in them. She appears tall by human standards, and possess sharp claws and strong arms that can pierce the body of its target in one go. It also possess suprisingly athelectic legs, and have a femur bone in the legs that 1.75x times bigger than a normal human being. 
+**Description:** Hestmor is a creature with a somewhat cat like face, that is skinny to the core and possess not a single strand of hair. She is completely skinny, and spends most of her time in her large blood vein nest eating whatever passes by and gets stuck in them. She appears tall by human standards, and possess sharp claws and strong arms that can pierce the body of its target in one go. It also possess suprisingly athelectic legs, and have a femur bone in the legs that 1.75x times bigger than a normal human being. It is also capable on walking on all four.  
 
 ### Appearance
 #### Front End
