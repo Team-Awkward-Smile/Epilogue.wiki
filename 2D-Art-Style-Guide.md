@@ -18,5 +18,5 @@ Animated characters sprites (a.k.a. most of them, most likely) need to be export
 ### Background Sprites
 Backgrounds can be exported as either JPG or PNG. If no transparency is needed, consider using JPG to reduce the final size. Background should always be split so that each layer is it's own image. To allow for parallax and make it easier to position them in a scene, having separate layers is preferable
 
-### Object Sprites???
+### Object Sprites
 If the object is static, just export it as a PNG. Otherwise, follow the same rules as Character Sprites
