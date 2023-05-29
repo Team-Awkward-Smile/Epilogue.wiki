@@ -87,6 +87,59 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 * Feeding: They are purely carnivorous and lack the digestive system or juices to directly break down nutrients from raw substances. 
 * Hydration: They drink and rip apart blood from other creatures, which also include diluted form of water in them. Their favorite form of eating are these bug like creatures that we see in the very beginning of this game eating, who are basically jelly like creatures with 95% water and 5% blood. Still, with no proper access to proper water means that the creatures of Hestomor's species lives a brief life. 
 * Digestion: Digestion is very much human like, outside of the capabilities of digesting raw nutrients. It also don't posses a kidney, but a pseudo-kidney, that destroys itself every 5 days of toxic waste filtration. After which, the creature has to wait for upto two to three days for a new pseudo-kidney to regenerate, to allow proper feeding.
+* Reproduction: Normal, human-esque reproduction. Though mating calls and rituals are carried out before that.
 * Toxic Waste Disposal: Poop. For the creature is very human/cat based. However, since the digestive system of this creature can almost be considered "very fucked", sometimes undigested organs like blood vessels and brain tissues will also be pooped out undigested.
 * Thought Processes: Hestmor is of a species that is extremely introverted, and while face no danger from light due to any physical weakness, they prefer darkness and isolation. They are also aggressive in nature when provoked, however, they are capable of showing sadness for a dear dead one or excitement for little things.     
+
+
+## Non-Player Characters
+### Yuna
+![thumb-1920-781291](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/53e59faa-3581-471e-8828-c652d8ddc41a)
+
+![images](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e28ea24-f9c1-4438-98e7-2b6fbd467e23)
+
+![noair3eaaaaa](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7afbeb26-3a0e-4ab2-8889-45ba32d22638)
+
+**Full Name:** Yuna (last name unknown)
+**Role:** Supporting Character (appears at the end)
+**Gender:** Female
+**Age:** 6 years 
+**DOB:** August 8, 2145
+**Race:** Japanese-European
+**Skin:** White 
+**Father:** Unknown (deceased)
+**Mother:** Unknwon (deceased)
+**Height:** 3ft 7 inches (115 cm)
+**Weight:** 15 kilograms (33 lbs)
+**Shoe/Feet Size:** Toddler 9 (US shoe parameters)/25(EU shoe parameters)
+**Eyebrow Shape:** flat
+**Eye Color:** black with white circles
+**Haircut:** Long ragged hair (somewhat like the girl from Angel's Egg; first image in the references)
+**Hair Color:** Faint Grey (bordering on white)
+**Special Characteristics:** The pod she lives in allows is able to gauge the tune that her body wishes to sings, and is able to catch that tune that she cannot take out from her mouth from her electric veins, and broadcast it all over the place.
+
+#### Appearances and animation nuances 
+##### Animation
+She is just a somewhat static sprite (there is animation of her chest rising and falling to indicate that she is breathing, and the pod, whose characteristics would be described later, also do the old computer jittery mosaic animation in one of its screens) that appears in the cutscene at the end, at the beach where it is also revealed that the planet was earth all along. 
+The cutscene happens from two perspectives:
+* From top down to show her full face and breathing.
+* From sideways, where our main character is standing. 
+
+##### Appearance
+* She is short heighted and heavily malnourished. 
+* A metallic oxygen mask, that shows some signs of rust, is attached to her, so there is some signs of sickly spots on her face due to rust. 
+* She is wearing one sickly drab of a cloth and nothing else. That cloth has tears around the edges of her arm side. 
+![Grave+of+the+Fireflies](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a548eff8-be0f-4c57-9292-a1d559de4b58)
+
+* Her hair is almost grey, bordering on white, though at a few strands, and right around the middle of her head, you can make out black hair, suggesting that grey hair is not her nautral hair color. 
+* Though we don't possibly see them, would still require this part in case the oxygen mask at the end is provided some transparency, her lips are chapped and pale from starvation. 
+* She has a small sack locket strapped to her neck, certain ropey edges of said sack, gives her slight scars near neck side.
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ec5af383-9354-49c7-bbbb-2e2a1545162b)
+
+
+* Her nails are unsually long for a child of her age, and are broken unevenly.
+* Mostly, she is very sickly and pale, and further details, including her pod appearance, can be discussed or written later. 
+ 
+##### Backstory (Brief)
+ From what we can make out of her story from the additional rooms unlocked in new game+, she is one of the few remaining human beings on earth, as according to documents, by a wide estimation, only 50,000 of humans survive in the entire planet. At some point, she was part of a ship carrying 23 humans that sank, and was the only one whose pod wasn't eaten up by any other creature that now dominate this planet. Her song, that she is singing, is somewhat comforting to Hestmor, which was the entire reason that it tracked her down during the entire game. The game ends on Hestmor standing near her pod, listening to the full version of her song as the camera zooms back to reveal the broken and rusted head of statue of liberty fallen on the ground, while some of the other pieces of the statues are fallen broken here and there, while the bottom part of it is presumably lost to sea, or some other shore. As the new game + info suggests, that at some point statue of liberty broke during a violent war, which is partially responsible for humanity being almost reduced to a limited few, and the increase of habitation and rapid takeovers but mutated creatures.   
 
