@@ -7,7 +7,13 @@ Some of the artistic inspiration and imagery is also inspired from the 1998 poin
 ## Sprite Parameter
 [TO BE FILLED]
 
-## Guidelines to Exporting Files 
+## Guidelines to Exporting 2D Sprites To Godot 
+
+### Character Sprites 
 [TO BE FILLED BY VITOR]
 
-  
+### Background Sprites
+[TO BE FILLED BY VITOR]
+
+### Object Sprites???
+[TO BE FILLED BY VITOR]  
