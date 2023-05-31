@@ -101,21 +101,37 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 ![noair3eaaaaa](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7afbeb26-3a0e-4ab2-8889-45ba32d22638)
 
 **Full Name:** Yuna (last name unknown)
+
 **Role:** Supporting Character (appears at the end)
+
 **Gender:** Female
+
 **Age:** 6 years 
+
 **DOB:** August 8, 2145
+
 **Race:** Japanese-European
+
 **Skin:** White 
+
 **Father:** Unknown (deceased)
+
 **Mother:** Unknwon (deceased)
+
 **Height:** 3ft 7 inches (115 cm)
+
 **Weight:** 15 kilograms (33 lbs)
+
 **Shoe/Feet Size:** Toddler 9 (US shoe parameters)/25(EU shoe parameters)
+
 **Eyebrow Shape:** flat
+
 **Eye Color:** black with white circles
+
 **Haircut:** Long ragged hair (somewhat like the girl from Angel's Egg; first image in the references)
+
 **Hair Color:** Faint Grey (bordering on white)
+
 **Special Characteristics:** The pod she lives in allows is able to gauge the tune that her body wishes to sings, and is able to catch that tune that she cannot take out from her mouth from her electric veins, and broadcast it all over the place.
 
 #### Appearances and animation nuances 
