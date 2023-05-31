@@ -159,3 +159,81 @@ The cutscene happens from two perspectives:
 ##### Backstory (Brief)
  From what we can make out of her story from the additional rooms unlocked in new game+, she is one of the few remaining human beings on earth, as according to documents, by a wide estimation, only 50,000 of humans survive in the entire planet. At some point, she was part of a ship carrying 23 humans that sank, and was the only one whose pod wasn't eaten up by any other creature that now dominate this planet. Her song, that she is singing, is somewhat comforting to Hestmor, which was the entire reason that it tracked her down during the entire game. The game ends on Hestmor standing near her pod, listening to the full version of her song as the camera zooms back to reveal the broken and rusted head of statue of liberty fallen on the ground, while some of the other pieces of the statues are fallen broken here and there, while the bottom part of it is presumably lost to sea, or some other shore. As the new game + info suggests, that at some point statue of liberty broke during a violent war, which is partially responsible for humanity being almost reduced to a limited few, and the increase of habitation and rapid takeovers but mutated creatures.   
 
+
+### Patches 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/780caa8b-ea18-4027-a86a-45e85c8c2205)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a35eb003-9640-4fb3-b200-0883797a0400)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6b566a0f-18d2-4458-bbb5-2fdc5db92c19)
+
+* Note: Character only appears in unlocked bonus level in new game plus. 
+
+**Full Name:** Patches
+
+**Biological Name:** Semi-Enyo 3, 4 Di-Organism Felis catus (same species as Hestmor)  
+
+**Possibly Mutated from:** A speicies of felines (maybe sphinx cat or calico) and humans, certain characteristics suggests that DNA's of Pirahanas and Goliath Tiger Fish may also be present.
+
+**Gender:** Male 
+
+**Age:** 15 years
+
+**DOB:** July 6 2136  
+
+**Height:** 6 ft 5 inches (195.58 cm)
+
+**Weight:** 101.757 Kilograms (224.2 lbs)
+
+**Creature Type:** Mutated/Altered Humanoid-Cat, Flesh Eating Monster
+
+**Voice Type:** Mocking/Scheming Laughter. Weaking and pathetic moaning. (Note: How all these voice types may sound like, are yet to be determined.)
+
+**Eating Habits:** Strictly Carnivore
+
+**Special Interest:** Skinning dead humans buried around the bonus area and patching them to his skin. 
+
+**Description:** He too is of Hestmor's species, however, he is much on the crazier side. He loves collecting dead bodies of humans that may float around by creatures to eat, and skin them to wear it all. Only a little bit of his real face can be seen from the human skins he wear, and it is around the lip parts of his worn skins, where his real mouth can be made out. The mask he wears on his head, though incomplete and torn somewhat on the bottom side, resembles the patches we have grown to love from FromSoft's games. 
+
+#### Appearance
+##### Front-End
+* It's all human FACES. Except for the part around his lips where there face skin is a little torn apart, and hence, one can make out his mouth that is some what like Hestmor.
+
+* The eyes that one can make from the face mask, are of different color as Hestmor though. Could be further expanded upon later.
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e3ce821a-9e1e-4308-aeea-721537db8cec)
+
+##### Back-End
+* IT'S ALL HUMAN FACES. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/afeba30f-ed85-43f0-8e6b-0486c4bca21d)
+
+* Unlike Hestmor, his Calcaneal tendon is fine.
+
+### Creature Behavior and Animations
+
+* Patches is the only character that, for now as planned, cannot be harmed by the player directly in a boss fight. He only appears in new game plus, where a few areas that were previously locked for different reasons are opened. Most of them are just single rooms with evidences that suggest what happened to the earth (as it gives more context to the plot twist of the first playthrough), the encounter with patches is something that will lead one of two or three bonus stages (depending on how much we can plan).  
+* He appears in three sets of cutscene. 
+  * First one, where he promises the main character (without speaking, so gestures and other stuff would need to be thought upon the script) that there is a sound coming from the edge of a cliff. The player can either leave that room (which would not land them on bonus level) or go to the edge, where patches will then kick them down.
+  * Second is during the middle of the bonus stage, where we see patches skin a human face, and is holding it in his hand and dancing joyously. As soon as the player character enters, patches drops the skin, and runs away in fear. 
+  * The third, and last set of cutscene, is Hestmor cornering him on a similar looking cliff (maybe an inverse of the cliff we see earlier), and slowly walking towards him in anger. Patches backs away and falls down from the cliff and we see his body get impaled by a sharp rock.  
+
+### Lore And Stuff
+
+Patches belong to the same species as Hestmor, and so have lived a very similar life. At some point, he grew obsessed with wrapping human faces around his skin, and so he became obsessed to the point that he even killed his brother and sisters, when they tried to eat one of the human skins for food. He is know to lure monsters alike into the pit, so he could throw them down to the spider pit, where spider mother (the boss of said bonus level), can devour them. In response to his loyalty, spider mother shares with his whatever human corpses she could find, just so he can keep his obssession alive. Some say, though spider mother is giant in size, she too fears patches turning on her someday.   
+
+### Biological Specifications 
+
+(Note: inner workings, not much affect on design, but still ideas can come out of this, and otherwise it is just cool specifications to be added to lore documents. Also, most of this is just copy paste of Hestmor.)
+* Breathing: Just like a human or cat, it is capable of  breathing from both its mouth and nose. Since patches wear human skins though, he has to take longer gushes of winds, and so his lungs expand at more of a rapid speed than Hestmor.   
+* Feeding: They are purely carnivorous and lack the digestive system or juices to directly break down nutrients from raw substances. 
+* Hydration: They drink and rip apart blood from other creatures, which also include diluted form of water in them. Their favorite form of eating are these bug like creatures that we see in the very beginning of this game eating, who are basically jelly like creatures with 95% water and 5% blood. Still, with no proper access to proper water means that the creatures of the species lives a brief life. However, in case of patches, since he have skinned and eaten a lot of humans, he have had access to plenty of stuff that they carry with them, like water bottles and water pouches. Such grants, including spider mother forming a water pit in her hole, allows patches to drink better water than most his peers, without venturing much outside. 
+* Digestion: Digestion is very much human like, outside of the capabilities of digesting raw nutrients. It also don't posses a kidney, but a pseudo-kidney, that destroys itself every 5 days of toxic waste filtration. After which, the creature has to wait for upto two to three days for a new pseudo-kidney to regenerate, to allow proper feeding. Patches has it better because of better water.
+* Reproduction: WHO THE FUCK WOULD REPRODUCE WITH PATCHES.
+* Toxic Waste Disposal: Poop. For the creature is very human/cat based. However, since the digestive system of this creature can almost be considered "very fucked", sometimes undigested organs like blood vessels and brain tissues will also be pooped out undigested. However, in case of patches, the digestion is much smoother, though he still poops out undigested vessels or nerves from time to time.
+* Thought Processes: Motherfucker is crazy, cowardly, and just very much obsessed with human faces.     
+
+ 
+
+
+
+
