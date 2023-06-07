@@ -1,8 +1,9 @@
 # Synopsis
 Set in the far future, where humanity has perished, and now new breed of creatures roam this world anew, the game follows our monster protagonist, who lives deep underground, in its nest of veins, blood, and flesh. It is happy chewing down on creatures -- innocents or otherwise -- that roam down there. However, one day (that is the start of the game), it starts hearing a mysterious song, sung by a melodious echoing voice. The entire game is just the creature journeying out of its cave, and into the equally crazy and maddening world to fight through and reach the singing voice. 
 
-#Stage Overviews
-(First Note: Currently, due to sloth-like progress in writing world building and any plot outline, I am just listing down the stages.)
+# Stage Overviews
+
+(Note: Currently, due to sloth-like progress in writing world building and any plot outline, I am just listing down the stages.)
 
 * **Stage 1** - Hestmor's Nest
 * **Stage 2** - Lake Of Va' kua-Eunch
