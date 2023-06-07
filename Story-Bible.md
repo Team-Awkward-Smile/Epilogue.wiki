@@ -1,7 +1,9 @@
 # Synopsis
 Set in the far future, where humanity has perished, and now new breed of creatures roam this world anew, the game follows our monster protagonist, who lives deep underground, in its nest of veins, blood, and flesh. It is happy chewing down on creatures -- innocents or otherwise -- that roam down there. However, one day (that is the start of the game), it starts hearing a mysterious song, sung by a melodious echoing voice. The entire game is just the creature journeying out of its cave, and into the equally crazy and maddening world to fight through and reach the singing voice. 
 
-# Stage Overviews
+# Stages
+
+## Stage Overviews 
 
 (Note: Currently, due to sloth-like progress in writing world building and any plot outline, I am just listing down the stages.)
 
@@ -20,6 +22,12 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 * **Stage 11** - Zagara's Temple Part 1 - The Old Testament
 * **Stage 12** - Zagara's Temple Part 2 - The New Testament
 * **Cutscene Only** - Beach
+
+### Elevation Graph Of Stages On The Basis Of How Underground They Are To The Final Destination
+
+![IMG_20230607_160601](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/08d5a015-ce90-4c29-b3fa-ef6b5ef20294)
+
+
 
 # Characters 
 ## Player Character 
