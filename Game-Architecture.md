@@ -25,9 +25,6 @@ Manages the actor's available attacks, such as which animation to use, damage ca
 ## Glory Kill
 Used by enemies to allow the player to perform Glory Kills on them. Listens to the Health component, and stuns the actor for a period of time whenever the health drops below a certain threshold (10% by default).
 
-## State
-Manages the current state of the actor. Most other Nodes will need to have access to this one, so that an action can only be performed if the current state allows it (so no moving while jumping, or shooting while dead, for example).
-
 ## Base Level
 Used as the root Node for every level. Responsible for spawning the player at the correct checkpoint, instantiating the UI, as well as anything else that's shared by all levels.
 
