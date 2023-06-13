@@ -22,6 +22,9 @@ Used by the player character to listen to player inputs and start an attack. Res
 ## Attack
 Manages the actor's available attacks, such as which animation to use, damage caused, damage type, etc.
 
+## State Machine
+A Node to control the current state of the actor. A base script will define the overall behavior, and child Nodes will implement each state independently. A State Machine allow us to write simpler code to control which actions can and cannot be performed by the actor (for example, walking while jumping, or shooting while dead).
+
 ## Glory Kill
 Used by enemies to allow the player to perform Glory Kills on them. Listens to the Health component, and stuns the actor for a period of time whenever the health drops below a certain threshold (10% by default).
 
