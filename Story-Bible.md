@@ -117,11 +117,30 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 
 ### Creature Behavior and Animations
 
-[TO BE ADDED LATER.]
+* (Possible animation/sound pitch) If a Tupois is nearby, then it will growl. 
+* Walking slowly. 
+* Running. 
+* Walking slowly with individual guns. 
+* Running with individual guns. 
+* Glory killing every individual enemies. This includes:
+  * Lunging its claws deep into the enemy's skins, then...
+  * Tearing their body apart
+  * Then taking out the gun from their body 
+* Swiping Attack. 
+* Eating a Tupois. 
+* Whenever Yuna's Humming is nearby, it will get more relaxed, including its shoulder relaxing. 
 
 ### Lore And Stuff
 
-[To Be Written Later.]
+Hestmor was born to a set of its kind, and was the fourth sibling in the twins of thirteen. Upon giving birth to Hestmor and her twelve twins, it is said that Hestmor's mother ate eleven of the thirteen children, when food became scarce, and the children already started to bite their own arm, trying to eat their own self. She and her brother, managed to escape their mother alive, and for a brief period of time, Hestmor was even pregnant with her twin's child, but that only resulted in a miscarriage, and when in their isolating world, food became short again, the siblings-turned-lovers tried to kill each other. In that scuffle, hestmor's leg was bitten of terribly by her brother, which resulted in her Calcaneal Tendon bursting open, and ever since then, it hasn't healed. So everytime she walks or runs, that leg of her gives her terrible pains that by now, she has gotten used to. 
+It is said that during that scuffle, Hestmor managed to kill her brother, ate her insides, and even used his entire skin to survive during a three year period of winter, which humans dubbed it as, "One Thousand Sun-less Days". During this period of time, she learned hunting on her own, and tried even procreating with other creatures of her kind, but every mating call resulted in some sort of power scuffle, which always resulted in Hestmor killing the mate that she desperately seek. During said matings, she gave birth four more times: three resulted in miscarriages, and the one that survived, died under an year due to contracted illnesses, which resulted in the baby going blind in the first half of the year, and barely moving for the rest half before succumbing to his illnesses. 
+Hestmor also contracted said illness during the period of time that her baby had it, but she became well under one week, and unknown to her, this resulted in her not obeying the mind controlled parasites of both forms of Zagara - The Old Testament And The New. 
+Since then, Hestmor had never answered any mating calls, and killed and ate any of her kind that attempted at it. Her kind usually makes Nest from other creatures or any raw materials that they could find, but Hestmor's Nest, is comprised of the arteries, pancreas, and intestines of all the mating lovers she has killed over the years. Surprisingly, it has led to a sturdier Nest than she could've hoped for, as during the rise of Zagara, most creatures of her kind were killed in the genocide dubbed by the priests of Old Testament as, "Kura-Fa Seigara Moblique" or to translate, "The Reckoning Of The Godly One", and the priests of New Testament dubbed it as, "Ginofra Hikabamana Seigara Moblique - Un Harema Zagara" or to translate, "The Rise Of The One With The Flesh - The Towering Lord Zagara". 
+This genocide was partially led by the reasons that Hestmor is clear of the brainwash that Zagara can inflict at will - that illness. The illness, dubbed by the priests of old as "Um-fahtri" or "Skin-Blindess", and by priests of new as "Ja-Fahtri" or "Devil's -Blindness" was a common one among Hestmor's kind. It is said that for a good twenty years after the fall of Statue Of Liberty and the spread of toxic cells named "Helios", Hestmor's kind was capable of curing or even overcoming said illness when they contracted them. For when they first started to mutate, multiply, and reproduce themselves to a new creature, they were able to still find cures and showed themselves to be more intelligent than most mutated creatures. Some, were even said to know human languages like Parsi, Portuguese, Russian, and of course, English. 
+However, resulting conflicts between the surviving human factions, and factions between Hestmor's kind as well, everything perished, and the creature losts any intelligence or self of being that they possesed at the beginning of their life cycle, and subsequent creature generations isolated themselves, and even resorted to cannibalism and incest to ensure their survival. 
+Still, said illness contains the pathogen that surviving humans have dubbed, "Theodorexa-5", or "Pangama (Pronounced as: Pun-gah-maa)". This pathogen is the total anti-thesis of the pathogen used by Zagara, called "Anngakatam-12", or "Zagara's Fruit", which is emitted exclusively by said creature of Zagara, who merged with a particularly strong mutation of Helios, that was itself mutated out of its contact with Uranium dioxide (UO2(NO3)2 · 6 H2O → UO3 + 2 NO2 + ½ O2 + 6 H2O (g) ), carcasses of stranded whales and dolphins, carcasses of over 1,200 dead land animals and insects, and sea weeds, near a nuclear blast point. (More on backstories of Zagara)
+For creatures under Zagara's Fruit controls, they find it not only ecstatic and hypnotic, but also soothing to their blood and skin. In reality, said pathogen is increasing their rate of breathing and making them more aggressive, as the parasite born out of Zagara's Fruit, called Migantuna, chops over their brain, little by little as they go dead, and then return to both Testaments of Zagara and feed them said blood and flesh.
+Theodorexa-5 though, is not only toxic for Migantuna, but also helps build an anti-body inside the creature, making them immune to Migantuna and Zagara's Fruit. Sensing that, Zagara had ordered the annhilation of Hestmor's Kind, but few like her, survived on their own anyway.     
 
 ### Biological Specifications 
 
