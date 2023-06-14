@@ -47,6 +47,21 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b15b918e-3b3b-46ba-a959-0d74aa54abf6)
 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b34d2017-dd0c-4541-98cd-756f17af90d3)
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/590ee072-5993-4a5c-9542-5df027c513be)
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/106a4027-4d2e-49bb-8584-2dc11417145a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5be39074-efef-4a32-a7a3-cc15765b4519)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bb632f20-5454-4760-a1a0-7d21d0c70b6c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d271924d-e5af-4efd-9516-7009b7c40a49)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/35919ec9-70bd-448d-b105-677b370c1303)
 
 
 **Name:** Hestmor 
