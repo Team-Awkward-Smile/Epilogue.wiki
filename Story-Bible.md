@@ -129,6 +129,8 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 * Swiping Attack. 
 * Eating a Tupois. 
 * Whenever Yuna's Humming is nearby, it will get more relaxed, including its shoulder relaxing. 
+* Hestmor grabbing onto a ledge.
+* Hestmor climbing a ledge.
 
 ### Lore And Stuff
 
