@@ -1,6 +1,7 @@
 # Stage 1 - Hestmor's Nest 
 
 ## Stage 1 - Part 1 - Room 1
+The first room, just comprises of Hestmor's Nest, as it is. It is mostly a walking and melee room, as Hestmor doesn't get the very first weapon until the second room. The details of the actual "Hestmor's Nest" is provided below. 
 
 ### Stage 1 - Part 1 - Room 1 - Objects
 
@@ -34,7 +35,15 @@ Hestmor's nest is made out of fleshy substances, and so, they would eventually s
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/acfe7391-5054-4014-8cfc-a194ec719f36)
  
+#### Stage 1 - Part 1 - Room 1 - Object 2: The Dead Bodies 
 
+##### Dead Body Number 1: Hestmor's Kind
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/29fdb078-a84d-4067-a7de-833baf7c4af2)
+
+Certain dead bodies of hestmor's kind can be observered rotting around in her nest. They are basically her type of sprite, but are torn apart and thrown aside all over the place, their order doesn't matter. Guts and inner organs like hearts and lungs can be seen spilled out all over the place, and we can even make out half eaten arms and legs. 
+
+##### Dead Body Number 2: Tupois
+Details about Tupois are given in the bestiary in the story bible. However, this is how it goes with the backgrounds. In the backgrounds, you can make out certain "squeezed-out" sprites of Tupois that are lying all over the place.   
 
 
 
