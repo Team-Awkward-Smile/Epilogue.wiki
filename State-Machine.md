@@ -2,16 +2,23 @@ The State Machine of Hestmor currently looks like this:
 
 ``` mermaid
 graph TD;
-    A[Idle] --> B[Walk / Run]
+    A[Idle] --> B[Walk]
+    A[Idle] --> J[Run]
     A[Idle] --> C[Crouch]
     A[Idle] --> D[Jump]
     A[Idle] --> E[Fall]
     A[Idle] --> I[Melee Attack]
-    B[Walk / Run] --> C[Crouch]
-    B[Walk / Run] --> F[Slide]
-    B[Walk / Run] --> D[Jump]
-    B[Walk / Run] --> E[Fall]
-    B[Walk / Run] --> I[Melee Attack]
+    B[Walk] --> C[Crouch]
+    B[Walk] --> D[Jump]
+    B[Walk] --> E[Fall]
+    B[Walk] --> I[Melee Attack]
+    B[Walk] --> J[Run]
+    J[Run] --> F[Slide]
+    J[Run] --> D[Jump]
+    J[Run] --> E[Fall]
+    J[Run] --> A[Idle]
+    J[Run] --> B[Walk]
+    J[Run] --> I[Melee Attack]
     C[Crouch] --> A[Idle]
     D[Jump] --> A[Idle]
     D[Jump] --> E[Fall]
@@ -29,18 +36,27 @@ Here's a more in-depth explanation of each State:
 
 ## Idle
 The main state. Will trigger the Idle animation on enter. Can transition to the following states:
-- **Walk / Run**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state)
+- **Walk**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state). The Toggle Walk key must be held down, or the joystick's value must be lower than half of it's full value
+- **Run**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state). The Toggle Walk key must not be held down, or the joystick's value must be higher than half of it's full value
 - **Crouch**, when the Crouch key is held down
 - **Fall**, when the character leaves ground (for example, if the ground crumbles beneath the character's feet while standing still)
 - **Jump**, when the Jump key is pressed
 
-## Walk / Run
-The state used for regular movement on ground. Triggers the Walking or Running animation depending on the desired movement speed: If the player is holding down the Toggle Walk key, or moving the joystick less than half of it's full value, this state will apply speed to the character as if it was walking. If the Toggle Walk key is not being held, or the joystick is moved more than half of it's full value, this state will apply speed to the character as if it was running. For now, both Walking and Running are the same state, but they can be split in the future. Can transition to the following states:
+## Walk
+Triggers the Walking animation, and applies a horizontal velocity to the character. Can transition to the following states:
 - **Idle**, if the player let go of the movement key, or if they try moving towards a wall
 - **Jump**, is the Jump key is pressed
-- **Crouch**, if the Crouch key is held down while the character is WALKING
-- **Slide**, if the Crouch key is pressed while the character is RUNNING
+- **Crouch**, if the Crouch key is held down
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
+- **Run**, if the Toggle Walk key is not held down while moving, or the joystick's value if higher than half of it's full value
+
+## Run
+Triggers the Running animation, and applies a horizontal velocity to the character. Can transition to the following states:
+- **Idle**, if the player let go of the movement key, or if they try moving towards a wall
+- **Jump**, is the Jump key is pressed
+- **Slide**, if the Crouch key is pressed
+- **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
+- **Walk**, if the Toggle Walk key is being held down while moving, or the joystick's value if lower than half of it's full value
 
 ## Crouch
 Triggers the Crouch animation, reducing the character's Main HitBox size (the HitBox used to determine collision against the world). In the future, will also the character's HurtBox size (the HitBox used to detect attacks that hit the character). While Crouching, the character cannot move. Can transition to the following states:
