@@ -1,11 +1,11 @@
 # Stage 1 - Hestmor's Nest 
 
-## Stage 1 - Part 1 - Room 1
+## Stage 1 - Room 1 
 The first room, just comprises of Hestmor's Nest, as it is. It is mostly a walking and melee room, as Hestmor doesn't get the very first weapon until the second room. The details of the actual "Hestmor's Nest" is provided below. 
 
-### Stage 1 - Part 1 - Room 1 - Objects
+### Stage 1 - Room 1 - Objects
 
-#### Stage 1 - Part 1 - Room 1 - Object 1: The Actual Nest
+#### Stage 1 - Room 1 - Object 1: The Actual Nest
 
 The game opens with zoom in of Hestmor eating Tupois in her nest. This nest is somewhat of similarly constructed how an actual bird's nest is constructed, like with a lot of twigs strung together. 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3561d2fa-97f3-4038-97fa-56cf43092715)
@@ -35,7 +35,7 @@ Hestmor's nest is made out of fleshy substances, and so, they would eventually s
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/acfe7391-5054-4014-8cfc-a194ec719f36)
  
-#### Stage 1 - Part 1 - Room 1 - Object 2: The Dead Bodies 
+#### Stage 1 - Room 1 - Object 2: The Dead Bodies 
 
 ##### Dead Body Number 1: Hestmor's Kind
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/29fdb078-a84d-4067-a7de-833baf7c4af2)
@@ -43,10 +43,65 @@ Hestmor's nest is made out of fleshy substances, and so, they would eventually s
 Certain dead bodies of hestmor's kind can be observered rotting around in her nest. They are basically her type of sprite, but are torn apart and thrown aside all over the place, their order doesn't matter. Guts and inner organs like hearts and lungs can be seen spilled out all over the place, and we can even make out half eaten arms and legs. 
 
 ##### Dead Body Number 2: Tupois
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f35e302a-63c7-4b33-b10d-481350864d91)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/440d3e82-6e32-4d60-994d-972fa5d6febd)
+
 Details about Tupois are given in the bestiary in the story bible. However, this is how it goes with the backgrounds. In the backgrounds, you can make out certain "squeezed-out" sprites of Tupois that are lying all over the place.   
+Basically, with a dead squeezed out Tupois, think of a jellyfish being drained out like a water pouch, and how its skin may flatten in said case. 
+
+#### Stage 1 - Room 1 - Object 3: The Dripping Blood
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c733c12a-b6ff-49e7-9a36-a6b0ed6a007b)
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/68c263fc-a5ba-46a3-873d-e60b99cc3a5a)
+
+Like how stalactite would drips water in the cave, they drip blood here because of the messy way that Hestmor eats. While, they also drips waters in accordance to their natural, so when the water drips, it actually mixes with the blood that was spilled on the stalactite, and so, they drip in a certain mixture. Here, is how a mixture of water and blood look like. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f87020d5-fa02-43ca-80f8-d5585c2201b8)
+So, while the central parts of these drippings, are are spreading blood, the outer layer is somewhat watery, and the color of blood is also a little lighter. The sprites of the drips would be kind of small, and so, chances are that the player may not even notice them, but I would still like to experiment with said little detail if possible.
 
 
 
+### Stage 1 - Room 1 - Background
+(Note: Outlines would provided for better clarification, though they only may help with the placement of things and not with the accuracy of how the level may appear.)
+#### Stage 1 - Room 1 - Background: The Lighting
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a0de2e93-3b6a-42e9-af2e-532bce696822)
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a1fb1ae7-7c13-49a9-8eba-e468e36fa5b7)
+
+The first room is lit red. This is the resultant of the above walls dripping so much blood, that the already dim light, filters in red light. This doesn't produce any red and black shadows, and other colors like brown and all other things still survive in said red lights, but they are there as the fallen lights. 
+
+#### Stage 1 - Room 1 - Background: The Cieling
+The cieling is mainly rocky caves, with a tinge of yellow little flower buds, growing upside down. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4f587126-b3da-48e2-bb45-b47220e6b773)
+
+Take this picture for example. Flip it upside down, and replace the leaves in it with budding yellow flowers. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a35d4492-4792-4060-a810-656357b700c2)
+
+Look at how twisted the above flower bud is. It almost feels like you are twisting a skin. If you wish to go wild, maybe give the flower buds an even more twisted look than it, to make it seems like it is stretching its skin even further than that. 
+
+At the two extreme ends of the room, we can see Hestmor's Nest being tied to the rocks in a strategic way. Basically, Hestmor placed the nest in a cracked rock, and then filled it with more sticky type of flesh and then just let it solidify. Look at the bottom image...
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/599b9f7d-d50c-47a8-8a5a-8db9940020bc)
+
+...and you can see the "sticky" type of flesh that I am talking about. Basically it act like a gum in between the cracked rocks above, and will held the string of flesh bound to it. 
+
+In the middle of the room, there are few spots where, we can make out a certain glass like windows are kept horizontally and are stuck between the cracks of the rock. These are the windows through which light pierces from above, and these are the windows on which the blood is spilled all over. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/57fe95da-35b5-448a-9efe-c9c8a2f6e698)
+     
+#### Stage 1 - Room 1 - Background: The Ground
+
+This is the only place where there, technically, is no sort of ground. In fact, the object sprite or image of the Nest itself would serve as the ground. Maybe, The nest is more of a background element, so I think it would count as background (am a little confused on how to define that), but yeah, the ground of the Nest, which serves as the ground of the room. 
+At the very bottom, like **10 percent** bottom of the screen, we can make out shadows, and certain of those shadows also fall on the bottomost parts of the Nest, to give an illusion that there is a bottomless nothing. 
+
+**Through sound effects** , we can also hear echoes of dripping water (NOTE: Not the noise of dripping water, but **ECHOES**, cannot stress that enough) from down the ground, giving it a feeling of height that we cannot see. 
+
+#### Stage 1 - Room 1 - Background: The Background Wall
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e4f4cf53-9d4e-42f3-a24d-d75c8a043a94)
+
+Since Hestmor, lives in a mostly darkened cave, the background here is really dark, but that doesn't mean that there is nothing else. Refer to the Castlevania: Symphony Of The Night image above, and see that the background is while mostly dim, there is a certain piece of waterfall background at the end. Similarly, while background of ROOM 1 is mostly dark, certain parts under the red light illuminated by the horizontal windows are illuminated, and shows much more smaller and crumbled images of rocks, in comparison to the big rocks of the ceilings above. 
+
+#### Stage 1 - Room 1 - Level Outline 
+
+[TO BE ADDED]    
+  
 
 
 
