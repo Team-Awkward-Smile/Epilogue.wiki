@@ -13,4 +13,7 @@ Windows, Linux, macOS, and maybe Android (if Godot releases the Android build te
 * 2D shooter 
 * Platforming
 * Run & Gun
-*  Melee (Considered but not finalized)
+*  Melee 
+
+## Target Stores
+Itch.io, Steam, GOG, Epic Stores
