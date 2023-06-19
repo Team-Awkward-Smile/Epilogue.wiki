@@ -1,35 +1,43 @@
 The State Machine of Hestmor currently looks like this:
 
 ``` mermaid
-graph TD;
-    A[Idle] --> B[Walk]
-    A[Idle] --> J[Run]
-    A[Idle] --> C[Crouch]
-    A[Idle] --> D[Jump]
-    A[Idle] --> E[Fall]
-    A[Idle] --> I[Melee Attack]
-    B[Walk] --> C[Crouch]
-    B[Walk] --> D[Jump]
-    B[Walk] --> E[Fall]
-    B[Walk] --> I[Melee Attack]
-    B[Walk] --> J[Run]
-    J[Run] --> F[Slide]
-    J[Run] --> D[Jump]
-    J[Run] --> E[Fall]
-    J[Run] --> A[Idle]
-    J[Run] --> B[Walk]
-    J[Run] --> I[Melee Attack]
-    C[Crouch] --> A[Idle]
-    D[Jump] --> A[Idle]
-    D[Jump] --> E[Fall]
-    D[Jump] --> G[Grab Ledge]
-    E[Fall] --> A[Idle]
-    E[Fall] --> G[Grab Ledge]
-    F[Slide] --> A[Idle]
-    F[Slide] --> D[Jump]
-    G[Grab Ledge] --> E[Fall]
-    G[Grab Ledge] --> H[Climb Ledge]
-    H[Climb Ledge] --> A[Idle]
+stateDiagram-v2
+    [*] --> Idle
+    Idle --> Walk
+    Idle --> Run
+    Idle --> Crouch
+    Idle --> Jump
+    note right of Jump
+        Will the character reach 
+        different heights when 
+        performing a standing jump 
+        vs. a running jump?
+    end note
+    Idle --> Fall
+    Idle --> Melee_Attack
+    Walk --> Crouch
+    Walk --> Jump
+    Walk --> Fall
+    Walk --> Melee_Attack
+    Walk --> Run
+    Run --> Slide
+    Run --> Jump
+    Run --> Fall
+    Run --> Idle
+    Run --> Walk
+    Run --> Melee_Attack
+    Crouch --> Idle
+    Jump --> Idle
+    Jump --> Fall
+    Jump --> Grab_Ledge
+    Fall --> Idle
+    Fall --> Grab_Ledge
+    Slide --> Idle
+    Slide --> Jump
+    Grab_Ledge --> Fall
+    Grab_Ledge --> Climb_Ledge
+    Climb_Ledge --> Idle
+    Melee_Attack --> Idle
 ```
 
 Here's a more in-depth explanation of each State:
@@ -63,7 +71,7 @@ Triggers the Crouch animation, reducing the character's Main HitBox size (the Hi
 - **Idle**, if the Crouch key is released
 
 ## Slide
-Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. Can only be performed by pressing the Crouch key while running. When the slide begins, the character gains a bonus to it's horizontal speed (10%, by default). When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide begins, the length of the snap of the CharacterBody2D used by the character is increased, so that the character can slide down slopes without leaving ground. When the slide ends, the snap length is returned to it's previous state. Can transition to the following states:
+Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. Can only be performed by pressing the Crouch key while running. When the slide begins, the character gains a bonus to it's horizontal speed (10%, by default). When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide begins, the length of the snap of the CharacterBody2D used by the character is increased, so that the character can slide down slopes without leaving ground. When the slide ends, the snap length is returned to it's previous state. Also when sliding, the character will be faster when going down a slope. Going up a slope when sliding reduces the character's horizontal speed, but maybe it should be blocked. Can transition to the following states:
 - **Idle**, after sliding for the full duration of the state (0.5 second by default), or by pressing the Up key during the slide. 
 - **Jump**, by pressing the Jump key while sliding
 
