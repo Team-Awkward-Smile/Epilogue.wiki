@@ -7,12 +7,6 @@ stateDiagram-v2
     Idle --> Run
     Idle --> Crouch
     Idle --> Jump
-    note right of Jump
-        Will the character reach 
-        different heights when 
-        performing a standing jump 
-        vs. a running jump?
-    end note
     Idle --> Fall
     Idle --> Melee_Attack
     Walk --> Crouch
@@ -20,6 +14,7 @@ stateDiagram-v2
     Walk --> Fall
     Walk --> Melee_Attack
     Walk --> Run
+    Walk --> Idle
     Run --> Slide
     Run --> Jump
     Run --> Fall
