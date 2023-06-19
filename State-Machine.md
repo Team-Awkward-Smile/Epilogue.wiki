@@ -13,7 +13,6 @@ graph TD;
     B[Walk / Run] --> E[Fall]
     B[Walk / Run] --> I[Melee Attack]
     C[Crouch] --> A[Idle]
-    C[Crouch] --> C[Crouch]
     D[Jump] --> A[Idle]
     D[Jump] --> E[Fall]
     D[Jump] --> G[Grab Ledge]
@@ -46,7 +45,6 @@ The state used for regular movement on ground. Triggers the Walking or Running a
 ## Crouch
 Triggers the Crouch animation, reducing the character's Main HitBox size (the HitBox used to determine collision against the world). In the future, will also the character's HurtBox size (the HitBox used to detect attacks that hit the character). While Crouching, the character cannot move. Can transition to the following states:
 - **Idle**, if the Crouch key is released
-- **Crouch**, if the Crouch key is held down again while the Standing Up animation is still playing
 
 ## Slide
 Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. Can only be performed by pressing the Crouch key while running. When the slide begins, the character gains a bonus to it's horizontal speed (10%, by default). When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide begins, the length of the snap of the CharacterBody2D used by the character is increased, so that the character can slide down slopes without leaving ground. When the slide ends, the snap length is returned to it's previous state. Can transition to the following states:
