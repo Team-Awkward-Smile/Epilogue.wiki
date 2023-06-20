@@ -297,6 +297,126 @@ Patches belong to the same species as Hestmor, and so have lived a very similar 
 * Toxic Waste Disposal: Poop. For the creature is very human/cat based. However, since the digestive system of this creature can almost be considered "very fucked", sometimes undigested organs like blood vessels and brain tissues will also be pooped out undigested. However, in case of patches, the digestion is much smoother, though he still poops out undigested vessels or nerves from time to time.
 * Thought Processes: Motherfucker is crazy, cowardly, and just very much obsessed with human faces.     
 
+### Tupois
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3eecb13f-0a4c-4db7-991e-acd57a62bb5b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/448df07f-6d12-4f54-808e-286a312ae784)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/94f138ad-bddb-44c8-b9dc-af4964bfa53a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e1015efe-85db-4386-8a5e-b8e7e4f13740)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8f1f296e-df23-40c7-8648-f316b87660ed)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6c6fd4c5-f8f6-4687-9a5e-2891e5d76e70)
+
+
+**Full Name:** Tupois
+
+**Biological Name:** Di-Petrum Scyphozoa, 3-09-1020 Semi Ruby-Trochilidae, 124-141-163-164-171 Di-Petra Himulucus-Danaus plexippus
+
+**Possibly Mutated from:** Jellyfish, hummingbirds, and monarch butterflies
+
+**Genders Available:** Male, Female, Semi-Hermaphrodite, full-hermaphrodite, Killforesta  
+
+**Maximum Age Of Species:** 4-6 years
+
+**First spotted:** Around 12 January, 2052, at the coast of Essaouira, Morocco. 
+
+**Average height in species:** 36 inches (3ft)
+
+**Maximum height of species recorded:** 120 inches (10 ft)
+
+**Average weight in species:** 6 kilograms (13 lbs)
+
+**Maximum weight recorded:** 121 kilograms (266 lbs)
+
+**Creature Type:** Flying Jellyfish, Health Refilling Object, Consumable Enemy 
+
+**Voice Type:** Squishy Water Sounds
+
+**Eating Habits:** Herbivore
+
+**Special Interest:** Plucking out nectar from flowers, storing water, kelp 
+
+**Description:** A three feet tall jellyfish like flying monster that can be find "one-in-each-stage". Consuming this means, that Hestmor can refill its health. The creature, while having a pouch and certain strings of jelly fish, posses motor boat like wings at the bottom, that flutters around like a butterfly, making it fly in the air. 
+
+#### Appearance
+##### Top-End
+* Its above body is mostly translucent, with its organs, that being two small kidneys that are blue in color, strands of blood vessels (red, blue, and green) spread around like bronchioles in a human lung (see the image below), being clearly visible during its movements.  
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c4295476-4b0f-4ffc-8d72-4bc2bb98e60b)
+
+* It is comprised of **95%** of water, and **5%** of blood. So, a little reddishness can be visible at certain of end of its water pouched body.
+
+* There are 4 tentacles and one oral arm, that flies upwards instead of downwards like a normal jellyfish. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cb5da825-9464-4e1d-b2f8-d168dae6195b)
+
+
+* One of its tentacles, have a nose like a star-nosed mole, however, certain extra thinner yellowish tentacles also come out of said nose, with pores at its ends from which it breathes. (see images below)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1a1053e3-fd5f-4518-82cf-a0efa9bba042)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/883ad41f-40df-451f-a42d-cd868bdedde5)
+
+* The rest of the tentacles are normal floating kind.
+
+* On its one oral arm that flies upwards with its tentacles, there is an eye in the middle that looks somewhat like this. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/87d2c997-8372-49ee-afa8-8dc66b6d508c)
+
+However, the color of its sclera is yellow. As while it technically may look like an eye, but in reality, is its peeing balls.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/90d5bd52-a610-4073-8dab-568b2de9617c)
+ 
+
+##### Bottom End
+* There is a sort of "beak" per to say, that is shaped like an Indian Crocodile. It is very small, but it still like 1/5th of its body size and 1/2 of its body weight.
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/070279d5-7a28-4160-9c39-7d6bb9669707)
+
+* Around its mouth are what called flutters. Now, Lorenzo, if you are reading this, first say, "Bananas" to me in chat. Next, about the flutters. Now they could be shaped like that of a butterfly or shaped like that of a hummingbird, your choice. Look at the image of a boat motor fan below. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4aa6391c-1d30-4568-96b6-4f06b29fe681)
+
+Think of the center as the beak, and the blades of the fan as "flutters" or wings. And instead of rotating around like a normal boat blade, they are fluttering up and down like a butterfly.   
+
+
+### Creature Behavior and Animations
+
+* The creature can be seen fluttering around flowers that grow on the ceiling.
+* When Hestmor is not touching it, it continues fluterring around the flowers peacefully.
+* When Hestmor attacks Tupois, it will panic and run all around the screen. 
+* If this is done in the presence of another enemy, then they will ignore it. 
+* Tupois is partially translucent/transparent, so if possible, we can reflect the background behind his sprite (talked to mint, and it is apparently, partially plausible). If we do it, then the final effect would be like looking through a water bottle. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4d2dd256-da90-4386-9d13-f2dbab11d38d)
+
+* When in glory kill mode, Hestmor will grab Tupois and Tupois will shrink in fear. Bringing up its nose and trying to breath. 
+* When killed, Tupois dead body will resemble a squeezed empty water pouch. As all the water would be drained out of its corpse. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/acfcc0f8-62f8-4615-95a2-e8c2fdacbbe6)
+ 
+* When consuming Tupois, Hestmor will turn its back to the screen, and the only parts of the Tupois that would be visible will be its tentacles flying around in panic (this is where the previous mention of nose comes in). 
+
+* When Hestmor is done consuming Tupois, it will throw its drained corpse on the ground. And depending on Hestmor's position, the sprite can land anywhere. 
+
+### Lore And Stuff
+
+[To Be Added]
+
+### Biological Specifications 
+
+(Note: inner workings, not much affect on design, but still ideas can come out of this, and otherwise it is just cool specifications to be added to lore documents.)
+* Breathing: Tupois breaths through one of its tentacles, that has a funny star nosed looking shape at the end, inside of which are smaller and thinner yellow tentacles with open pores in them. These pores are what enable them to breath. Since, it drinks a lot of water from the surface, it rarely needs to open its tentacles outside of peeing or panicking for its life.   
+* Feeding: They are purely herbivore, and usually eat stuff like kelp, sea weeds, algae, herbs, and berries. They are also into collecting honey from flowers, though, to them, it is equivalent to a junk food, as it may provide them some extra metabolism, vast amount of it can be harmful for them. So basically, honey is to them what pizza-burger is to humans.
+* Hydration: They drink fresh water from lakes, ponds, rivers, and even roots of trees or dripping stalactites.
+* Digestion: Its body, in a way, is its stomach. When it eats, let's say, a herb, its beak with take it in, and it will settle down to the ground, as during said digestion process, depending on the weight of what they are eating, they body mass/weight can double. So, while on the ground, they squish around and squeezes themselves until said food starts getting squeezed itself from the water pressure. When that happens, the food bursts, since Tupois has a suprisingly thick outerskin that prevents them from bursting themselves. When, as for this example, the berry may burst, the physical components are thrown outside from the same beak it took it from, and the kidney then filters out any toxic liquid waste, which is them peed out by its eyeball tentacle.
+* Reproduction: There are three forms of reproductions in Tupois. First, is the classic, male-female reproduction, which can also factor in semi-hermaphrodite (once with either male or female reproductive organ but are still capable of producing eggs), and full hermaphrodite (once with both male-female reproductive organs and can/cannot produce eggs). In this the tupois will take its pee-ball eye and will insert it inside the mouth of the female tupois eye-ball tentacle, through said connection, they will have a blood transfer. Then the child carrying female or hermaphrodite will roll around on the ground until that thick piece of blood will curls itself into a ball and settles down in between the two kidneys, from where it will get nutritions. When nutritions are collected for one week, the baby forms its first tentacle, and it is then, that the female rolls around once again, and then pushes the egg out of her beak. Then as she collects food, it will put that egg back in its mouth, allowed filtration, and then throw it out again after it has gotten the nutrition. This carries on for 4 weeks, before the egg becomes big enough, and all four tentacles grow. After this, the tupois will take the egg inside their mouth for the very last time, and throw them in a fresh water body. Where it will abandon it for 2 months until the baby has hatched and has learned to swim. Then after 2-3 weeks of said swimming on its own, Tupois return to the water-body, and teach their younglings how to fly. 
+The second is same-sex reproduction, i.e., male-male or female-female. In said scenario, instead of sharing blood from tentacles, they first share blood with beak to beak activity. Akin to kissing in humans, as it exchanges the extra chromosome from other end. From there, they then establish contact through tentacles, and exchange blood. Now, in case of female one, the one who will get pregnant depends on the thickness of the tentacle. Whoever's tentacle is thinner or shorter in size, they are the ones to get pregnant, as the thicker tentacle is not able to squeeze itself between the thinner pee eye-ball. There have been rare cases noted, but most of the time, it is the thinner ones that get pregnant, and in case of exact same size, there have notation of females parting away and returning back when one of them have gathered nutrition. In case of male-male pairing sharing the same size, the same is also observed, but they also sometimes attempt to insert their tentacle inside their beak, which have shown only 1 in a 100,000 success, and always are reserved as a last measure. The rest of the birth-giving process is the same.
+Now, there is another, rather unique gender to tupois called Killforesta, and they are usually pair out of a mixture of a female tupois born out of a pure female-female pairiing, and a male tupois, born out of a pure male-male pairing. Now, all said reproductive interaction between an offspring born from female-female or male-male interactions result in a killforesta, as most times it would breed a normal male or female tupois. However, killforesta have been observed between said couples, though quite rarely. Last observed by the surviving humans, there are only 27 of Killforesta Tupois on this planet, and it is still not known how and what factors lead to this birth of unique gender. Killforesta possess neither male, female, or hermaphrodite organs. Instead, it is two big pink tubes instead of its usual pee-ball and nose tentacle. One tube is responsible for intake of breath, and another, for the outtake of breath. While, Killforesta are capable of giving birth by taking one half of blood from mouth to mouth contact, and another from it inserting its yellow tube inside a pee-ball and suck similar amount of blood normally (though during said interaction, it breathes from its beak) and collect that blood, and rolls around like any other tupois to make a blood egg. While being capable of giving birth, they are not capable of pregnating other killforesta or tupois. Thus, they are incapable of reproduction with other killforesta (though sexual activities have been observed), and in case of pregnancy, 99% of the time they will give to a male or female Tupois, and a killforesta giving birth to another killforesta has only been observed once (at the coast of Trivandrum, aka, Thiruvananthapuram in Kerela, India, around March of 2077) in the 100 or so year history of this creature. The only one to observe such phenomena was one of four surviving Indians on the earth, Dr. Radhakrishnan Iyer, also known as Anda-Burji Dimag wala by the other three surviving Indians (two males and one female), who co-habit the coast of Kerala with him. The only inhabited place in the once overpopulated country. Said name came from Iyer's obsession with Scrambled Egg (Anda-Bhurji) and his obsession with observing animal activities, which sometimes come at the cost of hygiene, health, or safety. While, not possessing any modern recording devices, Iyer did record said birth of a killforesta giving birth to another killforesta with a Mitchell BNC Camera, which he created by himself as a teenager, as he was a big fan of the movie Casablanca (as it was shot on the same camera), and wanted to shoot his own remake of it with his highschool friends (which never came to pass after the destructions of war and basically apocalypse setting in). Though he did not had any audio channels to back the claim, as the footage was silent, Iyer claimed in his diary, that the noise of a killforesta giving birth to another killforesta is the most painful sound that he has ever heard from the creature, as said bird is the most painful for said gender of Tupois. However, the birthgiving Tupois, as Iyer puts it in his diary, was also seen snuggling with joy after the blood egg had grown enough to reach the 2 months abadonment period (footage of which unforunately is lost). He also claimed in his diary, that the beak of the tentacles of the killforesta tupois were dripping with drops of water, suggesting it was tearing up. However, due to the lost footage of said "crying", debates have rose up on the surviving few human scientist on the earth, on whether or not Iyer was making said emotion up. As, the tupois have been observed showing signs of panic, but never signs of other emotions like joy or somberness. 
+
+* Toxic Waste Disposal: As mentioned in digestion, they throw the physical toxic waste outside of the same beak they ate from, and liquid toxic waste through the tentacle with the pee-ball, after the kidney is done with filteration, and sends the toxic liquid waste through its green nerves. For anyone wondering, Red is pure blood, Blue is unpure blood, and green is basically not a nerve (though have components of it), but a sort of intestine.
+ 
+* Thought Processes: As observed by humans, Tupois have shown signs of panic and fear, when attacked, and they are attracted to honey a lot. However, "higher emotions" like joy, somber, or existential crisis, have been debated among the few scholars that have survived the apocalypse.     
  
 
 
