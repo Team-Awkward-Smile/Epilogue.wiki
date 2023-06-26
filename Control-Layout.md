@@ -640,7 +640,7 @@ Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | L1 + D-Pad Right
 Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | L1 + D-Pad Left | Analog Left (To All The Way To Left)
 Jump | Z | Space | X | X
 Slide    (Note: If Direction Button are not pressed, then Hestmor will slide   whatever direction his sprite is facing to) | Space | Left Ctrl | Circle | Circle
-Cancel Slide | Z | Space | X | X
+Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up
 Crouch | Down Arrow | S | D-Pad Down | Analog Down
 Look Up | Up Arrow | W | D-Pad Up | Analog Up
 
