@@ -183,7 +183,9 @@
 
 # Epilogue Prototypical Control Layout
 
-(Note: The Prototypical Control Layouts in terms of Controller defining are based on PlayStation Controller for the ease of understand as it uses shapes instead of letters making it easier to communicate, but could be mapped according to their Xbox counterpart, as PC's are more accepting of Xbox controllers than PS ones.) 
+(Note 1: The following controls are subjective to change based on feedbacks.)
+
+(Note 2: The Prototypical Control Layouts in terms of Controller defining are based on PlayStation Controller for the ease of understand as it uses shapes instead of letters making it easier to communicate, but could be mapped according to their Xbox counterpart, as PC's are more accepting of Xbox controllers than PS ones.) 
 
 ## Movement
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
