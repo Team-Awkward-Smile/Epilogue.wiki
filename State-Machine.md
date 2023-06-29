@@ -46,7 +46,7 @@ The main state. Will trigger the Idle animation on enter. Can transition to the 
 - **Jump**, when the Jump key is pressed
 
 ## Walk
-Triggers the Walking animation, and applies a horizontal velocity to the character. Can transition to the following states:
+Triggers the Walking animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. Can transition to the following states:
 - **Idle**, if the player let go of the movement key, or if they try moving towards a wall
 - **Jump**, is the Jump key is pressed
 - **Crouch**, if the Crouch key is held down
@@ -54,7 +54,7 @@ Triggers the Walking animation, and applies a horizontal velocity to the charact
 - **Run**, if the Toggle Walk key is not held down while moving, or the joystick's value if higher than half of it's full value
 
 ## Run
-Triggers the Running animation, and applies a horizontal velocity to the character. Can transition to the following states:
+Triggers the Running animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. Can transition to the following states:
 - **Idle**, if the player let go of the movement key, or if they try moving towards a wall
 - **Jump**, is the Jump key is pressed
 - **Slide**, if the Crouch key is pressed
