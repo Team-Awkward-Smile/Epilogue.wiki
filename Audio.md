@@ -1,1 +1,22 @@
-...
+# Track Details 
+
+## Stage 1
+
+### Yuna's Song Verse 1 
+A humming song that describes both the young lost self of Yuna, and her fear of this place where she is trapped in. 
+
+### Into The Depths Of Hell 
+
+This is a short 1-1:30 minute track, but it serves as an opening theme that appears in the opening cutscene, to introduce to Hestmor and his world. The track gives the feeling of leaving a lightful world and descending into a world of terror. To get the descending feeling of this track, imagine a lift if you may, you take the lift from the top floor and press the button for the ground floor. As the lift goes gradually down, you see the scenery change from the open blue sky to nothing but piles of dead bodies lying on the mountain grounds and the rocks. Things kills things, nature kills things, nature kills nature. The more down the lift goes, the more ways of killing and worst depravities you see, until that memory of blue open sky has vaporized from your brain  and all that is left, is a hunger for violence, as you saw in front of you. When you reach the bottommost floor, there is a dead body of your favorite animal lying around, and with the blood that floats in there, the blue sky above is reflected red. The once white cloud of openness, now look like a twisted organ like an intestine or guts or something. You are trapped here now, as the lift has gone above on its own, and you are surrounded rocks that have no exit. It is all red, and the only flesh there is of your favorite animals. What tune will describe the horrors will you feel, if a part of your brain said, "I am hungry" as it looks at your favorite animal, is the climax of this track. 
+
+### Something Enchants (Stage Theme) 
+
+ A metal theme with a loop value. May need further exploration on its nature, but the bottom line is, that is should sound good at loop. And another thing, the last few tunes of this track should be compatible with the first few tracks of Euyor's Theme Phase 1. Since, Euyor's entry is supposed to be out of nowhere, that smooth transition from Something Enchants to Euyor's Theme Phase 1, will make the entrance more sudden. 
+
+### Euyor's Theme Phase 1
+
+Euyor as a boss appears out of nowhere, as he breaks through the background like Kool-Aid man. So, it is supposed to be this panicky metal track, where you feel like the musician having a panic attack on the instruments, as if the track maker themselves is trying to understand where the cinnamon-toast fuck this guy appeared from. The ending tunes of phase 1 should lead to a smooth transition with opening tunes of Phase 2, while also have their own loop.
+
+### Euyor's Theme Phase 2 
+
+Happens in the second part of the boss fight, as Euyor, at first seemingly dead, rises again with a new form. This theme is basically like Phase 1's metal mixed with horror. The metalness of Phase 1 doesn't go away, so that should stay. 
