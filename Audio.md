@@ -1,6 +1,7 @@
-# Soundtrack Details 
 
-## Stage 1
+# Stage 1
+
+## Soundtrack Details
 
 ### Yuna's Song Verse 1 
 A humming song that describes both the young lost self of Yuna, and her fear of this place where she is trapped in. 
@@ -20,3 +21,7 @@ Euyor as a boss appears out of nowhere, as he breaks through the background like
 ### Euyor's Theme Phase 2 
 
 Happens in the second part of the boss fight, as Euyor, at first seemingly dead, rises again with a new form. This theme is basically like Phase 1's metal mixed with horror. The metalness of Phase 1 doesn't go away, so that should stay. 
+
+## SFX Details
+
+[To Be ADDED]
