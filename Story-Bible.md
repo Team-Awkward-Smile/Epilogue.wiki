@@ -1,3 +1,6 @@
+# Script
+https://docs.google.com/document/d/1Ts_zG9aefS0heCa0Y9WMvxfL_ZNNzz7SyX6xA9xpP0w/edit?usp=sharing
+
 # Synopsis
 Set in the far future, where humanity has perished, and now new breed of creatures roam this world anew, the game follows our monster protagonist, who lives deep underground, in its nest of veins, blood, and flesh. It is happy chewing down on creatures -- innocents or otherwise -- that roam down there. However, one day (that is the start of the game), it starts hearing a mysterious song, sung by a melodious echoing voice. The entire game is just the creature journeying out of its cave, and into the equally crazy and maddening world to fight through and reach the singing voice. 
 
