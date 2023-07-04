@@ -44,6 +44,7 @@ The main state. Will trigger the Idle animation on enter. Can transition to the 
 - **Crouch**, when the Crouch key is held down
 - **Fall**, when the character leaves ground (for example, if the ground crumbles beneath the character's feet while standing still)
 - **Jump**, when the Jump key is pressed
+- **Slide**, when the Slide key is pressed
 
 ## Walk
 Triggers the Walking animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. Can transition to the following states:
@@ -51,7 +52,9 @@ Triggers the Walking animation, and applies a horizontal velocity to the charact
 - **Jump**, is the Jump key is pressed
 - **Crouch**, if the Crouch key is held down
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
-- **Run**, if the Toggle Walk key is not held down while moving, or the joystick's value if higher than half of it's full value
+- **Run**, if the Toggle Run key is held down while moving, or the joystick's value if higher than half of it's full value
+
+> Default Speed: 100
 
 ## Run
 Triggers the Running animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. Can transition to the following states:
@@ -59,16 +62,22 @@ Triggers the Running animation, and applies a horizontal velocity to the charact
 - **Jump**, is the Jump key is pressed
 - **Slide**, if the Crouch key is pressed
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
-- **Walk**, if the Toggle Walk key is being held down while moving, or the joystick's value if lower than half of it's full value
+- **Walk**, if the Toggle Run key is not being held down while moving, or the joystick's value if lower than half of it's full value
+
+> Default Speed: 200
 
 ## Crouch
 Triggers the Crouch animation, reducing the character's Main HitBox size (the HitBox used to determine collision against the world). In the future, will also the character's HurtBox size (the HitBox used to detect attacks that hit the character). While Crouching, the character cannot move. Can transition to the following states:
 - **Idle**, if the Crouch key is released
 
+> Default Transition: 0.4 s to crouch/un-crouch. Other actions are blocked during this time
+
 ## Slide
-Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. Can only be performed by pressing the Crouch key while running. When the slide begins, the character gains a bonus to it's horizontal speed (10%, by default). When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide begins, the length of the snap of the CharacterBody2D used by the character is increased, so that the character can slide down slopes without leaving ground. When the slide ends, the snap length is returned to it's previous state. Also when sliding, the character will be faster when going down a slope. Going up a slope when sliding reduces the character's horizontal speed, but maybe it should be blocked. Can transition to the following states:
+Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide begins, the length of the snap of the CharacterBody2D used by the character is increased, so that the character can slide down slopes without leaving ground. When the slide ends, the snap length is returned to it's previous state. Also when sliding, the character will be faster when going down a slope. Going up a slope when sliding reduces the character's horizontal speed, but maybe it should be blocked. Can transition to the following states:
 - **Idle**, after sliding for the full duration of the state (0.5 second by default), or by pressing the Up key during the slide. 
 - **Jump**, by pressing the Jump key while sliding
+
+> Default Speed: 220. Default Duration: 0.5 s. Default Transition: 0.3 s to stand up (other actions are blocked during this time)
 
 > **Note**
 > Maybe transition to the Fall state if the player slides off of a platform? For now, the slide continues as normal
@@ -79,6 +88,7 @@ Triggers the animation of the character leaving ground. On enter, the character'
 - **Idle**, if the character hits the ground while ascending (for example, by jumping towards a slope)
 - **Grab Ledge**, if the character touches a ledge. A ledge is a wall that does not reach the full height of the character
 
+> Default Speed: -400 (moves Hestmor up). The duration depends on the initial speed and distance to the ground
 > ⏹ The Ledge Grabbing mechanic still needs some work
 
 ## Fall
@@ -86,6 +96,7 @@ Triggers the animation of the character falling. If the character reaches the gr
 - **Idle**, if the character touches the ground
 - **Grab Ledge**, if the character touches a ledge. A ledge is a wall that does not reach the full height of the character
 
+> Default Transition: 0.1 s to recover from landing (other actions are blocked during this time)
 > ⏹ The Ledge Grabbing mechanic still needs some work
 
 ## Grab Ledge
