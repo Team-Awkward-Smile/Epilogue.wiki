@@ -268,9 +268,9 @@ The cutscene happens from two perspectives:
 * There are also six exhaust ports (three to the left and three to the right) on the pod, and in all of them, tree vines could be seen entering it (as this serves as an explanation of Yuna's voice reaching underneath, as all of them, are being propogate by the vines). There is obvious death star exhaust port image reference for this. But feel free to experiment. 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/03ac6cbc-c3f1-43cc-9dfb-dc9797b9e04e)
 
-**Commissioning Date:** January 2, 2040 
+**Commissioning Date:** January 2, 2140 
 
-**Manufacturing Date:** July 27, 2048 
+**Manufacturing Date:** July 27, 2148 
  
 **Age:** 3 years 9 days
 
