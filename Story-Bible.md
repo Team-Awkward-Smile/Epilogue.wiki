@@ -234,7 +234,7 @@ The cutscene happens from two perspectives:
 
 **Name Of The Pod:** Filerma 89-97, Unit 2
 
-**Dimesions:** 150 cm tall, 250 cm deep, and 160 cm wide. 
+**Dimensions (in-universe):** 150 cm tall, 250 cm deep, and 160 cm wide. 
 
 **Special Equipments Inside:** 
 * Heart rate monitor
