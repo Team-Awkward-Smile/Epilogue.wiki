@@ -632,16 +632,16 @@ normal'><u>Movements<o:p></o:p></u></b></p>
 
 
 
-Actions | Retro   (PC) | Modern   (PC) | Retro   (Controller) | Modern   (Controller)
--- | -- | -- | -- | --
-Walk Forward (Right Side) | Right Arrow | D | D-pad Right | Analog Right
-Walk Forward (Left Side) | Left Arrow | A | D-pad Left | Analog Left
-Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | Press Select Button To Toggle Between Run and Walk | L3 Right
-Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | Press Select Button To Toggle Between Run and Walk | L3 Left
-Jump | Z | Space | X | X
-Slide    (Note: If Direction Button are not pressed, then Hestmor will slide   whatever direction his sprite is facing to) | Space | Left Ctrl | Circle | Circle
-Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up
-Crouch | Down Arrow | S | D-Pad Down | Analog Down
+Actions | Retro   (PC) | Modern   (PC) | Retro   (Controller) | Modern   (Controller) | Implemented
+-- | -- | -- | -- | -- | --
+Walk Forward (Right Side) | Right Arrow | D | D-pad Right | Analog Right | :heavy_check_mark:
+Walk Forward (Left Side) | Left Arrow | A | D-pad Left | Analog Left | :heavy_check_mark:
+Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | Press Select Button To Toggle Between Run and Walk | L3 Right | :heavy_check_mark:
+Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | Press Select Button To Toggle Between Run and Walk | L3 Left | :heavy_check_mark:
+Jump | Z | Space | X | X | :heavy_check_mark:
+Slide    (Note: If Direction Button are not pressed, then Hestmor will slide   whatever direction his sprite is facing to) | Space | Left Ctrl | Circle | Circle | :heavy_check_mark:
+Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up | :heavy_check_mark:
+Crouch | Down Arrow | S | D-Pad Down | Analog Down | :heavy_check_mark:
 Look Up | Up Arrow | W | D-Pad Up | Analog Up
 
 
@@ -1100,19 +1100,19 @@ normal'><u>Combat<o:p></o:p></u></b></p>
 
 
 
-Actions | Retro   (PC) | Modern   (PC) | Retro      (Controller) | Modern   (Controller)
--- | -- | -- | -- | --
-Melee (Swipe Attack) | Left Ctrl | Mouse Click 1 | Square | R1
+Actions | Retro   (PC) | Modern   (PC) | Retro      (Controller) | Modern   (Controller) | Implemented
+-- | -- | -- | -- | -- | --
+Melee (Swipe Attack) | Left Ctrl | Mouse Click 1 | Square | R1 | :heavy_check_mark:
 Melee (Glory Kill) | Left Ctrl (when near an enemy in glory   kill state) | Mouse Click 1 (when near an enemy in   glory kill state) | Square   (when near an enemy in glory kill   state) | R1   (when near an enemy in glory kill   state)
 Pick Up Gun / Drop Gun | X (Keyboard) | Mouse Click 2 | Triangle | Triangle
 Growling | X (Keyboard) | Mouse Click 2 | Triangle | Triangle
 Shoot Gun | Left Ctrl | Mouse Click 1 | Square | R1
-Aim Upwards | W | Mouse Aiming Up | L1 | Right Analog Up
-Aim Downwards | S | Mouse Aiming Down | R1 | Right Analog Down
-Aim Diagonal Up-left | W + A | Mouse Aiming Left Sideways Up | L1 + L2 | Right Analog Sideways Up-Left
-Aim Diagonal Up- Right | W + D | Mouse Aiming Right Sideways Up | L1 + R2 | Right Analog Sideways Up-Right
-Aim Diagonal Down-left | S + A | Mouse Aiming Left Sideways Down | R1 + L2 | Right Analog Sideways Down-Left
-Aim Diagonal Down-Right | S + D | Mouse Aiming Right Sideways Down | R1 + R2 | Right Analog Sideways Down-Right
+Aim Upwards | W | Mouse Aiming Up | L1 | Right Analog Up | :heavy_check_mark:
+Aim Downwards | S | Mouse Aiming Down | R1 | Right Analog Down | :heavy_check_mark:
+Aim Diagonal Up-left | W + A | Mouse Aiming Left Sideways Up | L1 + L2 | Right Analog Sideways Up-Left | :heavy_check_mark:
+Aim Diagonal Up- Right | W + D | Mouse Aiming Right Sideways Up | L1 + R2 | Right Analog Sideways Up-Right | :heavy_check_mark:
+Aim Diagonal Down-left | S + A | Mouse Aiming Left Sideways Down | R1 + L2 | Right Analog Sideways Down-Left | :heavy_check_mark:
+Aim Diagonal Down-Right | S + D | Mouse Aiming Right Sideways Down | R1 + R2 | Right Analog Sideways Down-Right | :heavy_check_mark:
 
 
 
@@ -1569,8 +1569,8 @@ auto-saves, so no saving option.)</p>
 
 
 
-Action | Retro   (PC) | Modern   (PC) | Retro      (Controller) | Modern   (Controller)
--- | -- | -- | -- | --
+Action | Retro   (PC) | Modern   (PC) | Retro      (Controller) | Modern   (Controller) | Implemented
+-- | -- | -- | -- | -- | --
 Un-pause/ Pause Game | Esc | Esc | Start | Start
 Select UI Item | Click/Enter | Click/Enter | X | X
 Go Back | Esc | Esc | Circle | Circle
