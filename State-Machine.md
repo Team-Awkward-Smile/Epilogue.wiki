@@ -52,7 +52,7 @@ Triggers the Walking animation, and applies a horizontal velocity to the charact
 - **Jump**, is the Jump key is pressed
 - **Crouch**, if the Crouch key is held down
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
-- **Run**, if the Toggle Run key is held down while moving, or the joystick's value if higher than half of it's full value
+- **Run**, if the Toggle Run key is held down while moving
 
 > Default Speed: 100
 
@@ -62,7 +62,7 @@ Triggers the Running animation, and applies a horizontal velocity to the charact
 - **Jump**, is the Jump key is pressed
 - **Slide**, if the Crouch key is pressed
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
-- **Walk**, if the Toggle Run key is not being held down while moving, or the joystick's value if lower than half of it's full value
+- **Walk**, if the Toggle Run key is not being held down while moving
 
 > Default Speed: 200
 
