@@ -39,8 +39,8 @@ Here's a more in-depth explanation of each State:
 
 ## Idle
 The main state. Will trigger the Idle animation on enter. Can transition to the following states:
-- **Walk**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state). The Toggle Run key must not be held down, or the joystick's value must be lower than half of it's full value
-- **Run**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state). The Toggle Run key must be held down, or the joystick's value must be higher than half of it's full value
+- **Walk**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state). The Toggle Run key must not be held down
+- **Run**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state). The Toggle Run key must be held down
 - **Crouch**, when the Crouch key is held down
 - **Fall**, when the character leaves ground (for example, if the ground crumbles beneath the character's feet while standing still)
 - **Jump**, when the Jump key is pressed
