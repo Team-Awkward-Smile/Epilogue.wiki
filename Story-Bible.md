@@ -280,7 +280,7 @@ The cutscene happens from two perspectives:
 
 ###### Lore
 
-####### History Of Creation 
+* History Of Creation 
 
 There only exist three of these pod in the world. One still exists in the Mountains Of Harkanas, in the settlement of Laois-póli, and the third one was in shrine of Athena, in the city of Atlanta. However, the city sank in the year of 2079, after Hurricane Gemina, a category 6 hurricane, and Tsunami Tibika, a tsunami of 7,800 ft height, collectively destroyed and sank the entire continent of North America. North American population had already dwindled to 150 million people (82 million in USA, 29 million in Canada, 12 million in Mexico, 5 million in Honduras, 4 million in Nicaragua, 3.7 million in El Savador, 3.1 million in Costa Rica, 3 million in Guatemala, 2.5 million in Puerto Rico, 1.7 million in Panama, 1.3 million in Jamaica, 1.2 million in Haiti, 1.1 million in Dominican Republic, 1.1 million in Cuba, 570000 people in Belize, 100000 people in Bahamas, 5000 people in Trinidad And Tobacco, 2000 people in Antigua & Barbuda, 800 people in Curacao, 500 people in Saint Lucia, 432 people in Grenada, 120 people in Barbados, 75 people in Martinique, 60 people in Saint Vincent & Grenadines, 35 people in Dominica, 12 people in Cayman Island, 10 people in Saint Kitts & Nevis, 10 people in Anguilla, 8 people in Aruba, 7 people in Collectivity of Saint Martin, 5 people in Saint Pierre and Miquelon, 5 people in Guadeloupe, 5 people in Sint Maarten, 4 people in Turks and Caicos Islands, 4 people in Saint Barthélemy, 4 people in Montserrat, 3 people in Caribbean Netherlands, 2 people in Bermuda, 2 people in Greenland, 2 people in Alaska, 1 person British Virgin Island, and 1 person in US Virgin Island) after the already tragic War of Athena that resulted in the fall of Statue Of Liberty in 2051 and the spread of Variety-9 Helios in the air. 
 
@@ -315,7 +315,8 @@ The one in Laois-póli, was made somwhere around 2085, and the blueprint was fir
 
 The current one that Yuna is in, was comissioned by Captain Ahab (pseudonym taken from the novel Moby-Dick; real name kept secret in documents) for his voyage to kill the monster of Cremos, who resided somewhere in the Indian Ocean. He took his 3 year old infant daughter (mother name kept secret in documents) and 23 other men with him to the voyage. However, after several difficulties from creatures living in Pacific Ocean to internal ship failure and changes in Cremos's supposed location and other environmental difficulties, three years into his voyage, the ship, named Perseus, crashed 120 kms from the Island of Siwang zhi men (Chinese for death's door) on a random rock, and was then attacked by the creatures of Tigamura and Tigamita. There, 20 people died, leaving only Captain Ahab, his daughter Yuna, and ship caterer Jimmy Yang (pseudonym) alive. Captain Ahab and Jimmy separated from Yuna during the voyage. Captain Ahab and Jimmy were in a Unit-1 pod, which was impacted more by the force of the water, in comparison to the heavier Unit-2 pod. So, they landed to the northern side of the island, and Yuna to the southern. Both Ahan and Jimmy believed that Yuna was dead, and so tried to survive among its creatures, whom, as they observed, were playing around too much with the dead bodies of their crew and exploration parties of long ago. Captain Ahab and Jimmy separated around the shrine of Old Testament of Zagara, where Jimmy was sacrificed. And Ahab ran inside to Hestmor's cave, where he died in a pit.                      
 
-
+* Science Behind Work
+[To be Added]
 
 
 ### Patches
