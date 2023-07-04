@@ -182,11 +182,11 @@ While, in optimal condition, her kind can live upto 22 years (equivalent to 110 
 
 **Skin:** White 
 
-**Father:** Unknown (deceased)
+**Father:** Captain Ahab (pseudonym; real name unknown) (deceased)
 
-**Mother:** Unknwon (deceased)
+**Mother:** Unknown (deceased)
 
-**Height:** 3ft 7 inches (115 cm)
+**Height:** 3ft 7 inches (112 cm)
 
 **Weight:** 15 kilograms (33 lbs)
 
@@ -225,10 +225,100 @@ The cutscene happens from two perspectives:
 * Mostly, she is very sickly and pale, and further details, including her pod appearance, can be discussed or written later. 
  
 ##### Backstory (Brief)
+(To be expanded)
  From what we can make out of her story from the additional rooms unlocked in new game+, she is one of the few remaining human beings on earth, as according to documents, by a wide estimation, only 50,000 of humans survive in the entire planet. At some point, she was part of a ship carrying 23 humans that sank, and was the only one whose pod wasn't eaten up by any other creature that now dominate this planet. Her song, that she is singing, is somewhat comforting to Hestmor, which was the entire reason that it tracked her down during the entire game. The game ends on Hestmor standing near her pod, listening to the full version of her song as the camera zooms back to reveal the broken and rusted head of statue of liberty fallen on the ground, while some of the other pieces of the statues are fallen broken here and there, while the bottom part of it is presumably lost to sea, or some other shore. As the new game + info suggests, that at some point statue of liberty broke during a violent war, which is partially responsible for humanity being almost reduced to a limited few, and the increase of habitation and rapid takeovers but mutated creatures.   
 
+##### Yuna's Pod
 
-### Patches 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c0661936-7e09-4124-8619-99e3e1ddb9f3)
+
+**Name Of The Pod:** Filerma 89-97, Unit 2
+
+**Dimesions:** 150 cm tall, 250 cm deep, and 160 cm wide. 
+
+**Special Equipments Inside:** 
+* Heart rate monitor
+
+* Electrodes to Yuna's chest that is connected to Heart rate monitor (see image below) 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/84c079ea-bb53-4f37-a7c3-c2a686be394a)
+
+* An oxygen mask that is connected to a hole at the bottom.
+
+**Special Equipment Outside:** 
+
+* A car like ac grid at the bottom (this is attached to the oxygen grid outsidde)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9c58b6b5-5360-4a94-88c4-9c3e66f0ee8a)
+
+* Blue Colored walls that are shaped like organs, akin to how the walls of the spaceship from Alien (1979) is shaped. While it is clearly made out of metal substance (possibly aluminium, but you are free to deviate). 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f4d14460-08f3-4504-909b-a3c6a54d318a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/716cf53b-5d24-499d-9e8b-ebbae8b9630b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d5fccf9b-c401-4f4e-bd3a-cdc91422959c)
+
+* Algae/mould growing on the blue metal. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7718b431-b84e-4e16-85a9-203cc538f5ec)
+
+* On the bottom of the pod, tree vines could be seen wrapped around. Around it, some flowers grow. 
+
+* A pod glass with a few minor cracks (see the alien pod image again for reference).
+
+* There are also six exhaust ports (three to the left and three to the right) on the pod, and in all of them, tree vines could be seen entering it (as this serves as an explanation of Yuna's voice reaching underneath, as all of them, are being propogate by the vines). There is obvious death star exhaust port image reference for this. But feel free to experiment. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/03ac6cbc-c3f1-43cc-9dfb-dc9797b9e04e)
+
+**Commissioning Date:** January 2, 2040 
+
+**Manufacturing Date:** July 27, 2048 
+ 
+**Age:** 3 years 9 days
+
+**Damage Specifications:** Minor damages to the bottom of the pod and to the glass during ship crash. A few scratch marks can also be seen on the bottom. Otherwise, due to tensile strength of the unit 2 pods, it was much safer than most pods. 
+
+**Average time for manufacting:** Due to lack of human resources, it takes upto 3-4 years of constant work for a pod of this strength to be made. 
+
+###### Lore
+
+####### History Of Creation 
+
+There only exist three of these pod in the world. One still exists in the Mountains Of Harkanas, in the settlement of Laois-póli, and the third one was in shrine of Athena, in the city of Atlanta. However, the city sank in the year of 2079, after Hurricane Gemina, a category 6 hurricane, and Tsunami Tibika, a tsunami of 7,800 ft height, collectively destroyed and sank the entire continent of North America. North American population had already dwindled to 150 million people (82 million in USA, 29 million in Canada, 12 million in Mexico, 5 million in Honduras, 4 million in Nicaragua, 3.7 million in El Savador, 3.1 million in Costa Rica, 3 million in Guatemala, 2.5 million in Puerto Rico, 1.7 million in Panama, 1.3 million in Jamaica, 1.2 million in Haiti, 1.1 million in Dominican Republic, 1.1 million in Cuba, 570000 people in Belize, 100000 people in Bahamas, 5000 people in Trinidad And Tobacco, 2000 people in Antigua & Barbuda, 800 people in Curacao, 500 people in Saint Lucia, 432 people in Grenada, 120 people in Barbados, 75 people in Martinique, 60 people in Saint Vincent & Grenadines, 35 people in Dominica, 12 people in Cayman Island, 10 people in Saint Kitts & Nevis, 10 people in Anguilla, 8 people in Aruba, 7 people in Collectivity of Saint Martin, 5 people in Saint Pierre and Miquelon, 5 people in Guadeloupe, 5 people in Sint Maarten, 4 people in Turks and Caicos Islands, 4 people in Saint Barthélemy, 4 people in Montserrat, 3 people in Caribbean Netherlands, 2 people in Bermuda, 2 people in Greenland, 2 people in Alaska, 1 person British Virgin Island, and 1 person in US Virgin Island) after the already tragic War of Athena that resulted in the fall of Statue Of Liberty in 2051 and the spread of Variety-9 Helios in the air. 
+
+The first prototype of this version of pod started construction in July 3 2074 and was completed in August 12 2077 in Atlanta, under the commission of an aging Athena as her last wish before her death, just two years before Hurricane Gemina and Tsunami Tibika, and four months after Athena's death.
+
+The architects who worked on its planning were: Terrence Smith, Julius Samaras II, and Hayley Kiyoko Jr. 
+
+Julius Samaras II took his life on December 21 2075, in the middle of its construction due to ongoing battle with depression and existential crisis in the dying world, and so, the top right port of the first ever pod, has the word Julius X Terrence engraved on it. 
+
+Hayley Kiyoko Jr. perished away in the Gemina + Tibika tsunami of 2079. She was the one responsible for the pods completion in 2077. She was in hiding from a cannibalistic group, and was living in a nuclear bunker. At the time of her death, she was crushed under her own food supply, and then was taken away by the hurricane.  
+
+Terrence Smith left Atlanta in December 20 2076, on the one year eve of Julius's suicide. After spending three days in Haiti, he traveled to Europe to live in the Island of Laois-póli (formerly known as Iceland). Where he married Kanika Tripathi in 2079 and lived with her till their divorce in 2081, and then lived with Liu Tsai until his death from pancreatic cancer in September 2 2098, at the age of 78. 
+
+The laborers who worked on its building were: Warwick Smith, Abel Johansson, Ryan George Jr., Misty George, Luke Westaway Jr., and Junichiro Murakami. 
+
+Warwick Smith died of pneumonia on July 22 2075. He was just 16 at the time of his death, and was dating Amanda Cristoff, niece of Ryan George Jr. .
+
+Abel Johnson and his wife, Karishma, was murdered by his own son on August 22 2078, due to starvation. He died at the age of 51. His son, Sean Johnson, was too cannabalized by a unknown assiliant on December 30 2078.
+
+Ryan George Jr. died in a construction accident of the pod in January 2 2075. His work was succeeded by his daughter Misty George two months after his death, but she too was killed in another construction accident, when she was electrocuted by an open wire on January 2 2076. Exactly one year after the death of Ryan. Amanda Cristoff, his niece and the only other surviving member, accompanied Terrence Smith to Laois-póli on December 20 2076, where she lived until Feburary 9 2110, where she died of breast cancer at the age of 51. The only other living member at the time of her death was her wife, Ganzorig Ganbaatar, who herself perished on March 25 2132 in a boating accident near the pacific ocean. She was 92 at the time of her death. At the time of her death, Amanda had a heart locket on her neck. Inside it were two photos. Her love of the past: Warwick, and her love of the present: Ganzorig. 
+
+Luke Westaway Jr. and Junichiro Murakami were responsible for the completion of the pods as laborers. Both were famously known as best friends, and it is said, when news of the Tibika Tsunami came and knowing there was no way for them to survive, they shot each other with the gun at the same time. Taking each other's life.  
+  
+Additonal Scientific supervision was done by Athena and a scientist names, Isa Medina. 
+
+Isa Medina was one of the top scientist in all STEM services, and was constantly inquired regarding workings of the pod. Her work on Helios genetic theory, pythagores-fillpa formula, and carbon pesticide theory is still archived in Laois-póli under replication done in 2075, however, the original copies were lost in 2079, after the Gemina + Tibika disaster. She was also known to be a big flirt, and married to June Tsubaki from 2052-2055, Ronald Hogan from 2056-2063, Ryan George Sr. from 2064-2065, Ryan George Jr. from 2065-2071, June Shaukat II from 2072-2073, and Judd Hikari from 2073-2079. She also dated Pedro Pietro, Yasagi Murakami, Izumi Goldstein, Aryan Tripathi, and Yoko Matsumoto at unconfirmed points. She was also confirmed to have at some point to have sexual encounters with Hibiki Chantel, Petra Pietro (the wife of Pedro Pietro), Priscella Pietro (oldest daughter of Pedro Pietro), and Jade Tunic. There are other 25 rumored, but never confirmed. She is also rumored to have mothered 5 children secretly, but none were ever claimed. Warwick is rumored to be one such child, though his father, John Smith (died 2071), refused any sexual involvment with her. However, Isa was noticeably distraught on Warwick's funeral, more so than Amanda Cristoff.               
+
+The pod's working prototype was named after her departed daughter, Cassandra. Initially, Athena's body was to be put under this pod for preservation, but around the same time, due to a lack of food supply [partly because of food running shortage after the route of food transportation was blocked by a landslide], the people of Atlanta resolved to cannibalizing their newly dead leader. 
+After two years of barely gathering food supplies and in increase of cannibalism, Atlanta drowned, alongside the entirety of USA and North America (Certain northern South American countries like Hell-Island [formerly known as Venezuela], Colombia, Guyana and Sumeru [formerly known as Suriname] were also affected heavily), and the grand total of population in North America was reduced to ZERO. 
+
+The one in Laois-póli, was made somwhere around 2085, and the blueprint was first transfered in 2075, and an updated blueprint was taken by Terrence Smith in 2076. Terrence was in contact with Hayley till their conversation cutoff in 2078, and never received the final updated draft that was ordered. The current pod there, is just a replica of draft 15.2.4. It is rumored that if draft 16.0.3 had arrived, the pod would've been even stronger. 
+
+The current one that Yuna is in, was comissioned by Captain Ahab (pseudonym taken from the novel Moby-Dick; real name kept secret in documents) for his voyage to kill the monster of Cremos, who resided somewhere in the Indian Ocean. He took his 3 year old infant daughter (mother name kept secret in documents) and 23 other men with him to the voyage. However, after several difficulties from creatures living in Pacific Ocean to internal ship failure and changes in Cremos's supposed location and other environmental difficulties, three years into his voyage, the ship, named Perseus, crashed 120 kms from the Island of Siwang zhi men (Chinese for death's door) on a random rock, and was then attacked by the creatures of Tigamura and Tigamita. There, 20 people died, leaving only Captain Ahab, his daughter Yuna, and ship caterer Jimmy Yang (pseudonym) alive. Captain Ahab and Jimmy separated from Yuna during the voyage. Captain Ahab and Jimmy were in a Unit-1 pod, which was impacted more by the force of the water, in comparison to the heavier Unit-2 pod. So, they landed to the northern side of the island, and Yuna to the southern. Both Ahan and Jimmy believed that Yuna was dead, and so tried to survive among its creatures, whom, as they observed, were playing around too much with the dead bodies of their crew and exploration parties of long ago. Captain Ahab and Jimmy separated around the shrine of Old Testament of Zagara, where Jimmy was sacrificed. And Ahab ran inside to Hestmor's cave, where he died in a pit.                      
+
+
+
+
+### Patches
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/780caa8b-ea18-4027-a86a-45e85c8c2205)
 
@@ -288,7 +378,7 @@ The cutscene happens from two perspectives:
 ### Lore And Stuff
 
 Patches belong to the same species as Hestmor, and so have lived a very similar life. At some point, he grew obsessed with wrapping human faces around his skin, and so he became obsessed to the point that he even killed his brother and sisters, when they tried to eat one of the human skins for food. He is know to lure monsters alike into the pit, so he could throw them down to the spider pit, where spider mother (the boss of said bonus level), can devour them. In response to his loyalty, spider mother shares with his whatever human corpses she could find, just so he can keep his obssession alive. Some say, though spider mother is giant in size, she too fears patches turning on her someday.   
-
+ 
 ### Biological Specifications 
 
 (Note: inner workings, not much affect on design, but still ideas can come out of this, and otherwise it is just cool specifications to be added to lore documents. Also, most of this is just copy paste of Hestmor.)
