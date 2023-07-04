@@ -636,8 +636,8 @@ Actions | Retro   (PC) | Modern   (PC) | Retro   (Controller) | Modern   (Contro
 -- | -- | -- | -- | --
 Walk Forward (Right Side) | Right Arrow | D | D-pad Right | Analog Right
 Walk Forward (Left Side) | Left Arrow | A | D-pad Left | Analog Left
-Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | L1 + D-Pad Right | Analog Right (Tilt All The Way To Right)
-Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | L1 + D-Pad Left | Analog Left (To All The Way To Left)
+Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | Press Select Button To Toggle Between Run and Walk | L3 Right
+Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | Press Select Button To Toggle Between Run and Walk | L3 Left
 Jump | Z | Space | X | X
 Slide    (Note: If Direction Button are not pressed, then Hestmor will slide   whatever direction his sprite is facing to) | Space | Left Ctrl | Circle | Circle
 Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up
@@ -1107,12 +1107,12 @@ Melee (Glory Kill) | Left Ctrl (when near an enemy in glory   kill state) | Mous
 Pick Up Gun / Drop Gun | X (Keyboard) | Mouse Click 2 | Triangle | Triangle
 Growling | X (Keyboard) | Mouse Click 2 | Triangle | Triangle
 Shoot Gun | Left Ctrl | Mouse Click 1 | Square | R1
-Aim Upwards | W | Mouse Aiming Up | L2 + D-Pad Up | L2 + Analog Up
-Aim Downwards | S | Mouse Aiming Down | L2 + D-Pad Down | L2 + Analog Down
-Aim Diagonal Up-left | W + A | Mouse Aiming Left Sideways Up | L2 + D-pad Up + D-pad Left | L2 + Analog Sideways Up-Left
-Aim Diagonal Up- Right | W + D | Mouse Aiming Right Sideways Up | L2 + D-pad Up + D-pad Right | L2 + Analog Sideways Up-Right
-Aim Diagonal Down-left | S + A | Mouse Aiming Left Sideways Down | L2 + D-pad Down + D-pad Left | L2 + Analog Sideways Down-Left
-Aim Diagonal Down-Right | S + D | Mouse Aiming Right Sideways Down | L2 + D-pad Down + D-pad Right | L2 + Analog Sideways Down-Right
+Aim Upwards | W | Mouse Aiming Up | L1 | Right Analog Up
+Aim Downwards | S | Mouse Aiming Down | R1 | Right Analog Down
+Aim Diagonal Up-left | W + A | Mouse Aiming Left Sideways Up | L1 + L2 | Right Analog Sideways Up-Left
+Aim Diagonal Up- Right | W + D | Mouse Aiming Right Sideways Up | L1 + R2 | Right Analog Sideways Up-Right
+Aim Diagonal Down-left | S + A | Mouse Aiming Left Sideways Down | R1 + L2 | Right Analog Sideways Down-Left
+Aim Diagonal Down-Right | S + D | Mouse Aiming Right Sideways Down | R1 + R2 | Right Analog Sideways Down-Right
 
 
 
