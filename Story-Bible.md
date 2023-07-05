@@ -160,7 +160,7 @@ While, in optimal condition, her kind can live upto 22 years (equivalent to 110 
 * Thought Processes: Hestmor is of a species that is extremely introverted, and while face no danger from light due to any physical weakness, they prefer darkness and isolation. They are also aggressive in nature when provoked, however, they are capable of showing sadness for a dear dead one or excitement for little things.     
 
 
-## Non-Player Characters
+## Non-Playable Characters
 ### Yuna
 ![thumb-1920-781291](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/53e59faa-3581-471e-8828-c652d8ddc41a)
 
@@ -512,7 +512,94 @@ Now, there is another, rather unique gender to tupois called Killforesta, and th
  
 * Thought Processes: As observed by humans, Tupois have shown signs of panic and fear, when attacked, and they are attracted to honey a lot. However, "higher emotions" like joy, somber, or existential crisis, have been debated among the few scholars that have survived the apocalypse.     
  
+### Captain Ahab 
 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/07a8ab9a-ccbc-403f-9533-eb6d113358d9)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/802b5c2a-bf4f-4ce6-9fbc-a4a217f188ae)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bb7b1ef6-2d9d-4d98-bebe-9212516dd3c8)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/decdd1a3-b938-46f3-a6b9-7abf4482215b)
+
+
+**Full Name:** Captain Ahab (real name unknown)
+
+**Role:** Dead NPC sprite
+
+**Gender:** Male
+
+**Age:** 55 years  
+
+**DOB:** December 7 2095 
+
+**Race:** Japanese
+
+**Skin:** White 
+
+**Father:** Unknown (presumed deceased)
+
+**Mother:** Unknown (presumed deceased)
+
+**Height:** 6ft 1 inch (185 cm) 
+
+**Weight:** 82.5 kg (182 lbs) 
+
+**Shoe/Feet Size:** 11 (Us Parameter)/ 44.5 (EU Parameter)
+
+**Eyebrow Shape:** flat
+
+**Eye Color:** black with white circles
+
+**Haircut:** Long Hair, Giant Beard
+
+**Hair Color:** Black With Strands Of White
+
+**Special Characteristics:** Has a scar across his face, courtesy of Cremos.
+
+#### Appearances and animation nuances 
+##### Animation
+* The character only appears as a dead body in stage 1. His ribs are popping out of his chest, and his eyes have a shocked look to them.
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/10547dea-1bca-402e-a0ee-cae86026568c)
+
+* About the open rib cage, I found this not violent photo below to give some idea. I did found some more gruesome photos, but they were too gruesome even for me, so thankfully we have this photo of just a projector on someone's skin. So to give the idea, his rib cage would be piercing out like this, and while remenants of his skin would be there, it would also be bleeding and other stuff, but yeah, I think this photo gives you an idea without scarring you for life. XD
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/61b07bd3-182c-43a7-8c26-aa1b2b51653e)
+
+* I do have plan of maybe adding a photo CG of him with Yuna as a collectible or unlockable, but even if we go with it, that is something for later stage. Currently, his dead body is the one in the question here, since the entire story of Captain Ahab plays out in reverse. In that, the player finds Captain Ahab's diary entry #12 in the first stage (where he died), and his diary entry #1 in the last stage. So, in order for this play out in reverse (which makes sense for the story parallel, as Hestmor is venturing **out**, while Ahab was venturing **in**), we will need his dead body first and foremost. 
+
+##### Appearance
+* Captain Ahab is a muscular man in his 50s. He was a military veteran, so he has built body.
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1c15e09a-fd94-4b1b-8661-9ecc96b40836)
+
+* He has a giant old scar across his face, courtesy of his encounter with Cremos, 8 years ago from the current timeline. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/89a57143-d423-457d-95ed-df8553f9400e)
+
+* Like this image of Keanu Reeves, his hair are mostly black, but you can make out white strands on them. Same thing goes for his beard.
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b234f6da-366f-4c9c-ad39-041f6a31f876)
+
+*  His hand suggests that he had done a lot of manual labor in his life time. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2aa47f9c-d930-47b6-9032-168be279b2f3)
+
+* His uniform suggests a high ranking in military, though it is at this point 20 years old, and is very BADLY maintained. So the patches are all off, there are stands of hair and dandruff on it, some parts of it are torn apart and patched manually with other clothes, and some parts of it are just plain missing. The bottom image is of how a well maintained military uniform may looking like. You have to ruin it! 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f2e55abd-b8f6-48b9-9b2a-9f9711d8dba1)
+ 
+
+
+##### Backstory (Brief)
+
+Little is known about Captain Ahab, outside of the fact that one day in 2128, he washed up ashore on Laios-poli. He was wearing a general uniform (which was suspiciously young for his age)  at that point, though because of missing patches and decorations, nobody was able to determine which country he belonged to, until Ahab claimed to stem from Japan, though his efficiency in speaking English, Turkish, Chinese, Korean, and Russian made people question if he was actually chinese or korean, and was hiding his identity due to both countries having bad reputation in their involvement with The Parrots during the war of long ago. Ahab recorded his birth of 2095, but questions have also been brought on that birth year, since Ahab's tendency to reference pop culture events of early to late 2010s like Selena Gomez or Avengers Endgame, has brought in question on his age, despite his physical appearance matching his supposed age.
+His never revealed his real name (though it is rumored that the top level people in Laios-poli were made aware of his name), and always referred to be called by the name of Ahab, named after the famous character in Moby-Dick by Herman Melville. 
+Ahab joined the Laios-poli exploration group sometime in June of 2131, where he helped out first as deck consultant, before quickly rising to the ranks of captain in 2135. For 5 years, he lead a ship named **Rajkumar**, to various expeditions. 
+At somepoint in 2040, Rajkumar ran into the land of Cremos, where the infamous and feared demon killed all of Ahab's crew, except for Ahab himself. Who hid under a pod and later washed ashore in Africa. There, after spending 2 years healing Ghana and having first prototype of the ship Perseus being made by a local architect and concept artist named Yaw Owusu, he was safely transported back to Laios-poli, where he foretold the story of his encounter with Cremos. After that, he lead a three year campaign of getting the dead bodies or memorabilia of his comrades back from the land of Cremos, which was an unsuccessful campaign, which resulted in Ahab funding the entire thing himself. In the middle of this, Ahab is rumored to have a sexual encounter with a mysterious woman in Bosnia. Though her name was never disclosed by Ahab, he brought a newborn daughter home with him in 2045, and named her Yuna. 
+With a three year old Yuna and 23 other crew members, Ahab lead a secret campaign with Perseus to find the dead bodies of his dead comrades, while secretly harboring a grudge to kill Cremos himself. However, here is a thing. The land of Cremos is not a solid piece of land, but in itself a creature. The entire island is just the back of a Megaladon sized creature called Viyu-magara, who is ever moving, and houses Cremos and other creatures in his shell (which is the land). So tracking down this creature made Ahab and his crew lost for three years, before they were attacked in Siwang Zhe Men, and most of the crew died and he got separated from a now 6 year old Yuna, whom he believed dead. Ahab was separated from Jimmy (the other surviving member) around Zagara's temple, and then ventured forth deeper and deeper into the place, before finally dying in hestmor's cave.   
+
+
+
+
+## Enemies 
+### Enemies Appearing In Stage 1 
+[To Be Written] 
 
 
 
