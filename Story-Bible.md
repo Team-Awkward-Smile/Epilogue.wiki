@@ -516,7 +516,7 @@ Now, there is another, rather unique gender to tupois called Killforesta, and th
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/07a8ab9a-ccbc-403f-9533-eb6d113358d9)
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/802b5c2a-bf4f-4ce6-9fbc-a4a217f188ae)
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/eba2c293-391d-4524-a3b4-734b551e5644)
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bb7b1ef6-2d9d-4d98-bebe-9212516dd3c8)
 
