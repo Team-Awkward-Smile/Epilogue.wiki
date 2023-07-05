@@ -37,7 +37,7 @@ stateDiagram-v2
     LookUp --> Idle
 ```
 
-Here's a more in-depth explanation of each State:
+Here's a more in-depth explanation of each State. Properties tagged with a 📤 are editable from the Editor, allowing their values to be changed without changing the code.
 
 ## Idle
 The main state. Will trigger the Idle animation on enter. Can transition to the following states:
@@ -56,7 +56,7 @@ Triggers the Walking animation, and applies a horizontal velocity to the charact
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
 - **Run**, if the Toggle Run key is held down while moving
 
-> Default Speed: 100
+> - **Speed**: 100 📤
 
 ## Run
 Triggers the Running animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. Can transition to the following states:
@@ -66,20 +66,26 @@ Triggers the Running animation, and applies a horizontal velocity to the charact
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
 - **Walk**, if the Toggle Run key is not being held down while moving
 
-> Default Speed: 200
+> **Speed**: 200 📤
 
 ## Crouch
-Triggers the Crouch animation, reducing the character's Main HitBox size (the HitBox used to determine collision against the world). In the future, will also the character's HurtBox size (the HitBox used to detect attacks that hit the character). While Crouching, the character cannot move. Can transition to the following states:
-- **Idle**, if the Crouch key is released
+Triggers the Crouch animation, reducing the character's Main HitBox size (the HitBox used to determine collision against the world). In the future, will also the character's HurtBox size (the HitBox used to detect attacks that hit the character). While Crouching, the character cannot move. After a short delay, the camera will pan down to show what's beneath the character, and will remain lowered until the Crouch key is released. When this happens, the camera will return to it's original position, ending the State on arrival. Can transition to the following states:
+- **Idle**, if the Crouch key is released. The transition will only happen when the camera reaches it's original position
 
-> Default Transition: 0.4 s to crouch/un-crouch. Other actions are blocked during this time
+> - **Transition**: 0.4 s to crouch/un-crouch. Other actions are blocked during this time
+> - **Camera Movement Start Delay**: 0.5 s 📤
+> - **Camera Ending Position**: 75 units below Hestmor
+> - **Movement Duration**: 0.5 s 📤
+> - **Return Duration**: 0.2 s
 
 ## Slide
 Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide begins, the length of the snap of the CharacterBody2D used by the character is increased, so that the character can slide down slopes without leaving ground. When the slide ends, the snap length is returned to it's previous state. Also when sliding, the character will be faster when going down a slope. Going up a slope when sliding reduces the character's horizontal speed, but maybe it should be blocked. Can transition to the following states:
 - **Idle**, after sliding for the full duration of the state (0.5 second by default), or by pressing the Up key during the slide. 
 - **Jump**, by pressing the Jump key while sliding
 
-> Default Speed: 220. Default Duration: 0.5 s. Default Transition: 0.3 s to stand up (other actions are blocked during this time)
+> - **Speed**: 220 📤
+> - **Duration**: 0.5 s 📤
+> - **Transition**: 0.3 s to stand up (other actions are blocked during this time)
 
 > **Note**
 > Maybe transition to the Fall state if the player slides off of a platform? For now, the slide continues as normal
@@ -90,7 +96,7 @@ Triggers the animation of the character leaving ground. On enter, the character'
 - **Idle**, if the character hits the ground while ascending (for example, by jumping towards a slope)
 - **Grab Ledge**, if the character touches a ledge. A ledge is a wall that does not reach the full height of the character
 
-> Default Speed: -400 (moves Hestmor up). The duration depends on the initial speed and distance to the ground
+> - **Speed**: -400 📤
 > ⏹ The Ledge Grabbing mechanic still needs some work
 
 ## Fall
@@ -121,7 +127,7 @@ Still under development. Will trigger the Melee Attack animation, which controls
 No animations exist for this State for now. After a short delay, pans the camera upwards. The camera remains raised until the Look Up key is released, making the camera return to it's original position and ending the State. While this State is active, the player cannot move Hestmor. Can transition to the following states:
 - **Idle**, after the Look Up key is released and the camera returns to it's original position
 
-> - **Start Delay**: 0.5 s for the camera to start moving. 
-> - **Ending Position**: 100 units above Hestmor. 
-> - **Movement Duration**: 0.5 s for the camera to reach it's destination. 
-> - **Return Duration**: 0.2 s for the camera to return to Hestmor and end the State
+> - **Camera Movement Start Delay**: 0.5 s 📤
+> - **Camera Ending Position**: 100 units above Hestmor 📤
+> - **Camera Movement Duration**: 0.5 s
+> - **Return Duration**: 0.2 s
