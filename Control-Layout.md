@@ -28,6 +28,8 @@ Growling | X (Keyboard) | Mouse Click 2 | Triangle | Triangle | ❌
 Shoot Gun | Left Ctrl | Mouse Click 1 | Square | R1 | ❌
 Aim Upwards | W | Mouse Aiming Up | L1 | Right Analog Up | ✔️
 Aim Downwards | S | Mouse Aiming Down | R1 | Right Analog Down | ✔️
+Aim Left | A | Mouse Aiming Left | L2 | Right Analog Left |
+Aim Right | D | Mouse Aiming Right | R2 | Right Analog Right |
 Aim Diagonal Up-left | W + A | Mouse Aiming Left Sideways Up | L1 + L2 | Right Analog Sideways Up-Left | ✔️
 Aim Diagonal Up- Right | W + D | Mouse Aiming Right Sideways Up | L1 + R2 | Right Analog Sideways Up-Right | ✔️
 Aim Diagonal Down-left | S + A | Mouse Aiming Left Sideways Down | R1 + L2 | Right Analog Sideways Down-Left | ✔️
