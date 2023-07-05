@@ -15,7 +15,7 @@ Jump | Z | Space | X | X | ✔️
 Slide    (Note: If Direction Button are not pressed, then Hestmor will slide   whatever direction his sprite is facing to) | Space | Left Ctrl | Circle | Circle | ✔️
 Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up | ✔️
 Crouch | Down Arrow | S | D-Pad Down | Analog Down | ✔️
-Look Up | Up Arrow | W | D-Pad Up | Analog Up | ❌ 
+Look Up | Up Arrow | W | D-Pad Up | Analog Up | ✔️ 
 
 ## Combat
 
