@@ -560,24 +560,30 @@ Now, there is another, rather unique gender to tupois called Killforesta, and th
 #### Appearances and animation nuances 
 ##### Animation
 * The character only appears as a dead body in stage 1. His ribs are popping out of his chest, and his eyes have a shocked look to them.
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/10547dea-1bca-402e-a0ee-cae86026568c)
 
 * About the open rib cage, I found this not violent photo below to give some idea. I did found some more gruesome photos, but they were too gruesome even for me, so thankfully we have this photo of just a projector on someone's skin. So to give the idea, his rib cage would be piercing out like this, and while remenants of his skin would be there, it would also be bleeding and other stuff, but yeah, I think this photo gives you an idea without scarring you for life. XD
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/61b07bd3-182c-43a7-8c26-aa1b2b51653e)
 
 * I do have plan of maybe adding a photo CG of him with Yuna as a collectible or unlockable, but even if we go with it, that is something for later stage. Currently, his dead body is the one in the question here, since the entire story of Captain Ahab plays out in reverse. In that, the player finds Captain Ahab's diary entry #12 in the first stage (where he died), and his diary entry #1 in the last stage. So, in order for this play out in reverse (which makes sense for the story parallel, as Hestmor is venturing **out**, while Ahab was venturing **in**), we will need his dead body first and foremost. 
 
 ##### Appearance
 * Captain Ahab is a muscular man in his 50s. He was a military veteran, so he has built body.
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1c15e09a-fd94-4b1b-8661-9ecc96b40836)
 
 * He has a giant old scar across his face, courtesy of his encounter with Cremos, 8 years ago from the current timeline. 
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/89a57143-d423-457d-95ed-df8553f9400e)
 
 * Like this image of Keanu Reeves, his hair are mostly black, but you can make out white strands on them. Same thing goes for his beard.
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b234f6da-366f-4c9c-ad39-041f6a31f876)
 
 *  His hand suggests that he had done a lot of manual labor in his life time. 
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2aa47f9c-d930-47b6-9032-168be279b2f3)
 
 * His uniform suggests a high ranking in military, though it is at this point 20 years old, and is very BADLY maintained. So the patches are all off, there are stands of hair and dandruff on it, some parts of it are torn apart and patched manually with other clothes, and some parts of it are just plain missing. The bottom image is of how a well maintained military uniform may looking like. You have to ruin it! 
