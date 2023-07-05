@@ -9,6 +9,7 @@ stateDiagram-v2
     Idle --> Jump
     Idle --> Fall
     Idle --> Melee_Attack
+    Idle --> LookUp
     Walk --> Crouch
     Walk --> Jump
     Walk --> Fall
@@ -33,6 +34,7 @@ stateDiagram-v2
     Grab_Ledge --> Climb_Ledge
     Climb_Ledge --> Idle
     Melee_Attack --> Idle
+    LookUp --> Idle
 ```
 
 Here's a more in-depth explanation of each State:
@@ -114,3 +116,12 @@ No animations exists for this state yet, and the implementation is very rough. T
 ## Melee Attack
 Still under development. Will trigger the Melee Attack animation, which controls the attack hitbox and duration. Can transition to:
 - **Idle**, when the attack animation finishes
+
+## Look Up
+No animations exist for this State for now. After a short delay, pans the camera upwards. The camera remains raised until the Look Up key is released, making the camera return to it's original position and ending the State. While this State is active, the player cannot move Hestmor. Can transition to the following states:
+- **Idle**, after the Look Up key is released and the camera returns to it's original position
+
+> - **Start Delay**: 0.5 s for the camera to start moving. 
+> - **Ending Position**: 100 units above Hestmor. 
+> - **Movement Duration**: 0.5 s for the camera to reach it's destination. 
+> - **Return Duration**: 0.2 s for the camera to return to Hestmor and end the State
