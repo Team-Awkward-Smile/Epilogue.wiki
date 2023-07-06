@@ -79,7 +79,7 @@ Triggers the Crouch animation, reducing the character's Main HitBox size (the Hi
 > - **Return Duration**: 0.2 s
 
 ## Slide
-Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide begins, the length of the snap of the CharacterBody2D used by the character is increased, so that the character can slide down slopes without leaving ground. When the slide ends, the snap length is returned to it's previous state. Also when sliding, the character will be faster when going down a slope. Going up a slope when sliding reduces the character's horizontal speed, but maybe it should be blocked. Can transition to the following states:
+Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide starts, the value of `FloorMaxAngle` of the character will be set to 0, meaning it cannot go up slopes, and will move faster when going down slopes. After the slide ends, the value of `FloorMaxAngle` will be set to 45, returning the slope interaction to it's default. Can transition to the following states:
 - **Idle**, after sliding for the full duration of the state (0.5 second by default), or by pressing the Up key during the slide. 
 - **Jump**, by pressing the Jump key while sliding
 
