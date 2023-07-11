@@ -756,6 +756,146 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
   * A locket around his neck. This locket's string is made of cut guts, and ties together four shiny pieces of stone shapes: The Moon (signifying the birth of Old Testament Zagara on a crescent moon night), The Hand (Signifying the birth of Old Testament priests through the veins of Old Testament Zagara), The Eye (signifying the moment of Old Testament's Death, as he foretold to them at his birth), and The Tree (signifying the rebirth of Old Testament through the blood supply in Forest Of Veins).   
 
+### The New Testament Priest Of Zagara
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/96b3d35f-cd74-4bf4-bd79-4c45f4a4b12c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e04de511-0ac4-46d4-896a-01d91c52d91c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6d45e9da-d83a-4b57-b2aa-5df7d2b9887d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/725c83fa-b7e4-4f12-8396-0b6484bb2d0c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/dec4b107-a509-4317-bcbe-1f6c78784c9c)
+
+
+**Biological Name:**  5-6 Erethizon dorsatum, 7-9, Di-organism, Canis lupus, 61-isotope Uranium Dioxide
+
+**Possibly Mutated from:** Wolf, Uranium, Porcupine, Additional Mutation From Exposure To Plutonium 
+
+**Gender:** All Males 
+
+**Age:** 9 year old (They are in their prime youth)
+
+**DOB:** August 8, 2142 
+
+**Height:** 8ft 7 inches (261 cm) 
+
+**Weight:** 171 kgs (376 lbs)
+
+**Creature Type:** Evolved Priests
+
+**Voice Type:** Gruff Voice, Demonic Chanting voice, Werewolf Growl
+
+**Eating Habits:** Essence of Creatures
+
+**Special Interest:** Recording History and Mantras in Books 
+
+**Description:** An evolved form of priest of Zagara, they rule the island of Siwang Zhe Men and the members of old testament. While the old testament priests wear red robes, they wear white. They believe in the power of purification through control. If all thoughts and all wills of all the creatures on  the planet were assimilate into one being, i.e., the new testament of Zagara, then the world can once again standstill into a new state of sanctity. They are buff and in prime of their youth, and have hair that is colored golden.
+
+#### Appearance
+##### Front-End
+
+* Mostly, shape wise they are similar to Old Testament priest, however they are muscular and have golden hair. 
+
+* Their arm is also muscular. 
+
+* Their mouth is sharp and shiny. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1b948e06-4fdc-4afb-ae57-c0384c3a0840)
+ 
+* They don't carry staff, instead, they carry books in left hand and knife in other hand. 
+
+  * The books are leatherbound, and made of flesh skin of creatures. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a097e94d-1e6c-421f-a9b7-717b35396c48)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/921fb959-3e5a-40d5-9186-e330f04b6233)
+
+  * The knife's handle is made of bones (I am unable to find a relevant reference, but think of the texture of this gun from Scorn being used as a knife handle).
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/519c3db4-f0e4-4f19-b9f2-cf68ecef832d)
+
+* **Important One:** They do not have a sigil on their forehead. And the sigil is not same as the old testament priest. The sigil the old testament priest wears are sigil of destruction, while the sigil new testament priest wears are sigil of Assimilation. Both sigils may need concept, from both my end and/or Lorenzo.
+
+##### Back-End
+
+* Unlike old testament priest, who have sigil of destruction on their red cloth, the new priest have sigil of assimilation on their white cloth.
+
+* They too have spikes, but their spikes are much thicker and longer in compared to the thin spikes of the Old Testament Priest (look at the image below).
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b6f05add-0d82-4f19-ad9a-c92e4313f214)
+
+* Their back if we ever show them, is similar to Old Testament Priest, but again, with yellow hair and buff body, because of their youth and mutation with Plutonium. 
+
+* Their legs are also similar to Old Testament Priest.
+
+
+#### Creature Behavior and Animations
+* Them flipping through the page of a book.
+
+* One of them stabbing an old testament priest with the knife. 
+
+
+* Them raising their arms in the air like Moses. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8ce7edfb-b6b9-4361-ad88-4de8ed300a74)
+
+* Them getting eaten by New Testament Zagara before final boss fight (would be further elaborated in the script and Zagara's entry)
+
+#### Lore And Stuff
+
+##### The Creation Of New Testament (According To The Records Of New Testament)
+[TO BE ADDED]
+
+##### The Discovery Of Ignasia
+[TO BE ADDED]
+
+##### The First Scientific Lab
+[TO BE ADDED]
+
+##### The First Book
+[TO BE ADDED]
+
+##### The First Knife
+[TO BE ADDED]
+
+##### The Death Of Old Testament (According To The Records Of New Testament)
+[TO BE ADDED]
+
+##### The Closing Of Forest Of Veins
+[TO BE ADDED]
+
+##### The Civil War With The Old Testament (According To The Records Of New Testament)
+[TO BE ADDED]
+
+##### Updating The Current Parasite
+[TO BE ADDED]
+
+##### Creation Of Interconnection Through Blood
+[TO BE ADDED]
+
+##### Taking Over Siwang Zhe Men
+[TO BE ADDED]
+
+##### Abduction Of Other Creatures Through Seas
+[TO BE ADDED]
+
+##### The Hopes Of Killing Cremos To Widen Assimilation
+[TO BE ADDED]
+
+##### The Suspicion Of A Coup
+[TO BE ADDED]
+
+#### Biological Specifications 
+* Breathing: Similar To Old Testament.
+* Feeding: While they too feed on blood, they are capable and have shown interest in eating flesh of other creatures and plants, including red berries. 
+* Hydration: Blood.
+* Digestion: While the digestion of blood is similar to Old Testament, the taking of other food items is similar to snakes or Tupois. They chew them, secrete them for their juice which is then broken down into blood particles into their veins, and then thrown out of their mouth.
+* Reproduction: No Sex. No Bitches. Only God Zagara.
+* Toxic Waste Disposal: Physical Waste like berries and flesh thrown out of mouth. Liquid blood waste through the process of cutting nerves and spilling the blood on a stone monument, similar to Old Testament.
+* Thought Processes: They are smarter in comparison to old testament, and have scientific knowledge, and are capable of showing curiosity. Their pronunciation of words are also different than old testament priests, in that they pronounce several words different than Old testament priest, due to their evolution forcing their words more through throat than tongue. They believe in theory of assimilation, aka, all creatures becoming one single creature, and so they never refer to each other by any second or third person pronouns, only first person pronouns, since they all believe they are one conscious, and part of Zagara himself.     
+
 
 
 
