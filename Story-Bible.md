@@ -600,6 +600,146 @@ Ahab joined the Laios-poli exploration group sometime in June of 2131, where he 
 At somepoint in 2040, Rajkumar ran into the land of Cremos, where the infamous and feared demon killed all of Ahab's crew, except for Ahab himself. Who hid under a pod and later washed ashore in Africa. There, after spending 2 years healing Ghana and having first prototype of the ship Perseus being made by a local architect and concept artist named Yaw Owusu, he was safely transported back to Laios-poli, where he foretold the story of his encounter with Cremos. After that, he lead a three year campaign of getting the dead bodies or memorabilia of his comrades back from the land of Cremos, which was an unsuccessful campaign, which resulted in Ahab funding the entire thing himself. In the middle of this, Ahab is rumored to have a sexual encounter with a mysterious woman in Bosnia. Though her name was never disclosed by Ahab, he brought a newborn daughter home with him in 2045, and named her Yuna. 
 With a three year old Yuna and 23 other crew members, Ahab lead a secret campaign with Perseus to find the dead bodies of his dead comrades, while secretly harboring a grudge to kill Cremos himself. However, here is a thing. The land of Cremos is not a solid piece of land, but in itself a creature. The entire island is just the back of a Megaladon sized creature called Viyu-magara, who is ever moving, and houses Cremos and other creatures in his shell (which is the land). So tracking down this creature made Ahab and his crew lost for three years, before they were attacked in Siwang Zhe Men, and most of the crew died and he got separated from a now 6 year old Yuna, whom he believed dead. Ahab was separated from Jimmy (the other surviving member) around Zagara's temple, and then ventured forth deeper and deeper into the place, before finally dying in hestmor's cave.   
 
+### The Old Priests Of Zagara
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8766dd08-5f0b-4344-bd3a-d22b70328673)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b23286c2-88d5-497f-98c3-0c2016282f70)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cd2f2a80-6dbb-4482-a38a-d083e4d39a21)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/213c6844-bb56-4207-9e47-8479e90d8eb3)
+ 
+**Biological Name:** 4-4 Erethizon dorsatum, 7-4, Di-organism, Canis lupus, 54-isotope Uranium Dioxide 
+
+**Possibly Mutated from:** Porcupines, Wolves, Uranium Dioxide
+
+**Gender:** All Male
+
+**Age:** Each one of them is exactly 30 years old
+
+**DOB:** August 8, 2121 (all of them)
+
+**Height:** 7ft 1 inch (215.8 cm) (all of them)
+
+**Weight:** 55 kgs (121 pounds) (all of them are extremely thin)
+
+**Creature Type:** NPC Priests with a staff
+
+**Voice Type:** Old chanting monks meets lovecraftian monsters
+
+**Eating Habits:** Blood from the river of Cantaka in the Forest Of Veins
+
+**Religious Believes:** In the older stories and form of Zagara, that preaches the destruction of world in order to cleanse it new. Drinks solely blood in believes of reconnecting to everything pure, and there is nothing more pure than blood. Purification is the goal. They wish to take away the power that new testament of Zagara holds, and transfer that consciousness into the old carcass of the Zagara, for their own tradition to return back. When found near the Blood Sacrifical Spot, one of the old testament priest can be seen stabbing the new testament priest in the back. 
+
+**Special Interest:** Sacrifices 
+
+**Description:** Priests Of Zagara that believes in the old testament of purification through blood, destruction, and restart. Has been living under the new testament priests of Zagara and the new testament version of Zagara. Have been planning a secret coup de etat of the new testament, and in the second last stage of the game, they manage to awaken the old testament of Zagara, but are defeated by Hestmor, which results in the new testament priest taking the essence and blood flow that was secretly given to old testament corpse, and redirect it to new testament of Zagara, so he can regain his power to the fullest. They look like a mixture of wolf and a procupine, while really lacking in skins and bones. They are of 30 years of age, which is a old age for a priest of Zagara. So, their bones are weak and thin, and their lips are thin. 
+
+#### Appearance
+##### Front-End
+* The face of Old Testament Priests, resembles a mixture of a skinned-wolf with no fur. Their jawline is unusual for their faces, and certain parts of their bones poke out from their chin, though never piercing it. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fb7cb175-a703-4194-8b1f-1477df3ced4c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/79e7727c-f849-4309-aebb-7080f6fa8922)
+
+* They have yellow eyes, that can glow in the dark. While them in concept could work, they are not completely necessary for sprite work, as we can hide their eyes with the hood the priest wears.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a395896d-09e6-4952-9bf3-8d13f365bf8b)
+
+* They have the old sigil of Zagara on their forehead. I am still working and thinking on the sigils, as they would be part of their cloth as well. Though, for contextual sake, if a sigil was to be made, this is how it would be placed upon their forehead (see bottom image).
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c7bb25fd-a597-47c3-9da2-825b228eb386)
+
+* Since they are old people, their lips are thin and their teeth are crooked. (see image on the bottom)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/02ccdcd4-4ac5-40b9-8cc3-40558938bf7f)
+
+* While I have some internal debate inside my mind on whether to give them human like hands or paws, a mixture of both can work. Here are some types of hands references, that you can use to come to your own conclusion on what kind of hands can be most useful.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6d146052-eca5-4446-b9d3-250ae97ebde3)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bc901978-f43d-4087-be04-b897c44f0484)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2b27fda5-d822-4edb-8155-e80ec874882d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e5a4779-e362-49c6-832e-dff09782acab)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7e4ee7e4-f246-4334-8320-3553020d7142)
+
+* They carry a staff that is made out of bones. Think of those classic fantasy evil mages/wizards, and you get the idea. In this staff, you can make out strings of flesh acting as ropes to keep the staff together. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a3361355-c640-46c9-bd1f-0207473af10f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9999cdf1-a0d5-4ca1-82d3-994d943433dc)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/99fa1895-b56c-40cf-a366-a1eba1458949)
+
+
+##### Back-End
+* Most of their behind is covered by the robe/hood they wear. I will once again share that image from M. Night Shyamalan's The Village, to give some idea. Plus the dementors from Harry Potter as well, if that helps.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8a5fcdd3-3dab-498d-939c-5ff9b0cefb57)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6427a044-d54a-4df5-8a87-73d3deddba9b)
+
+
+* If we are to ever share their back (which I technically don't plan to, but just in case), their back would be a mixture of this back and the porcupine back like The Village.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/06f78128-91aa-49e7-9734-4d518a6d693d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5df4e157-4dcd-4dd9-bed8-96c2362f742b)
+  
+* At the spots where said porcupine pines emerges from, there is a little tearing of skin. Suggesting that it is not a natural evolution or mutation. Feel free to ask for more details if necessary. 
+
+* The feet, if we ever show them, are shaped like an Ostrich's feet but are covered in hair like a wolf's feet. Instead of nails, they have open bones at their toes that are shaped like an ostrich's nails. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ead28830-52d2-4370-945f-2a40999098e0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7261b939-4f25-419f-a909-303157c3cec2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/48120d07-7caa-4238-98a9-8251d70c20e9)
+
+
+#### Creature Behavior and Animations
+* The first animation of the priests is them tapping their sticks on the ground, in relation to the musical rhythm of "Song Of Old Testament". 
+* The second animation is of them walking, their cloth could be seen moving in accordance to that. Their leg could be seen poking out of their cloth when they walk. 
+* An animation of them hissing angrily. 
+* In a cutscene, one of them gets stabbed by a new testament priest. So a dying one.
+* A still sprite of their dead bodies. 
+* An animation of them drinking blood.   
+
+#### Lore And Stuff
+##### The Birth From Zagara 
+[TO BE ADDED]
+
+##### The Death Of Old Testament
+[TO BE ADDED]
+
+##### The Creation Of New Testament
+[TO BE ADDED]
+
+##### 2045 Conflict Of Believes
+[TO BE ADDED]
+
+##### 2048 submission and truce of Testaments
+[TO BE ADDED]
+
+##### The Creation Of Coup, and the secret Crowning Of Old Testament High Priest
+[TO BE ADDED]
+
+#### Biological Specifications 
+* Breathing: They breathe through their nose. They have a respiration system that resembles that of regular wolves and humans. In that, they have lungs. 
+* Feeding: They solely drink from the blood at River Cantaka in the Forest Of Vein, for in their belief, Zagara's blood is the only thing that is pure of taste and salvation. Zagara's blood contains a lot of radiation, but since Zagara's parasites also extract a lot of blood from other creatures, there is some merit to that, as the blood serves the same purpose as milk to humans, in that it can be considered a "complete food". So while the blood in scientific sense maybe unhealthy, since these creatures have been born out of the veins of Zagara, they are actual in a healthy. For whatever is nutritious to Zagara, is also nutritious to them. 
+* Hydration: Blood. There is nothing more tasty than Zagara's Blood.
+* Digestion: Every Priest Of Zagara, old or new, belongs to the same species, and so are able to digest blood in accordance to the first generation of priest, in that, when they first drink blood that blood goes directly to a stomach from where it is pumped onto the veins (they do not have intestines) and whenever their veins are filled with too much blood of Zagara, they cut their arms and fill them in stone monuments. When one stone monument is filled with blood, said stone monument is then mixed with melted High Carbon, and so the blood and carbon are then cooled down, and attached to the monument of Zagara (this will later be expanded upon environmental details, as they will be part of the background of both Old and New Testament boss fights.
+* Reproduction: They are asexual spawns of Zagara, so you cannot fuck them. Sorry.  
+* Toxic Waste Disposal: Blood spilled over stones. 
+* Thought Processes: The Old Testament Priests believe in Oral and monumental way of praying and historical record keeping, and shuns any modern advancement made by the new testament priests like books or preserving voices on a piece of glass (yep, I saw Dr. Stone too, how can you tell).     
+
+
+
+
 
 
 
