@@ -1050,7 +1050,7 @@ It needs to give a tripophobic feeling with its pattern. Here are some famous ex
 
 ##### Legs:
 
-* Something similar to this I get.
+* Something similar to this I guess.
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/66a4724b-4099-4c80-b88c-993dbbf2c04f)
 
