@@ -901,7 +901,218 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
 ## Enemies 
 ### Enemies Appearing In Stage 1 
-[To Be Written] 
+
+#### Icarasia
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8f96cd1b-a400-4b1a-a1a3-ccf4beb84a76)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9a04040d-ee39-44dd-b76a-9dec522a7a29)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1d8d649d-73aa-4355-af61-401e88797559)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5153f632-5853-401c-ab2e-d735ee88c730)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/effbf32c-d1d7-444d-874b-bf399b8a3b58)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/60de93c2-5153-4542-a7f4-4c53c20923c7)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/23132695-5799-4c7b-bda3-71be435dad78)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e6846a00-424b-42bb-a395-d6f8854648bb)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8123ba88-b363-4709-8880-a16e76e74f69)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4dc4bd2d-9cc3-4f83-9399-a924e6db0026)
+
+
+* **Name:** Icarasia
+
+* **Biological Name:** 9-21 Diptera, 123-cubic-12 X-Triorganism Culicidae, 7-semi Corvus  
+
+* **Height:** 7ft 2 inches (218 cm)
+
+* **Weight:** 71 kilograms (156 lbs)
+
+* **Possibly Mutated From:** Mosquito, Housefly, Crow, Humans
+
+* **Creature Type:** Light-weight, Low-flying (more like fluttering), Fly-Crow hybrid
+
+* **Enemy Type:** Low Level Enemy, Speedy Enemy, Low Health Enemy
+
+* **Voice Type:** Fly-Crow Hybrid, Hissing-Rattling
+
+* **Melee Attack:** Stinging With Proboscis
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5ef69eb5-7bb0-42a9-ac77-6f8481c2f6f9)
+
+
+* **Projectile Attack:** mud ball thrown out of mouth 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e766fc9f-c33e-4e2e-a77a-985cccb5ad15)
+
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** [TO BE ADDED] 	
+
+* **Stun:** [TO BE ADDED] 
+
+* **Speed:** [TO BE ADDED]
+
+* **Dmg (Melee):** [TO BE ADDED]
+
+* **Dmg (Projectile):** [TO BE ADDED]
+
+* **Status (After Effects):** [TO BE ADDED]
+
+* **Top Weakness:** Flashlight Gun (Draft Name; Real Name To Be Determined)
+
+* **Top Resistance:** Water Gun (Draft Name; Real Name To Be Determined)
+
+* **Descriptions:** A fly-crow hybrid monster, inspired by the myths of Icarus and the bloodborne monster Undead Amalgam. It is a fast moving enemy, though it has less damage and can die easily. The gun that is extracted from the corpse is a pistol, whose top is the Proboscis of the fly and the muzzle is the cut mouth (more could be added to alter Hestmor's appearance, and the weapon page would be elaborated). It flies, but not too high. It flies on the lower end, and barely manages to get itself up from the ground because its body weight is too much for its short wings. Its has small wings of a crow, but are clipped in half. The edges of the wings feel like they were burned off.   
+
+#### Appearance
+
+##### Size:
+
+* The creature is thin and long, and sweaty. It is around 7ft 2 inch long, 3 inches smaller than Hestmor. It is even more thinner than Hestmor.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/549dbdd6-e811-4818-93e0-7aef29f53038)
+
+
+##### Skin:
+* It's skin is sweaty and dripping (like in the movie fly[1986]) black-red color, with mostly reds over the skin with veins popping out like Hestmor, but with heavy black borders around certain parts of the bodies like stings, eyes, and other parts. I will leave some of this to you, because this part is still in much conceptual phase in my mind, and I have multiple iterations of this color scheme on its body, but I think your input will help with some direction. The basic thing is that it is a mixture of a fly's skin and crow's skin. I am leaving some images to determine texture. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/04d39454-e20a-47ac-ba1d-7e74b8579ef2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7f535aa4-9b21-4d0c-ba3f-2b1747d2ed3b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fe4d29e8-4667-4fde-bbb6-ce892a10c7cc)
+
+* The wings are like that a crow, though clipped. The edges of the wings feel like they are burnt. Their size to body is ratio, is similar to this photo. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ffe09bdf-d89f-4f4f-932c-b8a2328de2f1)
+
+
+##### Face:
+
+* Now this is where the bloodborne Undead Amalgam part comes in. So you know how flies have multiple eyes.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/19180acf-529d-40eb-a0b5-2bc0130ae6d3)
+
+Well, this one has multiple top faces on his head, basically the top half of the a face. Basically this half of the face (see image below).
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9981b113-4ea1-4474-943d-8046c98452eb)
+
+And there are multiple faces, and these faces have a bone like mask, covering only half the face. Like this guy you saw above.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fe50b85c-4062-4c21-bcd5-cde400d9ac35)
+ 
+It needs to give a tripophobic feeling with its pattern. Here are some famous examples of tripophobic appearance. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/83a826d2-b575-4fc6-9063-5b7e53fc7eb8)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4dd9464d-18f2-4177-9241-03ad3ecb4d94)
+
+* Obviously, since it is inspired by Fly/Mosquito, it has a sting (Proboscis).
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0b482e20-2939-4b01-a851-34ae6445b4ba)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/04bb6c48-5f91-4752-b47e-ccf3537a4e4f)
+
+* Possible mouth could look like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/322c5258-3fb6-4c60-95e1-41189030cb58)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/417877a2-89ca-43b1-8b17-34b00351009c)
+
+
+
+##### Torso:
+
+* Its torso is thin, really thin. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/78f5583d-3b69-43ca-8d9c-dec29902c6a0)
+
+* Just like Hestmor, veins seem to pop out.
+
+
+##### Behind:
+
+* At the point where the wings meets its back, there are nerves coming out and dangling like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/eb29991d-7193-4014-8b2f-6da27a0f7aea)
+
+* Since it is thin, spinal cord is visible at places where the wings are not covering it.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6b9cc8d9-33bd-4454-90f3-5e6f0baa0789)
+ 
+
+##### Legs:
+
+* Something similar to this I get.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/66a4724b-4099-4c80-b88c-993dbbf2c04f)
+
+Some more images, for any alternate explorations of the legs.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4b159211-5a5e-47b8-bb3b-37d967106cad)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/98313f12-d759-4ba7-99ed-0243e174dcb8)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d77d9c30-2c38-4cab-9f6c-1efd61092ee6)
+
+
+* Some possible feet shape exploration.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/45b3c661-3328-413a-90d3-274bfc3a85d0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6c9edfd8-511b-40c4-9d65-b17957930173)
+
+
+ 
+#### Enemy Behavior
+
+* The Enemy will throw projectile from its mouth when away from Hestmor.
+
+* Will sting it from his nose, when near hestmor.
+
+* If Icarasia is on a top platform and notices Hestmor on a downward area, it will flutter downward. 
+
+* If Icarasia is at its last 25% health, it will attempt an attack, where it flutter from the ground (not fly much above, just float like one meter from the ground at best) and then dash towards Hestmor for a critical attack with its Sting pointed forward (like a fly). This could either be dodged by a slide or shot down in between. 
+
+* When killed by Hestmor with a gun, it would go to its corpse state.
+
+* When killed by Hestmor in glory kill, in swiping attack, then Hestmor will swipe pull its head to turn into a gun. 
+
+* When killed by Hestmor in glory kill, in lunging attack, then Hestmor will pull its head by digging its hands on the neck, and then pulled out and turned to a gun.
+
+#### Lore and Stuff
+[TO BE ADDED]
+
+#### Weapon Look
+[TO BE ADDED AND LINKED WITH THE WEAPON SECTION]
+
+#### Biological Implications	
+
+* **Breathing:** They breathe through their mouth, as their nose is incapable of breathing. That is why you can constantly hear them hissing.
+
+* **Feeding:** They feed on mud, poop, rotten carcass, and any flesh found near a water body. They are also partially responsible for cleaning the poops in the area, as they play an important part of the ecosystem of Siwang Zhe Men, cleaning up the poop of other animals and clearing toxic waste. Under the influence of Zagara however, the brainwashed Icarasia are more interested in collecting blood for their mind controlling master. 
+
+* **Hydration:** Water, so they feed a lot on Tupois, just like Hestmor, though unlike Hestmor, they do go out but not during the day. The Icarasia are sensitive to the sun's light (hehe, see what i meant from the icarus myth), and could either go blind or get heatstroke that can be critical for their body. That is why they venture out during night or colder/cloudy days, to collect water from the surface. 
+
+* **Digestion:** While not 1-to-1, it have a digestion system similar to a cow. However, they have an extra pouch called "Vertebra" that is helpful for digesting poop, mud, and thicker types of flesh.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/42b757c8-092d-4be2-a6f1-67a2cd332ee5)
+
+
+* **Reproduction:** Pee-pee goes into vee-vee and then mother lays eggs. Typical fly shit. 
+
+* **Toxic Waste Disposal:** They are unique creatures, in that they don't make poop, but everything that is digested in them, are released as gas or burps. Their digestion breaks down anything to its most gaseous form. However, due to this, they smell bad. Really bad. Like it could actually kill a human being if they were near it bad.
+
+* **Thought Processes:** When not in Zagara's control, they are capable of forming societies and even form hunting parties to gather food or water. They also share stuff and the mother-father paring has been seen being present for the offspring till its maturation. However, no hierarchical system has ever been observed in them, as they all seem to wander here and there in flocks or grounds, without anyone ever looking a leader.
+
+
 
 
 
