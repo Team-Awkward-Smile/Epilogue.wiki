@@ -24,7 +24,7 @@ Actions | Retro   (PC) | Modern   (PC) | Retro      (Controller) | Modern   (Con
 Melee (Swipe Attack) | Left Ctrl | Mouse Click 1 | Square | R1 | ✔️
 Melee (Glory Kill) | Left Ctrl (when near an enemy in glory   kill state) | Mouse Click 1 (when near an enemy in   glory kill state) | Square   (when near an enemy in glory kill   state) | R1   (when near an enemy in glory kill   state) | ❌
 Pick Up Gun / Drop Gun | X (Keyboard) | Mouse Click 2 | Triangle | Triangle | ❌
-Growling | X (Keyboard) | Mouse Click 2 | Triangle | Triangle | ❌
+Growling | X (Keyboard) | Mouse Click 2 | Triangle | Triangle | ✔️
 Shoot Gun | Left Ctrl | Mouse Click 1 | Square | R1 | ❌
 Aim Upwards | W | Mouse Aiming Up | L1 | Right Analog Up | ✔️
 Aim Downwards | S | Mouse Aiming Down | R1 | Right Analog Down | ✔️
@@ -39,9 +39,9 @@ Aim Diagonal Down-Right | S + D | Mouse Aiming Right Sideways Down | R1 + R2 | R
 ## UI
 Action | Retro   (PC) | Modern   (PC) | Retro      (Controller) | Modern   (Controller) | Implemented
 -- | -- | -- | -- | -- | --
-Un-pause/ Pause Game | Esc | Esc | Start | Start | ❌
+Un-pause/ Pause Game | Esc | Esc | Start | Start | ✔️
 Select UI Item | Click/Enter | Click/Enter | X | X | ❌
-Go Back | Esc | Esc | Circle | Circle | ❌
-Change Value | Both   Arrow Keys and Mouse Can Be Utilized To Change Value On A Slider | Both Arrow Keys and Mouse Can Be   Utilized To Change Value On A Slider | Both Analog Stick And D-Pad Can Be   Utilized To Change Value On A Slider | Both Analog Stick And D-Pad Can Be   Utilized To Change Value On A Slider | ❌
+Go Back | Esc | Esc | Circle | Circle | ✔️
+Change Value | Both   Arrow Keys and Mouse Can Be Utilized To Change Value On A Slider | Both Arrow Keys and Mouse Can Be   Utilized To Change Value On A Slider | Both Analog Stick And D-Pad Can Be   Utilized To Change Value On A Slider | Both Analog Stick And D-Pad Can Be   Utilized To Change Value On A Slider | ✔️
 Enter Cheats/ Console Command (Disabled   For Hardcore Mode) | ~ | ~ | (Not Available) | (Not Available) | ❌
 Konami Code | Up, Up, Down, Down, Left, Right, Left,   Right, Mouse Button 2, Mouse Button 1, Enter | Up, Up, Down, Down, Left, Right, Left,   Right, Mouse Button 2, Mouse Button 1, Enter | Up, Up, Down, Down, Left, Right, Left,   Right, Circle, X, Start | Up, Up, Down, Down, Left, Right, Left,   Right, Circle, X, Start   (Note: The Konami Code can only be   entered through D-pads) | ✔️
