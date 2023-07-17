@@ -1071,7 +1071,7 @@ Some more images, for any alternate explorations of the legs.
 
 
  
-#### Enemy Behavior
+#### Enemy Behavior And Animations
 
 * The Enemy will throw projectile from its mouth when away from Hestmor.
 
@@ -1111,6 +1111,188 @@ Some more images, for any alternate explorations of the legs.
 * **Toxic Waste Disposal:** They are unique creatures, in that they don't make poop, but everything that is digested in them, are released as gas or burps. Their digestion breaks down anything to its most gaseous form. However, due to this, they smell bad. Really bad. Like it could actually kill a human being if they were near it bad.
 
 * **Thought Processes:** When not in Zagara's control, they are capable of forming societies and even form hunting parties to gather food or water. They also share stuff and the mother-father paring has been seen being present for the offspring till its maturation. However, no hierarchical system has ever been observed in them, as they all seem to wander here and there in flocks or grounds, without anyone ever looking a leader.
+
+
+#### Terra Bischem 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0fb0c1ca-34fc-461f-8ea4-dd8f24e92326)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e3b1728c-1cb6-48f1-8887-f684b6663909)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/381d9c43-7487-477c-a299-0473fc317035)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/54dddbf9-498e-4b84-af07-3ac30c59afe0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/088f1386-0ea7-4bdb-9f66-bb500ed84ed5)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8197cecc-a140-4ab7-8ed1-238c82a74296)
+
+
+* **Name:** Terra Bischem 
+
+* **Biological Name:**	T-5235, 42.451, 252531- genus Aconitum, 4.22-A posidonia australis, TR3k-12-12-41 Semi-124, 321, Semi-Herpestidae
+
+* **Possibly Mutated From:** Wolfsbane, Ribbon Weed, Mongoose
+
+* **Lifespan:** 7-9 years
+
+* **Height (horizontally):** 9 ft (usually)
+
+* **Height (vertically):** 5 ft (usually)
+
+* **Weight:** 92 kg (203 pounds)
+
+* **Creature Type:** Plant Monster
+
+* **Enemy Type:** Environmental Enemy (no weapon extractable)
+
+* **Projectile Type:** Eye (used like a yoyo)
+
+* **melee type:** No melee (though the eye can also count as melee i guess?)
+
+* **Voice Type:** Snarl, hiss (when throwing projectile)
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** [TO BE ADDED]	
+
+* **Stun:** [TO BE ADDED] 
+
+* **Speed:** [TO BE ADDED]
+
+* **Dmg (Normal):** [TO BE ADDED] 
+
+* **Status (After Effects):** Poison until enemy is killed 
+
+* **Weakness:** Fire Gun (Draft Name)
+
+* **Resistance:** Flash Light Gun (Draft Name)  
+* **Descriptions:** An environmental enemy that usually blocks pathways or is present near important passages. It will use its only eye as a projectile, bouncing it towards the player like a yoyo. It is quite big in size, and have one large eyes, one giant mouth, and multiple spots plant like spots all over its body. Its figure is less solid and more wobbly, though since it is an environmental enemy, it is unable to move from its fixed place. They are most found in spots with potential water and sunlight and mutate from there. 
+ 
+#### Appearance
+##### Size:
+* it is quite large in size horizontally is capable of either blocking pathways or at the very least creating a large enough distraction. Well not as big as this monster in reference, but they will still take quite a portion of the screen when they appear. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/64c24483-8bac-4e8a-9cab-f9bec8a4988d)
+ 
+##### Skin:
+
+* Their skin texture, while yellowish in colour and more plant based, has a texture similar to this red stuff. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ba3ab4c5-7290-497a-a49b-b1b73add83d3)
+
+* There are dots all over their skin. Now these dots can be red or something more plant like like greenish or orangish, that is something I am comfortable with being a little flexible. So, I am attaching referencing to all of those, to give some idea to the pattern. You might have already seen one of them above. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a3053d46-2003-47c7-a605-b397bcfd0912)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3a114b07-e3ee-4e5b-9ac6-6d2478372e8b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2ecbfc53-e241-4888-941b-63ff87953064)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/85d038e5-43fd-4e23-8d12-c50cd7ea730e)
+
+* There is a little wobbliness to its being. Not completely jelly like, but whenever it throws its eyes at someone like a yoyo, its entire body expands in size a little, and when it retracts its eye, it contracts. 
+
+##### Face:
+
+* Terra Bischem has one giant eye and a socket, and plenty of dots lying around on its wobbly skin. Its face is everywhere, and nowhere, kind of like you see in photos of these microorganism.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7be80cf9-f0e4-4709-9313-3cb54a3c4e02)
+
+* It has a one giant eye that is capable of detaching, and it is very yellow mongoose-like. Though it also has some red veins/lines in it that resemble that of a human. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e222591d-90c0-447c-ba18-b600afc3f723)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5c264b4f-337f-4149-96a3-bfd548d2357f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9be60c1b-9150-463c-8472-19f1f8ec1b95)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d5d23b64-e5d1-41f7-8aef-7d161d87500c)
+
+
+* It has a GIANT mouth that is not at the edge of its body, not at the centre. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ad2f7a9e-b7cf-41ce-a21d-fd8cb050b55c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/47f5ee24-3eec-4fa4-834b-6f6e6487f56b)
+
+* When its eye pop out, the string socket is tied to the edge of the eye. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/97f93691-f79b-4ac3-933a-3eca5c04b212)
+
+* The glimpses we may see inside of its mouth, looks like thorns or nails popping out inside of a human mouth.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a729962f-6455-4b81-a4fb-fba5d6f93d4c)
+
+Basically think of bed of nails, growing inside someone's mouth like pennywise. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1ed39631-dd3d-4432-a366-154dd664df2f)
+
+Though since Terra Bischem is a plant, they look more like thorns than anything.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2216aa98-2dfe-450b-9097-f864cf66cdcf)
+
+
+
+##### Torso:
+
+* Since its entire body is in a way its face, then it has the same structure, texture, and elements as described in face.
+
+##### Behind:
+
+* Same as described in face.
+
+##### Legs:
+
+* No legs but he has a few roots dangling about. Considering this enemy is mostly on the ceiling, these roots also seep into the ceiling cracks or what not from time to time. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/77de163d-dcf9-499f-b1ee-e98a6a38e81a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d9cd6013-05f3-4fbd-972b-8fcc89837cb2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cc331c28-b1df-474e-ba0c-2ddcb5cc267b)
+
+ 
+#### Enemy Behavior And Animations
+
+* The Eye Of the Enemy moves all over the place in its body. 
+
+* The Eye of the Enemy pops out of its socket, revealing a string. The eye pops forward and backward into its socket like a yoyo.   
+
+* The Eye attack can be done both diagonally and straight down. 
+
+* The mouth growls and cackles. 
+
+* Water dripping from its roots, as where this plant is found, water is also somewhat present.
+
+* The mouth is the only place from which it can exhaust any sort of air, for it does not posses any nose, so it mouth constantly opens on interval to exhaust air.
+
+* This is just an idea for now, but the eye can, at certain stages, also serve as swinging axe. Here is an example. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9d597e2b-0a33-4085-b423-5c5b150163b4)
+
+Of course this would be done a more 2D level, so instead of swinging sideways in the canvas, it is swinging front and back, since that would be in context to Hestmor would be swinging sideways? Like giving it a pseudo 3d effect I guess? Discussion maybe needed?
+
+#### Lore and Stuff
+
+[TO BE ADDED]
+
+#### Biological Implications	
+
+* **Breathing:** The dots on its bodies are all pours, so it collects carbon dioxide from its pours and throws out oxygen from its mouth.
+
+* **Feeding:** Just like a venus fly trap, it an omnivore plant. And is capable of eating creatures from animal kingdom, other plants, and also gather sunlight from cracks. Its skin is natural to absorbing the sunlight, as the pores are able to carry on photosynthesis.
+
+* **Hydration:** Water from the cracks of caves and other places where it grows. You can always find single drops of water dropping where it is.
+
+* **Digestion:**  In terms of animals, it will always break them down into proteins as the thorns inside its mouth help in breaking down of the food. If let's say, a human was to he thrown inside its mouth, the pressure exerted on per inch of a human body would be equivalent to 17 pounds. So once gobbled up, there is no chance of you even finding the remains, as this plant is capable of making humans into mere powders. Same thing with plants.    
+
+* **Reproduction:** Through pollen. Its pores produce a pollen, that is then carried on by Icarasia who will then pollinate a female Terra Bischem. The pores in a male Terra Bischem has pollen grains which would then be carried by Icarasia to the female Terra Bischem, whose pores have a stamen. When pollen grains goes inside the stamen, it will mature for three days into seeds which would then be carried on by Icarasia and planted on places for it to grow and mature into an adult Terra Bischem.
+
+* **Toxic Waste Disposal:** Through roots it lays out its waste onto the cracks in very small and tiny balls of protein, which are then gobbled up by Icarasias and other animals to get nutrients. In fact, if a human eats a Terra Bischem's balls of protein, they may not have any problem with their protein intake for the next 4 days.  
+
+* **Thought Processes:** They have a defense mechanism with their eye, which is usually formed out of self preservation from other animals that is not Icarasia. Icarasias are the only creatures these creatures are friendly with, though it is capable of showing compassion to humans and even Hestmors if approached with offerings of food. However, since the Icarasia of Siwang Zhe Men were corrupted by the parasite inflicted by the priests of Zagara, the Icarasias have them convinced that anything but them and other followers/brainwashed servants of Zagara, are enemies. 
+
+
 
 
 
