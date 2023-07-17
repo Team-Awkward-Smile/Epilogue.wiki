@@ -1136,9 +1136,9 @@ Some more images, for any alternate explorations of the legs.
 
 * **Lifespan:** 7-9 years
 
-* **Height (horizontally):** 9 ft (usually)
+* **Height (horizontally):** 9 ft (275 cm)
 
-* **Height (vertically):** 5 ft (usually)
+* **Height (vertically):** 5 ft (152.4 cm)
 
 * **Weight:** 92 kg (203 pounds)
 
@@ -1169,13 +1169,13 @@ Some more images, for any alternate explorations of the legs.
 * **Resistance:** Flash Light Gun (Draft Name)  
 * **Descriptions:** An environmental enemy that usually blocks pathways or is present near important passages. It will use its only eye as a projectile, bouncing it towards the player like a yoyo. It is quite big in size, and have one large eyes, one giant mouth, and multiple spots plant like spots all over its body. Its figure is less solid and more wobbly, though since it is an environmental enemy, it is unable to move from its fixed place. They are most found in spots with potential water and sunlight and mutate from there. 
  
-#### Appearance
-##### Size:
+##### Appearance
+###### Size:
 * it is quite large in size horizontally is capable of either blocking pathways or at the very least creating a large enough distraction. Well not as big as this monster in reference, but they will still take quite a portion of the screen when they appear. 
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/64c24483-8bac-4e8a-9cab-f9bec8a4988d)
  
-##### Skin:
+###### Skin:
 
 * Their skin texture, while yellowish in colour and more plant based, has a texture similar to this red stuff. 
 
@@ -1192,7 +1192,7 @@ Some more images, for any alternate explorations of the legs.
 
 * There is a little wobbliness to its being. Not completely jelly like, but whenever it throws its eyes at someone like a yoyo, its entire body expands in size a little, and when it retracts its eye, it contracts. 
 
-##### Face:
+###### Face:
 
 * Terra Bischem has one giant eye and a socket, and plenty of dots lying around on its wobbly skin. Its face is everywhere, and nowhere, kind of like you see in photos of these microorganism.
 
@@ -1233,15 +1233,15 @@ Though since Terra Bischem is a plant, they look more like thorns than anything.
 
 
 
-##### Torso:
+###### Torso:
 
 * Since its entire body is in a way its face, then it has the same structure, texture, and elements as described in face.
 
-##### Behind:
+###### Behind:
 
 * Same as described in face.
 
-##### Legs:
+###### Legs:
 
 * No legs but he has a few roots dangling about. Considering this enemy is mostly on the ceiling, these roots also seep into the ceiling cracks or what not from time to time. 
 
@@ -1252,7 +1252,7 @@ Though since Terra Bischem is a plant, they look more like thorns than anything.
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cc331c28-b1df-474e-ba0c-2ddcb5cc267b)
 
  
-#### Enemy Behavior And Animations
+##### Enemy Behavior And Animations
 
 * The Eye Of the Enemy moves all over the place in its body. 
 
@@ -1272,11 +1272,11 @@ Though since Terra Bischem is a plant, they look more like thorns than anything.
 
 Of course this would be done a more 2D level, so instead of swinging sideways in the canvas, it is swinging front and back, since that would be in context to Hestmor would be swinging sideways? Like giving it a pseudo 3d effect I guess? Discussion maybe needed?
 
-#### Lore and Stuff
+##### Lore and Stuff
 
 [TO BE ADDED]
 
-#### Biological Implications	
+##### Biological Implications	
 
 * **Breathing:** The dots on its bodies are all pours, so it collects carbon dioxide from its pours and throws out oxygen from its mouth.
 
@@ -1291,6 +1291,156 @@ Of course this would be done a more 2D level, so instead of swinging sideways in
 * **Toxic Waste Disposal:** Through roots it lays out its waste onto the cracks in very small and tiny balls of protein, which are then gobbled up by Icarasias and other animals to get nutrients. In fact, if a human eats a Terra Bischem's balls of protein, they may not have any problem with their protein intake for the next 4 days.  
 
 * **Thought Processes:** They have a defense mechanism with their eye, which is usually formed out of self preservation from other animals that is not Icarasia. Icarasias are the only creatures these creatures are friendly with, though it is capable of showing compassion to humans and even Hestmors if approached with offerings of food. However, since the Icarasia of Siwang Zhe Men were corrupted by the parasite inflicted by the priests of Zagara, the Icarasias have them convinced that anything but them and other followers/brainwashed servants of Zagara, are enemies. 
+
+
+#### Moss Plants Of Guwama 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/91882e4b-0ca9-4eaf-958b-c7a4309b7eb1)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9904c2ba-3ba9-4b64-8988-860dea9e8a0d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/64c850f9-b0b6-4d21-9a9f-b97a93046649)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6715bc71-04dd-4d36-862d-867fdd7ba27e)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5c5cc483-2bf6-492b-a803-7952b8b98286)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0b0dcad5-c4cb-4e7c-8aac-a3093728bcb1)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d6bfba8f-af71-4999-8be9-baf8ecb72b0b)
+
+
+* **Name:** Moss Plants Of Guwama 
+
+* **Biological Name:** 74-T9 81.33 Cercopoidea, T-9 (A) Dahlia, 1, 7, I-59, Semi-Dracula simia (Luer) Luer 
+
+* **Possibly Mutated From:** Froghopper, Dahlia, Dracula Simia  
+
+* **Height:** 3 ft (91 cm)
+
+* **Weight:** 41 kilograms (90 pounds) 
+
+* **Creature Type:** Plant Egg, Spit Producer, Moulded Insect
+
+* **Enemy Type:** Environmental Enemy
+
+* **Voice Type:** [To Be Determined]
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** [To be Added]
+ 	
+* **Stun:** [To be Added]
+ 	
+* **Speed:** [To be Added]
+
+* **Dmg (Normal):** [To be Added]
+
+* Projectile Type: Solid Spit that bounces all over the place
+ 
+* **Status (After Effects):** None
+ 
+* **Weakness:** Spread Gun (Draft Name)
+ 
+* **Resistance:** Flashlight Gun (Draft Name)
+
+* **Descriptions:** A plant based enemy that is born out of a mixture of an insect called Froghopper, Dahlia, and Dracula Simia. This is **VERY IMPORTANT** detail, because phenomena of producing spit by Froghopper, is responsible for the projectile here. Where a spit type ball is solidified and when this enemy spits it, that projectile bounces all over the place. To avoid that projectile you either need to shoot it, or if you melee it, you can send the projectile back at the plant, destroying it. However, if you let the projectile touch you, it will chip off a single part of your health. 
+
+##### Appearance
+
+###### Size:
+
+* The plant is medium in size, and is no bigger than two tilesets of a of a background tile. Basically slightly bigger than this....
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/91882e4b-0ca9-4eaf-958b-c7a4309b7eb1)
+
+but still not terribly big. 
+
+###### Skin:
+
+* Its skin texture is kind of a mixture between that of an froghopper and a dracula simia. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/094c6d2a-7166-43af-9511-a0475b69c561)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e7ffa2cc-6a6c-4ecb-b6d3-f3edc383b5be)
+
+
+###### Face:
+
+* The face has giant wide smile, however, contrary to popular horror tropes, including many other enemies shared here, all of its teeth are not incisors or canine teeth. For this one, since this plant is not interested in eating anyone's flesh, and just busy doing photosynthesis and chill, it has all molar teeth. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ad20789e-401e-4c3d-9f5f-812ea3cbb0a0)
+
+And none of them are a perfecet molar teeth, as they are more, like decayed teeth. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7f9f197c-a9c8-4400-bbe1-71cdee78432a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/94c8e420-f8a2-4dcf-8133-979e13178d68)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/206553a9-f69a-4435-b1ed-b45360f63fb2)
+
+These teeth are less there for any sort of biting or eating, and more there for producing and solidifying the Cuckoo spit that Froghoppers produce in the real life world. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0fcf0df0-2324-400d-9453-7136c7463184)
+
+This spit is solidified into a ball, and resembles almost a diamond. For example, here is an image from Recore. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/65c384fd-a196-422d-ad6e-1fcce120c186)
+
+
+* It posses the eyes of a Froghopper.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cc223ce4-abe5-4bb2-9531-a5f72ebafe63)
+ 
+ 
+###### Torso:
+
+[No Torso, the face is the torso.]
+
+###### Behind:
+
+[The face is the behind. So same texture of skin. And it isn't going to be important anyway, since this is a background environment enemy, so it is stationary the entire time.]
+
+###### Legs:
+
+* No legs, but again, some roots would be there at the side of the body. Maybe something like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b6649fe9-e33f-4424-ab00-146d356f96bc)
+
+ 
+##### Enemy Behavior And Animations
+
+* Moss Plants Of Guwama chewing its mouth, to produce Cuckoo spit. 
+
+* Moss Plants Of Guwana throwing that soldified Cuckoo spit, with that spit bouncing around like a ball.
+
+* The solidified Cuckoo Spit bursting apart when shot with a gun. 
+
+* The solidified Cuckoo Spit being swiped with a melee attack, which then bounces back (have fun with the physics Vitor!), with chances of it hitting Moss Plants Of Guwama back.
+
+* The teeth of Moss Plants Of Guwama jittering in fear of Hestmor growling.   
+
+##### Lore and Stuff
+
+[TO BE ADDED]
+
+##### Biological Implications	
+* **Breathing:** It skins has really small, miniscule, unnoticeable pores that help it breath and exchange gases. However, it doesn't follow the traditional Carbon Di Oxide - Oxygen track, as it breathes both Carbon Di Oxide and Oxygen, and releases Nitrogen and Oxygen (in certain parts of its bodies) inside the soil in exchange.
+
+* **Feeding:** PHOTOSYNTHESIS BAYBEEEEEEEEEE! 
+  
+* **Hydration:** WATER BAYBEEEEEE! 
+
+* **Digestion:** Basic photosynthesis related digestions, in that it releases gases and produces starch/sugar. However, since it releases nitrogen and even some parts of its body releases oxygen, which includes its starch producing back, then the purines and pyrimidines produced in this plants are the sweetest in the world. However, such highness in sweetness also have its side effects, as human children below the age of 6 who had taken the intake of said sugar in their life, and have been mentally damaged (to a certain extend) for life with not only severe behavior issues but also troubles with sleeping and attempts at ending ones life as young as age 5 or 6, as the experience for them was equivalent to an adult human being doing 0.5 mg of Datura seeds.
+
+* **Reproduction:** Reproduction in Moss Plants Of Guwama is always preceeded by death. It is an asexual reproduction, for when a plant dies, it results in produced seeds inside it spreading over its death spots. Whichever seed gets the sunlight, soils, and water in its first 45 days lives, and which doesn't, dies. That is why in certain places you may only find one moss plant of Guwama, and in others, many.
+
+* **Toxic Waste Disposal:** Through production of Startch and Sugar. 
+
+* **Thought Processes:** Their mind is dedicated to nothing but photosynthesis, and only gets hostile when they are hurt. The reason the moss plants of Guwama are hostile to Hestmor, are because the parasites released by Priests of Zagara, are constantly chowing down on their inner mouth, in an attempt to control them, thinking that they are an animal creature. While the parasites cannot control Moss Plants Of Guwama, their presence in Guwama's mouth is equivalent to a person eating hot burning coal, and so they all are in pain....24x7. 
+
+
+
 
 
 
