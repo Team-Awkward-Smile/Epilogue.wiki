@@ -40,7 +40,7 @@ Aim Diagonal Down-Right | S + D | Mouse Aiming Right Sideways Down | R1 + R2 | R
 Action | Retro   (PC) | Modern   (PC) | Retro      (Controller) | Modern   (Controller) | Implemented
 -- | -- | -- | -- | -- | --
 Un-pause/ Pause Game | Esc | Esc | Start | Start | ✔️
-Select UI Item | Click/Enter | Click/Enter | X | X | ❌
+Select UI Item | Click/Enter | Click/Enter | X | X | ✔️
 Go Back | Esc | Esc | Circle | Circle | ✔️
 Change Value | Both   Arrow Keys and Mouse Can Be Utilized To Change Value On A Slider | Both Arrow Keys and Mouse Can Be   Utilized To Change Value On A Slider | Both Analog Stick And D-Pad Can Be   Utilized To Change Value On A Slider | Both Analog Stick And D-Pad Can Be   Utilized To Change Value On A Slider | ✔️
 Enter Cheats/ Console Command (Disabled   For Hardcore Mode) | ~ | ~ | (Not Available) | (Not Available) | ❌
