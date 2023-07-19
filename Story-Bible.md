@@ -1826,11 +1826,14 @@ And they would grow on fungus, something like this.
 
 ###### Skin:
 
-* Euyor's skin in both phases is a mixture of Killer Whale and Silver Snake. The skin is textures and patterned like a snake, but colored like a killer whale's skin, if it makes sense. 
+* Euyor's skin in both phases is a mixture of Killer Whale and Silver Snake. The skin is textures and patterned like a snake, but colored like a killer whale's skin, if it makes sense. Also there is a tinge of naked mole rat mixed in it too, mainly with how thin its skin is.
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/26154219-3f8c-4433-8bf1-65a122913572)
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ffb1f1ed-503c-4160-b850-0f1e50ddd510)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/45908d70-192a-461e-b6ce-2ca03a5f9c50)
+
 
 **Phase 2:**
 
@@ -1925,6 +1928,8 @@ Though more seriously, its nail types maybe like ivory white, since nails are ou
 * Euyor being shot or damaged, because of which he fails to catch the boomerang swinging club. Then he gets up and picks it.
 
 * Euyor in glory kill state, ready to be finished. 
+
+* Hestmor cutting his head off with her bare hands.
 
 ###### Phase 2
 
