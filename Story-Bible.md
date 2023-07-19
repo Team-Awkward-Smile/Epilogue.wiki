@@ -1653,7 +1653,7 @@ And for a creature whose body temperature requirements are high, inner drowning 
 
 [TO BE ADDED]
 
-####### Mind Control Parasites, and 50/50 probabilities
+###### Mind Control Parasites, and 50/50 probabilities
 
 [TO BE ADDED]
 
