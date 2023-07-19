@@ -939,6 +939,8 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
 * **Enemy Type:** Low Level Enemy, Speedy Enemy, Low Health Enemy
 
+* **Eating Habits:** Omnivore, Scavenger Toxic Waste
+
 * **Voice Type:** Fly-Crow Hybrid, Hissing-Rattling
 
 * **Melee Attack:** Stinging With Proboscis
@@ -1439,6 +1441,238 @@ This spit is solidified into a ball, and resembles almost a diamond. For example
 
 * **Thought Processes:** Their mind is dedicated to nothing but photosynthesis, and only gets hostile when they are hurt. The reason the moss plants of Guwama are hostile to Hestmor, are because the parasites released by Priests of Zagara, are constantly chowing down on their inner mouth, in an attempt to control them, thinking that they are an animal creature. While the parasites cannot control Moss Plants Of Guwama, their presence in Guwama's mouth is equivalent to a person eating hot burning coal, and so they all are in pain....24x7. 
 
+
+#### Vafa' Keleth
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d66dd793-4bc9-45db-af5e-fd5dbc378d90)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/624d40c9-a4af-4d94-8b67-6cb290f070c8)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2bcae42b-7eef-4a4a-ad53-ea7e2eb07b7a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/67cbf2fb-0063-41ba-aa39-0a58b2188351)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/477991e0-6759-4b2d-b682-eba34a944dfd)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ba05eb95-ece3-48a6-8f9e-4de79564c9a1)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cb7ff2ed-af20-47af-8291-eac17988b328)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b2787baa-1b2d-4fe2-b26b-19f8c392ff50)
+
+
+* **Name:** Vafa' Keleth
+
+* **Biological Name:** 35-iso, pseudo-Gastropoda, 12-Ilya Oreamnos americanus, 1,3, 5, Subject-A, MEca-23, Brachininae Genus (Unconfirmed subspecies Skeletor_A, refrain needed)
+
+* **Possibly Mutated From:** Gastropods, Mountain Goats, Bombardier Beetle   
+
+* **Height:** 7ft 5 inches (226 cm)
+ 
+* **Weight:** 130 kilograms (286.601 cm)
+ 
+* **Creature Type:** Snail-Goat hybrid, Fire breating 
+
+* **Enemy Type:** Low Level Enemy, Slightly more common in Stage 2 onward and serve more as a gradual increase of toughness in Stage 1, Heavy Enemy, Fire-Breathing Enemy
+
+* **Eating Habits:** Omnivore, but mostly Carnivore eating habit
+
+ * **Voice Type:** [TO BE DETERMINED]
+
+* **Stats (as stated in excel sheet) -** 
+
+* **HP:** [TO BE ADDED]	
+
+* **Stun:** [TO BE ADDED] 	
+
+* **Speed:** [TO BE ADDED]
+
+* **Dmg (Normal):** [TO BE ADDED]
+
+* **Projectile Attack:** Fire Spray
+
+* **Melee Attack:** Punch, Bite (Glory Kill stasis)
+
+* **Status (After Effects):** None. 
+
+* **Weakness:** Water Gun (Draft Name)
+
+* **Resistance:** Spread Gun (Draft Name)
+
+* **Descriptions:** An goat-snail hybrid-like enemy with visible fiery veins and breaths fire for projectile, and a mouth that resemble the defense mechanism of Bombardier Beetle, and so does its fire, which is more of a spit. These creatures are extremely religious and worship a goddess called Rumaki-Karana (description of said statue given in location part), and chances of Priests Of Zagara's Parasite working on them are highly 50-50.  
+The Gun that is extracted from this monster, is without a doubt, the fire gun or more like rifle. I am still determining what type of ornamental value it will give to Hestmor, so it is still in determination. 
+
+
+##### Appearance
+###### Size:
+
+* They are 7ft 5 inches in high, and so they have a body builder mass to them. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/751cc89f-832f-49f1-b73b-a2236bc9ffd0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bc772485-f6c1-4257-83eb-be83b1cf6865)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/51df7459-a52f-4e85-a6bf-a438e09c3687)
+
+
+
+###### Skin:
+
+* Their skin is the most peculiar thing ever. First of all the texture of their skin is similar to that of a snail. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a8876f18-3b47-466f-95cc-09ccd5049f01)
+
+
+* Second, comes the veins. Now, when I say fiery veins, you may think of something like magma or lava coming out of its cracks, like Primal Gourdon from Pokemon. But the idea I have is slightly different. So, if you can see above in the snail skin texture, there are obvious cracks in between, so in those cracks, would run exoskeleton network of veins. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d53eeed3-1e56-482e-a9a3-c93562180ac0)
+
+And you know that phenomena, where you pass the the flashlight light on hand.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b6045f08-674f-41a6-9c05-62b938cbd767)
+
+Well, the veins would shine to a similar color of that Neon like thingy. 
+
+* Whenever he is breathing fire, said veins would then light up to resemble an actual lava or something. Basically, when he is not breathing the veins look like the above image, and when he is, it looks like the texture of a bright lava.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/353263a5-7fa1-4dd7-8432-feaec83a8670)
+
+
+###### Face:
+
+* Their face has a goat like structure to them, include possible horns (though I would like to see if there is any rooms for making the horns more unique) but it the mouth area also have elements of the very first image I shared here. Let me reshare.
+ 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d66dd793-4bc9-45db-af5e-fd5dbc378d90)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d7aeb8ce-e302-4574-9ab7-7720723f6429)
+
+
+* This may come in handy for an area that I have in mind, where Vafa' Keleth would be prisoners, and so they would facing forward towards the camera and breathing fire as obstacles, but the inside of the mouth of Vafa' Keleth resembles a lot like the inside of the ass of a Bombardier Beetle mixed with the mouth of a Leatherback Turtle. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/afdda38b-24f4-4e30-b171-9ab00e9269fc)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7164f839-7b53-43de-aa75-2b42b8834be2)
+
+###### Torso:
+
+* As mentioned in the skin section, it has a like an exoskeleton network of shining veins, and the slimey texture, six pack abs, torso will obviously be the same. 
+
+* Though around his abs, the veins shine the brightest in either of stale or breathing fire condition.  
+
+
+###### Behind:
+
+* The behind is also an interconnected veins of network, however, an idea I had was to have a central point, where the veins would go to and then dig themselves inside its skin. Since, surviving on pure exoskeleton veins is impossible, these would the meeting point for the exoskeleton veins and endoskeleton veins, as the veins root themselves like a tree root. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9c055d6b-d1b0-4752-be99-fcb0430db17f)
+
+The idea behind said mechanism, is that the veins in its exoskeleton, are the veins that contain the hydroquinones and hydrogen peroxide that are an evolution from the Bombardier Beetle.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/80e53f36-e282-4fe9-bab4-7aa83c46caaa)
+
+They contain said liquids, while the inside of his skin, there is a central point that contains a unique combustible hydrocarbon liquid called Jerosenum, which have similar properties and somewhat of a similar chemical bond structure as Kerosene. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/92d20b3a-f9ba-431d-95a5-098f83bf3f56)
+
+This is in an isolated condition, so they don't burn, but whenever they wish to breathe fire for self defense mechanism, a value connecting their endoskeleton veins opens up to the exoskeleton veins, while another endoskeleton vein closes up, to prevent hydroquinones and hydrogen peroxide getting inside their endoskeleton veins. So a small amount of Jerosenum escapes and mixes in with the liquid of hydroquinones and hydrogen peroxide and finds a catalyst in exposure, which is then sprayed out, giving an effect like those stunt performers you may seen. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/77c48835-c9b4-42b5-a9cc-1394d388ea49)
+
+This is another reason why they are not resistant against the fire gun, which is extracted from their own body. While the fire gun is not their biggest weakness, water gun is, still The thing is, if you fire with the fire gun, it will increase the body temperature, which may have an effect of that inner protective wall of the endoskeleton veins bridge that prevents hydroquinones from entering the isolated Jerosenum veins melts, resulting in the Jerosenum mixing with the hydroquinones and hydrogen peroxide, killing them from inner burning.
+
+However, to provide explanation for why the water gun extracted from an later enemy is the most lethal to them: the reason is that that water gun is extremely cold, and Vafa' Keleth has a really feeble freezing temperature, especially when it comes to their exoskeleton veins. So when a water gun is used, it freezes their exoskeleton veins and the liquid inside them, resulting in a sensation of what, many knows as, INNER DROWNING.      
+
+And for a creature whose body temperature requirements are high, inner drowning is the most lethal thing they can get, as it results in mostly immediate deaths. 
+
+###### Legs:
+
+* I am just gonna leave this image here, and not say a single word. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4d341ac7-52eb-44e5-ae98-665f635e928b)
+
+
+##### Enemy Behavior
+* The Enemy trying to punch. 
+
+* The enemy trying to biting Hestmor's face when in Glory Kill stasis. 
+
+* The enemy breathing fire that has remenants of liquid dropping sideways. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b35605e4-3e2b-49c9-939d-a4d384da37d5)
+
+* The enemy get its head cut off with a swiping attack as Hestmor quickly extracts the Jerosenum pouch from inside him. (Quick Glory Kill)
+
+* The enemy gets its body ripped apart in two by Hestmor with a deep glory kill, as she then proceeds to extract the Jerosenum pouch from inside him (Deep Glory Kill). 
+
+* The enemy on its knees praying to the statue of Rumaki-Karana. 
+
+* The enemy on its knees, crying near broken statue of Rumaki-Karana. Their tears are also fire tears btw. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/70a1298d-efb6-49db-9a1a-8b1d10b2ae64)
+
+
+##### Lore and Stuff
+
+###### Involvement With Cremos
+
+[TO BE ADDED]
+
+###### Worship Of Rumaki-Karana 
+
+[TO BE ADDED]
+
+####### Interpretation 1 of Rumaki-Karana 
+
+[TO BE ADDED]
+
+####### Interpretation 2 of Rumaki-Karana
+
+[TO BE ADDED]
+
+####### Interpretation 3 of Rumaki-Karana
+
+[TO BE ADDED]
+
+####### Interpretation 4 of Rumaki-Karana
+
+[TO BE ADDED]
+
+####### Civil War Of 2101
+
+[TO BE ADDED]
+
+####### Other Known Interpretations Of Rumaki-Karana in different Vafa' Keleth cultures and subspecies
+
+[TO BE ADDED]
+
+######## Alliance With Priests Of Zagara
+
+[TO BE ADDED]
+
+######## War With Priests Of Zagara
+
+[TO BE ADDED]
+
+######## Mind Control Parasites, and 50/50 probabilities
+
+[TO BE ADDED]
+
+
+##### Biological Implications	
+
+* **Breathing:** They breath through their nose which has severe disconnection from their veins, as to not let Jerosenum out. The oxygen inside is converted and always remain separate from their fire nerves. However, just like humans have threats of choking on their food if the food gets stuck on windpipe, these creatures too have threats of choking on their fire, if any fire is swallowed up.
+
+* **Feeding:** They have two feeding cycles. In morning, when temperature maybe high, they eat slightly cold blooded creatures like fishes, frogs, or lizards, while in the night, when temperature is cold, they feed on hot blooded creatures like wolves, whales, cats, Hestmors, and even if luck be, Humans.  
+
+* **Hydration:** They prefer mild temperature water, which is neither too hot nor too cold. Both cold freezing water and high boiling water can be lethal for them.  
+
+* **Digestion:** Like any other goat or human, their digestion is similar activity of heating, dissolving them in belly, and pooping them out. However, if there is anything wrong with their Jerosenum pouch, or if they have eaten an extremely hot food, then they may have severe gastric issues. And with cold things, we have already established inner drowning. 
+
+* **Reproduction:** FUCK EM IN THE PUSSY, BABY POPS OUT 9 MONTH LATER. 
+
+* **Toxic Waste Disposal:** Poop. Just poop. Though their poop does stay warmer for longer than human or any other animal poop. Don't think warm poop was on your bingo card of "Shit I will read today", but here you are.
+
+* **Thought Processes:** Vafa' Keleth are extremely intelligent beings as just like Hestmors before their isolation to barbarism, they are capable of not only learning but communicating and forming societies in their own way. They have also created medicines of their own to treat several Jerosenum and non-Jerosenum related issues that their bodies face, and in 2124, the very first Vafa' Keleth surgery was performed. They have capabilities and curiosities and a sense of community and hierarchy and have inner jobs of various kind and interest in preserving their history (though paper or stone writing seems to be yet to be adapted by them, as outside of stone interpretation of Rumaki-Karana the religion dictates that no other character, word or image, should ever be constructed by a Vafa' Keleth, those who have gone against this have been executed publicly in Vafa' Keleth habitats), and can show IQ upto 130. However, constant civil wars upon interpretations and existence of their god, Rumaki-Karana, have resulted in mutated birth, and is considered a contributing factor into the restrained development and wasted potential in Vafa' Keleth as a successor to human species. Their extreme religious beliefs also put them into a love-hate relationship with Priests of Zagara, whom they had briefly partenred with early in time, but have been odd with them ever since. When the parasites were released by Priests Of Zagara, the effects on Vafa' Keleth were 50/50. Some came under the control, while other resisted. And those who resisted were not able to kill the parasite or show immunity like Hestmor's kind, they were able to fend off any command, but that in effect, always resulted in a host Vafa' Keleth's mental breakdown, resulting in madness, severe paranoia, hallucinations, cannibalism, and weird sexual urges.    
 
 
 
