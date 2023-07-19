@@ -933,6 +933,8 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
 * **Weight:** 71 kilograms (156 lbs)
 
+* **Lifespan:** 3-9 years 
+
 * **Possibly Mutated From:** Mosquito, Housefly, Crow, Humans
 
 * **Creature Type:** Light-weight, Low-flying (more like fluttering), Fly-Crow hybrid
@@ -1322,6 +1324,8 @@ Of course this would be done a more 2D level, so instead of swinging sideways in
 
 * **Weight:** 41 kilograms (90 pounds) 
 
+* **Lifespan:** 40-50 years
+
 * **Creature Type:** Plant Egg, Spit Producer, Moulded Insect
 
 * **Enemy Type:** Environmental Enemy
@@ -1470,6 +1474,8 @@ This spit is solidified into a ball, and resembles almost a diamond. For example
 * **Height:** 7ft 5 inches (226 cm)
  
 * **Weight:** 130 kilograms (286.601 cm)
+
+* **Lifespan:** 50-80 years (optimal conditions), 20-40 years (Siwang zhe men conditions)
  
 * **Creature Type:** Snail-Goat hybrid, Fire breating 
 
@@ -1674,7 +1680,295 @@ And for a creature whose body temperature requirements are high, inner drowning 
 
 * **Thought Processes:** Vafa' Keleth are extremely intelligent beings as just like Hestmors before their isolation to barbarism, they are capable of not only learning but communicating and forming societies in their own way. They have also created medicines of their own to treat several Jerosenum and non-Jerosenum related issues that their bodies face, and in 2124, the very first Vafa' Keleth surgery was performed. They have capabilities and curiosities and a sense of community and hierarchy and have inner jobs of various kind and interest in preserving their history (though paper or stone writing seems to be yet to be adapted by them, as outside of stone interpretation of Rumaki-Karana the religion dictates that no other character, word or image, should ever be constructed by a Vafa' Keleth, those who have gone against this have been executed publicly in Vafa' Keleth habitats), and can show IQ upto 130. However, constant civil wars upon interpretations and existence of their god, Rumaki-Karana, have resulted in mutated birth, and is considered a contributing factor into the restrained development and wasted potential in Vafa' Keleth as a successor to human species. Their extreme religious beliefs also put them into a love-hate relationship with Priests of Zagara, whom they had briefly partenred with early in time, but have been odd with them ever since. When the parasites were released by Priests Of Zagara, the effects on Vafa' Keleth were 50/50. Some came under the control, while other resisted. And those who resisted were not able to kill the parasite or show immunity like Hestmor's kind, they were able to fend off any command, but that in effect, always resulted in a host Vafa' Keleth's mental breakdown, resulting in madness, severe paranoia, hallucinations, cannibalism, and weird sexual urges.    
 
+### BOSS OF STAGE 1
 
+#### Euyor, Of Para Viphketh
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/761451e4-7419-4c74-ab85-2eb8e9c67226)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/06f490a6-f49e-4dc8-992f-0e529c7a84f0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cf3b794e-51bb-46cc-b6c1-6ccfef249c39)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2a46c0a3-e2e3-4346-800d-3baadb898453)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6219273b-a800-4922-8552-0c2008d110f4)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/840c53b8-986c-474d-a30f-680c1d1cd986)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7e078ec0-a697-4d5e-9ca5-5ba78bba973c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f09fc871-2ec2-4f1a-8ddf-45f4a3ae1a5d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1d1ac0f0-c475-4a82-96e6-fe9804343a79)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b2ec4cdb-d01d-470e-8b00-9370920cf252)
+
+
+* **Name:** Euyor, Of Para Viphketh (also known as Jara-Uma'm by Priests of Zagara)  
+
+* **Biological Name:** 235-A (Proto B) Orcinus orca, Di-Organic Hericium erinaceus, Tri-9 Heterocephalus glaber, Semi-Chilabothrus argentum
+
+* **Possibly Mutated From:** Killer Whale, Lion's Mane Mushroom, Naked Mole Rat, Silver Boa    
+
+* **Gender:** Male	
+
+* **Age:** 44 years 
+
+* **DOB:** October 13, 2107
+
+* **Height:** 10ft 11 inches (332.74 cm) [Phase 1], 14 ft 1 inch (429.26 cm) [Phase 2, due to escaping fungus]
+
+* **Weight:** 650 kilograms (1433 lbs) 
+
+* **Creature Type:** Giant Type, Fungus Type, Reptilian-mammal hybrid
+
+* **Enemy Type:** Boss Of Stage 1, possible recurring mini-boss, Poisonous Enemy (Phase 2 only)
+
+* **Voice Type:** A mixture of a giant whale and a snake maybe? Further exploration needed.
+
+* **Stats (as stated in excel sheet) -** [TO BE DETERMINED]
+
+* **HP (Phase 1):** [TO BE DETERMINED] 	
+
+* **HP (Phase 2):** [TO BE DETERMINED]
+
+* **Stun (Phase 1):** [TO BE DETERMINED] 	
+
+* **Stun (Phase 2):** [TO BE DETERMINED]
+
+* **Speed (Phase 1):** [TO BE DETERMINED]
+
+* **Speed (Phase 2):** [TO BE DETERMINED]
+
+* **Dmg (Phase 1):** [TO BE DETERMINED]
+
+* **Dmg (Phase 2):** [TO BE DETERMINED]
+
+* **After Effects (Phase 1):** None. 
+
+* **After Effects (Phase 2):** Poison. 
+
+* **Projectile Attack (Phase 1):** Swinging His Club Like A Boomerang
+
+* **Projectile Attack (Phase 2):** Poison Balls From Fungus (Works in a similar way to the diamond balls from Moss Of Guwama)
+
+* **Melee Attack (Phase 1):** Club, Stomping Feet
+
+* **Melee Attack (Phase 2):** His Own Cut Head, Stomping Feet 
+
+* **Weakness:** Fire Gun (Draft Name)
+
+* **Resistance:** Fly Pistol (Draft Name)
+
+* **Descriptions:** A giant 10ft boss with a fleshy club weapon that it uses in its first phase. In its second phase, it uses its own cut head like a swinging mace all around the place. It is a rideable mount by the Priests Of Zagara, and so, when it appears, a small rideable seat can be seen on its back. It is sized like a troll/giant orc, but is mainly a mixture of Giant Whale, Silver Snake, and Lion Mane's Mushroom (A white kind of mushroom).
+
+##### Appearance
+
+###### Size:
+
+* In both phases Euyor is of a giant stature, similar to Rancors in Star Wars or Troll In Elden Ring. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e798ac9a-e9d8-4962-be50-3622e28893d4)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/608fef5b-69ec-4e5a-adeb-90e0f961d066)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d6833b7f-0bd3-41b7-934d-d1f540865250)
+
+
+**Phase 1:**
+
+
+* Euyor holds a club in his hand, that is similar to the club you might have seen the trolls in Middle Earth hold. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8fc4c115-6605-4011-a2db-4e0112e9e586)
+
+However, the club's color is white, like the fungus of Lion's mane. So in its color it almost resembles a giant tooth.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b4e55173-85d0-4741-89a3-7e81b23e0937)
+
+But again, it is neither of Ivory or wood, it is partially made up of the fungus that grows from Euyor and all the flesh it collects. So imagine a string of dead bodies and guts over a mushroom, shape it like a wooden club that resembles an ivory due to its color, and if everything fails, think of it like a raw chicken leg. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/465b027d-8877-46c5-a736-1ea315d1bf22)
+
+* This club can be used for stomping like a normal club, or like a boomerang/lightsaber to throw at Hestmor. 
+
+* **The size of the club is around 3 ft 3 inches. Around the third of Euyor's own height.**
+
+
+**Phase 2:**
+
+* In the second phase, Euyor's height increases by 4 ft because of the fungus that escapes from his head. It's time for an obligatory Resident Evil 4 image. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7401381c-102e-4e6e-a22b-dd296edee87f)
+
+However, this escaping fungus resembles more of Lion's Mane mushroom branching out like tree roots.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3475e658-1412-4c2a-9c40-9d41376fe047)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e54cca12-dff7-4499-a0f4-ba22c6a8cd67)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bab1d0da-04c8-4a6a-bee0-3b264d764591)
+
+* This growing fungus on its head, also has pores growing out, which when developed, would throw a poison ball, that will bounce around similarly to the ball from Moss Of Guwama, however it would be colored purple instead of the shiny diamond color that Guwama have. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/24d1a24f-df7e-4d43-ad48-8d88504c5392)
+
+And they would grow on fungus, something like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cf353f47-8f22-499d-a790-bc989ed40b27)
+
+* Again, it would use its cut head like a spinning mace.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/88ca0925-43c2-42de-87cc-6335eb5f93c6)
+
+* Said ahead, extended with the gut that it uses like a handle, is almost 3/4th of the height of Euyor himself. 
+
+###### Skin:
+
+* Euyor's skin in both phases is a mixture of Killer Whale and Silver Snake. The skin is textures and patterned like a snake, but colored like a killer whale's skin, if it makes sense. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/26154219-3f8c-4433-8bf1-65a122913572)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ffb1f1ed-503c-4160-b850-0f1e50ddd510)
+
+**Phase 2:**
+
+* In phase 2, the fungi coming out of Euyor's head is textured like lion's mane fungus, but with a mixture of occasional blood drops growing that will spit out the poison ball.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/34b269ff-fba7-4a9a-9ab2-530a1b294bda)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/82d44222-bad7-49aa-a11c-c2cc74b40cb5)
+
+
+###### Face:
+
+* Both in Phase 1, where his head is attached, and in phase 2, where his head is like a weapon, his face is similar. I would say while the teeth are like that of a killer whale, with hints of snake in his tongue, the face could be more gieger-esque or even berserk like in its nature, with skin patterns shaping in eerie shapes, and eyes that look hella weird. This one may need more discussion and exploration to this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5cf9a6c9-b535-4048-9499-923a26ee6d7e)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/743cf6c1-92e8-44af-ac6d-b862f73266ef)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c9f362ff-d2bc-4111-86a8-4195bfa69040)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d739e783-036d-421c-9a97-96c12a817051)
+
+
+**Phase 2:**
+
+* In phase 2, where Euyor uses its head like a weapon, its face is in a permanent shocked expression. Since at the end of phase 1 boss battle, Hestmor chops his head with her bare hands, that permanent expression of fear and shock in on his face. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d739e783-036d-421c-9a97-96c12a817051)
+
+* Now about he fungus, the fungus will move or more accurately drop/spray over constantly in a gif. Like a milk spill, but upwards if you may. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c6848edc-2eb1-430f-9989-ff4c91f9d11f)
+
+If you have seen Scary Movie (2000) you get what I mean on how the fungus may spill upwards. Though unlike a spray milk of Scary Movie, it sprays more thicker like a growing fungus. Basically it pours upwards, instead of spray. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f824edb3-23ba-4215-b788-c0237e38195e)
+
+###### Torso:
+
+* The Torso in both scenarios is similar to how the skin is described, however, as said before, certain fleshy strings and straps, and maybe a seat can be made out, to suggest that Euyor is a rided upon like a horse. The closest example I can think of is Rancor again.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f25136cb-0c73-40f1-99d1-613296223ff0)
+
+However, again, instead of the leather used on Rancors, this is ALL FLESH and muscles. 
+
+* **Phase 2:**
+
+When his head is cut and the fungus starts pouring upwards, around his head, a little bit of fungus goes downwards. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/75678c53-66db-4993-a184-6452a150b0c4)
+
+
+###### Behind:
+
+* Skin is the same, and nothing major of difference here. 
+
+###### Legs:
+
+* Since it is a mount, its legs are similarly shaped like that of a horse. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5160a6aa-b738-4776-a87c-208e0ba06a0a)
+
+
+* Its feet, well, have fun.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c47cde5a-1328-45d5-8622-e2ab7232fe77)
+
+
+* Its nails, again, have fun.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b1dce0b9-7833-40a6-b9d9-5eadf91d6d35)
+
+Though more seriously, its nail types maybe like ivory white, since nails are our dead cells, and this creature has fungus inside him, so it could be a cool make a mshuroom-type nails I guess. Exploration would be needed, I will try to see if I can draw it by any means,
+
+ 
+##### Enemy Behavior And Animations
+
+###### Phase 1
+
+* Euyor bursting out of the background cave in a suprise jumpscare. 
+
+* Euyor stomping its left and right feet. 
+
+* Euyor swinging his club down on the ground.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/82ea40c9-6c3d-4f24-83f6-dd4743578eb8)
+
+* Euyor throwing his club like a god of war's leviathon axe or a boomerang, with the club spinning around and comic back to his hand.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b82d157a-3da9-444a-84cd-8578cd869218)
+
+* Euyor being shot or damaged, because of which he fails to catch the boomerang swinging club. Then he gets up and picks it.
+
+* Euyor in glory kill state, ready to be finished. 
+
+###### Phase 2
+
+* Euyor once again stomping his feet. 
+
+* Euyor's fungus head spilling upwards like a milk. 
+
+* Euyor swinging his head, by grabbing onto a flesh string, and like swinging an olympic mace thrower (more animation reference would be provided whenever we come to design to POS). 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2ad8ebb7-a07d-404a-96e2-a116fa2c4f1d)
+
+* Blood drops growing on Euyor's fungus head.
+
+* Blood drops bursting pre maturation if Hestmor shoots at it. 
+
+* Blood drops turning into poison balls and being shot from the fungus. 
+
+* Poison ball being shot with a gun before hitting Hestmor. 
+
+* Poison ball being redirected back towards Euyor if Hestmor uses melee (added physics of bouncing).
+
+* Euyor getting shot by his own poison balls (redirected by Hestmor) and losing balance for a while. 
+
+* Euyor dying in the second phase, with his lower body collapsing, and the fungus that was spilling over getting detached from him, as they freeze on the ceiling like a stalactite.  
+
+##### Lore and Stuff
+
+[TO BE ADDED]
+
+##### Biological Implications	
+
+* **Breathing:** Euyor breathes throw his nose, however, the inner circulation is kind of different. Since he is comprised of both animal body parts and fungus, the wind pipe has a division of two, at which, oxygen is redirected to each end via a flap that flaps around at a 120 flaps per minute. Basically if the flap swings leftward, it will block windpipe tunnel that leads to fungus area while redirecting air towards the lungs, and vice versa, if the flap swings right, it redirects air towards the fungus area while very, very, temporarily blocking the lungs area. Due to requirement for double air, they also inhale and exhale at a double rate, and hence, their inner body temperature are very high and they also need a lot of food. 
+
+* **Feeding:** They are fed anything with high meat. From goat to whales to even a bus full of teenage cheerleaders, it will eat them all and still ask for more, due to its maintenance of inner blood and fungus circulation. It lives in a symbiotic relationship with the fungus inside, which is also the reason it eats so much, as mushrooms feed on dead organic matter, and eating that big of an amount is a way for Euyor to prevent that fungus from eating him and his body.  
+
+* **Hydration:** Water and double the amount, especially if its head is cut off. As the poison ball is basically the fungus's fruit, and fungus needs water to produce its foods.
+
+* **Digestion:** Half of the eaten food goes normal digestive root, and half of it is redirected to the fungus growing inside. It has two stomachs like a cow and the redirection happens voluntarily, as Euyor has the ability to open or close the tunnel to one of its stomach, just by contracting his muscles. 
+
+* **Reproduction:** Euyor are, in a way, a mix of organic and mechanical beings, though not in traditional cyborg sense. The reproduction is similar to humans or any other animals, with the sexual reproduction resembling that of pigs. However, when an Euyor type is born, their belly is cut in an isolated chamber, and a fungus is strategically planted in their body, including a second stomach and allowed to heal. This is a practice that has been carried out by New Priests Of Zagara who breeds these creatures and do these alterations. So basically, Euyor's are capable of living a fungus free life, even if that makes them less strong, however, due to New Priest Of Zagara's meddling, certain newer babies have been born with the fungus already in their stomach. Basically re-writing their genetic code by constructional, almost mechanical, alterations. 
+
+* **Toxic Waste Disposal:** The food eaten by the fungus is turned into fruits, which Euyor's types vomit out of their mouth on occasion of 4-5 maturation days. These balls are poison to anyone who touches this, but it is valuable to both Old and New Priests of Zagara for their potential militaristic usage. The food eaten by his regular stomach boils down regularly and poops out, however, in case of constipation or other digestion problems, the food in his stomach can not only grow worms, but also, you guess it, fungus, with high, and I mean high chances of killing his kind.
+
+* **Thought Processes:** It is said that before domestication by New Priests Of Zagara, Euyor's kind were mostly non-combatant creatures who would only attack if provoked, otherwise prefering quite gathering of food, most of which was vegetables or small hunted animals like rabbits or rats, or even in some cases, reptiles like Lizards or spiders like Goliath birdeater. Though they were very simple and low IQ, they were on the higher EQ spectrum, showing emotions to death and living similar to that of Elephants. However, after the domestication, they became more feral and hungry, prefering violence and hunting more and more, as their body temperature and genetics changed to make them one of the angriest and most feral creatures in the world. In fact, his kind is so angry now, that Nile Crocodiles look like a buddhist saint in front of them. 
 
 
 
