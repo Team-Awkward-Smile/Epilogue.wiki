@@ -1617,39 +1617,39 @@ And for a creature whose body temperature requirements are high, inner drowning 
 
 [TO BE ADDED]
 
-###### Worship Of Rumaki-Karana 
+##### Worship Of Rumaki-Karana 
 
 [TO BE ADDED]
 
-####### Interpretation 1 of Rumaki-Karana 
+###### Interpretation 1 of Rumaki-Karana 
 
 [TO BE ADDED]
 
-####### Interpretation 2 of Rumaki-Karana
+###### Interpretation 2 of Rumaki-Karana
 
 [TO BE ADDED]
 
-####### Interpretation 3 of Rumaki-Karana
+###### Interpretation 3 of Rumaki-Karana
 
 [TO BE ADDED]
 
-####### Interpretation 4 of Rumaki-Karana
+###### Interpretation 4 of Rumaki-Karana
 
 [TO BE ADDED]
 
-####### Civil War Of 2101
+###### Civil War Of 2101
 
 [TO BE ADDED]
 
-####### Other Known Interpretations Of Rumaki-Karana in different Vafa' Keleth cultures and subspecies
+###### Other Known Interpretations Of Rumaki-Karana in different Vafa' Keleth cultures and subspecies
 
 [TO BE ADDED]
 
-######## Alliance With Priests Of Zagara
+####### Alliance With Priests Of Zagara
 
 [TO BE ADDED]
 
-######## War With Priests Of Zagara
+####### War With Priests Of Zagara
 
 [TO BE ADDED]
 
