@@ -1617,7 +1617,7 @@ And for a creature whose body temperature requirements are high, inner drowning 
 
 [TO BE ADDED]
 
-##### Worship Of Rumaki-Karana 
+###### Worship Of Rumaki-Karana 
 
 [TO BE ADDED]
 
@@ -1645,15 +1645,15 @@ And for a creature whose body temperature requirements are high, inner drowning 
 
 [TO BE ADDED]
 
-####### Alliance With Priests Of Zagara
+###### Alliance With Priests Of Zagara
 
 [TO BE ADDED]
 
-####### War With Priests Of Zagara
+###### War With Priests Of Zagara
 
 [TO BE ADDED]
 
-######## Mind Control Parasites, and 50/50 probabilities
+####### Mind Control Parasites, and 50/50 probabilities
 
 [TO BE ADDED]
 
