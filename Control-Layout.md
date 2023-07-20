@@ -11,7 +11,7 @@ Walk Forward (Right Side) | Right Arrow | D | D-pad Right | Analog Right | ✔�
 Walk Forward (Left Side) | Left Arrow | A | D-pad Left | Analog Left | ✔️
 Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | Press Select Button To Toggle Between Run and Walk | L3 Right | ✔️
 Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | Press Select Button To Toggle Between Run and Walk | L3 Left | ✔️
-Jump | F | Space | X | X | 
+Jump | F | Space | X | X | ✔️
 Slide    (Note: If Direction Button are not pressed, then Hestmor will slide whatever direction his sprite is facing to) | Space | Left Ctrl | Circle | Circle | ✔️
 Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up | ✔️
 Crouch | Down Arrow | S | D-Pad Down | Analog Down | ✔️
