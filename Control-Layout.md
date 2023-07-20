@@ -11,8 +11,8 @@ Walk Forward (Right Side) | Right Arrow | D | D-pad Right | Analog Right | ✔�
 Walk Forward (Left Side) | Left Arrow | A | D-pad Left | Analog Left | ✔️
 Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | Press Select Button To Toggle Between Run and Walk | L3 Right | ✔️
 Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | Press Select Button To Toggle Between Run and Walk | L3 Left | ✔️
-Jump | Z | Space | X | X | ✔️
-Slide    (Note: If Direction Button are not pressed, then Hestmor will slide   whatever direction his sprite is facing to) | Space | Left Ctrl | Circle | Circle | ✔️
+Jump | F | Space | X | X | 
+Slide    (Note: If Direction Button are not pressed, then Hestmor will slide whatever direction his sprite is facing to) | Space | Left Ctrl | Circle | Circle | ✔️
 Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up | ✔️
 Crouch | Down Arrow | S | D-Pad Down | Analog Down | ✔️
 Look Up | Up Arrow | W | D-Pad Up | Analog Up | ✔️ 
@@ -22,7 +22,8 @@ Look Up | Up Arrow | W | D-Pad Up | Analog Up | ✔️
 Actions | Retro   (PC) | Modern   (PC) | Retro      (Controller) | Modern   (Controller) | Implemented
 -- | -- | -- | -- | -- | --
 Melee (Swipe Attack) | Left Ctrl | Mouse Click 1 | Square | R1 | ✔️
-Melee (Glory Kill) | Left Ctrl (when near an enemy in glory   kill state) | Mouse Click 1 (when near an enemy in   glory kill state) | Square   (when near an enemy in glory kill   state) | R1   (when near an enemy in glory kill   state) | ✔️
+Melee (Slow/Deep Glory Kill) | Left Ctrl (when near an enemy in glory   kill state) | Mouse Click 1 (when near an enemy in   glory kill state) | Square   (when near an enemy in glory kill   state) | L1   (when near an enemy in glory kill   state) | 
+Melee (Fast Glory Kill) | X (Keyboard) (when near an enemy in glory   kill state) | Mouse Click 2 (when near an enemy in  glory kill state) | Circle   (when near an enemy in glory kill   state) | R1   (when near an enemy in glory kill   state) |
 Pick Up Gun / Drop Gun | X (Keyboard) | Mouse Click 2 | Triangle | Triangle | ✔️
 Growling | X (Keyboard) | Mouse Click 2 | Triangle | Triangle | ✔️
 Shoot Gun | Left Ctrl | Mouse Click 1 | Square | R1 | ✔️
