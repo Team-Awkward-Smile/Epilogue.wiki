@@ -11,8 +11,8 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 (Note: Currently, due to sloth-like progress in writing world building and any plot outline, I am just listing down the stages.)
 
 * **Stage 1** - Hestmor's Nest
-* **Stage 2** - Lake Of Va' kua-Eunch
-* **Stage 3** - Sewers Of Madness
+* **Stage 2** - Sewers Of Madness
+* **Stage 3** - Lake Of Va' kua-Eunch
 * **Stage 4** - Graveyards Of Explorers
 * **Stage 5** - Shrine Of Maramata
 * **Bonus To Stage 5** - The Webs Of Spider-mother (Or Patch's Domain)
