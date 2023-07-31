@@ -63,6 +63,7 @@ Triggers the Walking animation, and applies a horizontal velocity to the charact
 - **Run**, if the Running Condition is met while moving
 
 > - **Speed**: 100 📤
+
 > **Running Condition**: when playing on a controller with the Retro Control Scheme, pressing Select will toggle between Walking and Running. In all other cases, the Run Modifier key must be held
 
 ## Run
@@ -74,6 +75,7 @@ Triggers the Running animation, and applies a horizontal velocity to the charact
 - **Walk**, if the Running Condition is not met while moving
 
 > **Speed**: 200 📤
+
 > **Running Condition**: when playing on a controller with the Retro Control Scheme, pressing Select will toggle between Walking and Running. In all other cases, the Run Modifier key must be held
 
 ## Crouch
@@ -99,7 +101,7 @@ Triggers the Slide animation. For now, no changes are applied to the character's
 > Maybe transition to the Fall state if the player slides off of a platform? For now, the slide continues as normal
 
 ## Jump
-Triggers the animation of the character leaving ground. On enter, the character's horizontal speed is set to 0 as the animation plays. When the animation ends (and thus the character finished the "crouching a little to gain more power" animation), the second part of the animation plays, and the character's horizontal speed will be set to a value according to it's facing position, so the jump will always move Hestmor forwards. Can transition to the following states:
+Triggers the animation of the character leaving ground. On enter, the character's horizontal speed is set to 0 as the animation plays. When the animation ends (and thus the character finished the "crouching a little to gain more power" animation), the second part of the animation plays, and the character's horizontal speed will be set to a value according to it's facing position or previous speed. If the Jump happens while Hestmor is moving, it will follow the same direction, allowing the player to jump forwards and backwards. If the Jump happens while standing still, it will move Hestmor forward in the direction she's currently facing. Can transition to the following states:
 - **Fall**, if the character's vertical speed increases above 0 (meaning the character is no longer rising from the jump, but falling after reaching it's peak)
 - **Idle**, if the character hits the ground while ascending (for example, by jumping towards a slope)
 - **Grab Ledge**, if the character touches a ledge. A ledge is a wall that does not reach the full height of the character
