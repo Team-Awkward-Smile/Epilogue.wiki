@@ -43,8 +43,8 @@ Here's a more in-depth explanation of each State. Properties tagged with a 📤 
 
 ## Idle
 The main state. Will trigger the Idle animation on enter. Can transition to the following states:
-- **Walk**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state). The Toggle Run key must not be held down
-- **Run**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state). The Toggle Run key must be held down
+- **Walk**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state). The Running condition must not be met
+- **Run**, when the player moves the character while not facing a wall (moving while facing a wall will maintain the character in the Idle state). The Running condition must be met
 - **Crouch**, when the Crouch key is held down
 - **Fall**, when the character leaves ground (for example, if the ground crumbles beneath the character's feet while standing still)
 - **Jump**, when the Jump key is pressed
@@ -52,15 +52,18 @@ The main state. Will trigger the Idle animation on enter. Can transition to the 
 - **Growl**, when the Growl key is pressed
 - **Vault**, when the jump key is pressed near a wall that does not reach Hestmor's height
 
+> **Running Condition**: when playing on a controller with the Retro Control Scheme, pressing Select will toggle between Walking and Running. In all other cases, the Run Modifier key must be held
+
 ## Walk
 Triggers the Walking animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. Can transition to the following states:
 - **Idle**, if the player let go of the movement key, or if they try moving towards a wall
 - **Jump**, is the Jump key is pressed
 - **Crouch**, if the Crouch key is held down
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
-- **Run**, if the Toggle Run key is held down while moving
+- **Run**, if the Running Condition is met while moving
 
 > - **Speed**: 100 📤
+> **Running Condition**: when playing on a controller with the Retro Control Scheme, pressing Select will toggle between Walking and Running. In all other cases, the Run Modifier key must be held
 
 ## Run
 Triggers the Running animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. Can transition to the following states:
@@ -68,9 +71,10 @@ Triggers the Running animation, and applies a horizontal velocity to the charact
 - **Jump**, is the Jump key is pressed
 - **Slide**, if the Crouch key is pressed
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
-- **Walk**, if the Toggle Run key is not being held down while moving
+- **Walk**, if the Running Condition is not met while moving
 
 > **Speed**: 200 📤
+> **Running Condition**: when playing on a controller with the Retro Control Scheme, pressing Select will toggle between Walking and Running. In all other cases, the Run Modifier key must be held
 
 ## Crouch
 Triggers the Crouch animation, reducing the character's Main HitBox size (the HitBox used to determine collision against the world). In the future, will also the character's HurtBox size (the HitBox used to detect attacks that hit the character). While Crouching, the character cannot move. After a short delay, the camera will pan down to show what's beneath the character, and will remain lowered until the Crouch key is released. When this happens, the camera will return to it's original position, ending the State on arrival. Can transition to the following states:
