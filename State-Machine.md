@@ -10,6 +10,8 @@ stateDiagram-v2
     Idle --> Fall
     Idle --> Melee_Attack
     Idle --> LookUp
+    Idle --> Growl
+    Idle --> Vault
     Walk --> Crouch
     Walk --> Jump
     Walk --> Fall
@@ -31,10 +33,10 @@ stateDiagram-v2
     Slide --> Idle
     Slide --> Jump
     Grab_Ledge --> Fall
-    Grab_Ledge --> Climb_Ledge
-    Climb_Ledge --> Idle
     Melee_Attack --> Idle
     LookUp --> Idle
+    Growl --> Idle
+    Vault --> Idle
 ```
 
 Here's a more in-depth explanation of each State. Properties tagged with a 📤 are editable from the Editor, allowing their values to be changed without changing the code.
@@ -47,6 +49,8 @@ The main state. Will trigger the Idle animation on enter. Can transition to the 
 - **Fall**, when the character leaves ground (for example, if the ground crumbles beneath the character's feet while standing still)
 - **Jump**, when the Jump key is pressed
 - **Slide**, when the Slide key is pressed
+- **Growl**, when the Growl key is pressed
+- **Vault**, when the jump key is pressed near a wall that does not reach Hestmor's height
 
 ## Walk
 Triggers the Walking animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. Can transition to the following states:
@@ -102,22 +106,16 @@ Triggers the animation of the character leaving ground. On enter, the character'
 ## Fall
 Triggers the animation of the character falling. If the character reaches the ground, the landing animation will play, and only after it is finished the character will transition to the next state. Can transition to the following states:
 - **Idle**, if the character touches the ground
-- **Grab Ledge**, if the character touches a ledge. A ledge is a wall that does not reach the full height of the character
+- **Grab Ledge**, if the character touches a ledge. A ledge is a wall that touches `HeadRayCast2D` but not `LedgeRayCast2D` positioned a little bit above
 
 > Default Transition: 0.1 s to recover from landing (other actions are blocked during this time)
 > ⏹ The Ledge Grabbing mechanic still needs some work
 
 ## Grab Ledge
-No animations exists for this state yet, and the implementation is very rough. The idea is the following:
-- During a jump, if the player touches a wall, two RayCasts will be used to determine the height of the wall.
-- If the wall is smaller than the character's waist, a Vaulting animation will play and the character will move to the ground above, near the edge of the platform, transitioning to the Idle state
-- If the wall if taller than the character's waist, but smaller than the character's height, a Grabbing Ledge animation will play, and the character will hang from the ledge. Pressing the Down key will make the character let go of the ledge, dropping to the ground below. Pressing the Jump key will trigger a Climb Ledge animation, and move the character to the ground above, near the edge of the ledge, transitioning to the Idle state
+On enter, Hestmor will stop moving both horizontally and vertically, and the Grabbing Ledge animation will play. If this animation finishes and no input is detected, the Looking animation will start playing. If at any time the Jump key is pressed, the Climbing animation will play, and after it is finished, Hestmor will be moved up the ledge. The implementation is still rough. Can transition to:
 
-> ⏹ Things we need to discuss:
-> - Is this implementation good enough?
-> - What keys will be used to change states?
-> - Will the player be able to attack while hanging?
-> - From which height will the character hang?
+- **Idle**, after the Jump key is pressed and Hestmor finishes climbing
+- **Fall**, if the Down key is pressed while hanging
 
 ## Melee Attack
 Still under development. Will trigger the Melee Attack animation, which controls the attack hitbox and duration. Can transition to:
@@ -131,3 +129,21 @@ No animations exist for this State for now. After a short delay, pans the camera
 > - **Camera Ending Position**: 100 units above Hestmor 📤
 > - **Camera Movement Duration**: 0.5 s
 > - **Return Duration**: 0.2 s
+
+## Growl
+On enter, Hestmor's Current HP will be checked, and a different animation will play out depending on it's value, according to the following table:
+
+HP | Animation
+---|-----------
+1  | growl_strong
+2  | growl_medium
+3+ | growl_weak
+
+For now, this difference is purely visual. Can transition to:
+
+- **Idle**, after the animation finishes
+
+## Vault
+No animations exist for this State yet, so it's very rough. Performs the Climbing animation used by the Grab Ledge State, and moves Hestmor when the animation finishes. Can transition to:
+
+- **Idle**, after the animation finishes
