@@ -91,7 +91,7 @@ Triggers the Slide animation. For now, no changes are applied to the character's
 > Maybe transition to the Fall state if the player slides off of a platform? For now, the slide continues as normal
 
 ## Jump
-Triggers the animation of the character leaving ground. On enter, the character's horizontal speed is set to 0 as the animation plays. When the animation ends (and thus the character finished the "crouching a little to gain more power" animation), the second part of the animation plays, and the character's horizontal speed is returned to it's previous value. The character cannot be moved during the jump, so jumping while standing still will result in a purely vertical jump. Jumping while moving will result in a jump forwards. Can transition to the following states:
+Triggers the animation of the character leaving ground. On enter, the character's horizontal speed is set to 0 as the animation plays. When the animation ends (and thus the character finished the "crouching a little to gain more power" animation), the second part of the animation plays, and the character's horizontal speed will be set to a value according to it's facing position, so the jump will always move Hestmor forwards. Can transition to the following states:
 - **Fall**, if the character's vertical speed increases above 0 (meaning the character is no longer rising from the jump, but falling after reaching it's peak)
 - **Idle**, if the character hits the ground while ascending (for example, by jumping towards a slope)
 - **Grab Ledge**, if the character touches a ledge. A ledge is a wall that does not reach the full height of the character
