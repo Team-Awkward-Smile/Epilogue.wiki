@@ -27,7 +27,7 @@ To allow the player to pick up guns during the game, an `Area2D` must be added a
 ## Audio
 Half of the joy of shooting guns come from the sounds they make. Add a `AudioStreamPlayer` as a child of the gun to allow it to play sounds during the game.
 
-#The Projectile
+# The Projectile
 To allow for more customization, projectiles are not part of the gun, and should be created in a separate scene. Another base script is available for this task, `Projectile`. Again, feel free to create a new custom script for your projectile, as long as it inherits from this script.
 
 ## Setting up
