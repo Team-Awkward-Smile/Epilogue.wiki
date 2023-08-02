@@ -55,7 +55,7 @@ The main state. Will trigger the Idle animation on enter. Can transition to the 
 > **Running Condition**: when playing on a controller with the Retro Control Scheme, pressing Select will toggle between Walking and Running. In all other cases, the Run Modifier key must be held
 
 ## Walk
-Triggers the Walking animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. Can transition to the following states:
+Triggers the Walking animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. If the player walks backwards (i.e. in the direction opposite to the direction Hestmor is facing), the walking speed will be reduced by 50%. Can transition to the following states:
 - **Idle**, if the player let go of the movement key, or if they try moving towards a wall
 - **Jump**, is the Jump key is pressed
 - **Crouch**, if the Crouch key is held down
@@ -67,7 +67,7 @@ Triggers the Walking animation, and applies a horizontal velocity to the charact
 > **Running Condition**: when playing on a controller with the Retro Control Scheme, pressing Select will toggle between Walking and Running. In all other cases, the Run Modifier key must be held
 
 ## Run
-Triggers the Running animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. Can transition to the following states:
+Triggers the Running animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. If the player runs backwards (i.e. in the direction opposite to the direction Hestmor is facing), the running speed will be reduced by 50%. Can transition to the following states:
 - **Idle**, if the player let go of the movement key, or if they try moving towards a wall
 - **Jump**, is the Jump key is pressed
 - **Slide**, if the Crouch key is pressed
@@ -107,7 +107,6 @@ Triggers the animation of the character leaving ground. On enter, the character'
 - **Grab Ledge**, if the character touches a ledge. A ledge is a wall that does not reach the full height of the character
 
 > - **Speed**: -400 📤
-> ⏹ The Ledge Grabbing mechanic still needs some work
 
 ## Fall
 Triggers the animation of the character falling. If the character reaches the ground, the landing animation will play, and only after it is finished the character will transition to the next state. Can transition to the following states:
@@ -115,7 +114,6 @@ Triggers the animation of the character falling. If the character reaches the gr
 - **Grab Ledge**, if the character touches a ledge. A ledge is a wall that touches `HeadRayCast2D` but not `LedgeRayCast2D` positioned a little bit above
 
 > Default Transition: 0.1 s to recover from landing (other actions are blocked during this time)
-> ⏹ The Ledge Grabbing mechanic still needs some work
 
 ## Grab Ledge
 On enter, Hestmor will stop moving both horizontally and vertically, and the Grabbing Ledge animation will play. If this animation finishes and no input is detected, the Looking animation will start playing. If at any time the Jump key is pressed, the Climbing animation will play, and after it is finished, Hestmor will be moved up the ledge. The implementation is still rough. Can transition to:
