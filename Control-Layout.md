@@ -27,7 +27,6 @@ Melee (Fast Glory Kill) | X (Keyboard) (when near an enemy in glory   kill state
 Pick Up Gun / Drop Gun | X (Keyboard) | Mouse Click 2 | Triangle | Triangle | ✔️
 Growling | X (Keyboard) | Mouse Click 2 | Triangle | Triangle | ✔️
 Shoot Gun | Left Ctrl | Mouse Click 1 | Square | R1 | ✔️
-Throw Gun (when empty) | Left Ctrl | Mouse Click 1 | Square | R1 | 
 Aim Upwards | W | Mouse Aiming Up | L1 | Right Analog Up | ✔️
 Aim Downwards | S | Mouse Aiming Down | R1 | Right Analog Down | ✔️
 Aim Left | A | Mouse Aiming Left | L2 | Right Analog Left | ✔️
