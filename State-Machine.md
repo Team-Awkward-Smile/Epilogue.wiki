@@ -18,12 +18,14 @@ stateDiagram-v2
     Walk --> Melee_Attack
     Walk --> Run
     Walk --> Idle
+    Walk --> Crawl
     Run --> Slide
     Run --> Jump
     Run --> Fall
     Run --> Idle
     Run --> Walk
     Run --> Melee_Attack
+    Run --> Crawl
     Crouch --> Idle
     Jump --> Idle
     Jump --> Fall
@@ -37,6 +39,7 @@ stateDiagram-v2
     LookUp --> Idle
     Growl --> Idle
     Vault --> Idle
+    Crawl --> Idle
 ```
 
 Here's a more in-depth explanation of each State. Properties tagged with a 📤 are editable from the Editor, allowing their values to be changed without changing the code.
@@ -61,6 +64,7 @@ Triggers the Walking animation, and applies a horizontal velocity to the charact
 - **Crouch**, if the Crouch key is held down
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
 - **Run**, if the Running Condition is met while moving
+- **Crawl**, if walking over a slope steeper than 40º
 
 > - **Speed**: 100 📤
 
@@ -73,6 +77,7 @@ Triggers the Running animation, and applies a horizontal velocity to the charact
 - **Slide**, if the Crouch key is pressed
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
 - **Walk**, if the Running Condition is not met while moving
+- **Crawl**, if running over a slope steeper than 40º
 
 > **Speed**: 200 📤
 
@@ -104,14 +109,16 @@ Triggers the Slide animation. For now, no changes are applied to the character's
 Triggers the animation of the character leaving ground. On enter, the character's horizontal speed is set to 0 as the animation plays. When the animation ends (and thus the character finished the "crouching a little to gain more power" animation), the second part of the animation plays, and the character's horizontal speed will be set to a value according to it's facing position or previous speed. If the Jump happens while Hestmor is moving, it will follow the same direction, allowing the player to jump forwards and backwards. If the Jump happens while standing still, it will move Hestmor forward in the direction she's currently facing. Can transition to the following states:
 - **Fall**, if the character's vertical speed increases above 0 (meaning the character is no longer rising from the jump, but falling after reaching it's peak)
 - **Idle**, if the character hits the ground while ascending (for example, by jumping towards a slope)
-- **Grab Ledge**, if the character touches a ledge. A ledge is a wall that does not reach the full height of the character
+- **Grab Ledge**, if the player touches a ledge that's between 0 and 30 pixels below Hestmor's head
+- **Vault**, if the player touches a ledge that's more than 30 pixels below Hestmor's head
 
 > - **Speed**: -400 📤
 
 ## Fall
 Triggers the animation of the character falling. If the character reaches the ground, the landing animation will play, and only after it is finished the character will transition to the next state. Can transition to the following states:
 - **Idle**, if the character touches the ground
-- **Grab Ledge**, if the character touches a ledge. A ledge is a wall that touches `HeadRayCast2D` but not `LedgeRayCast2D` positioned a little bit above
+- **Grab Ledge**, if the player touches a ledge that's between 0 and 30 pixels below Hestmor's head
+- **Vault**, if the player touches a ledge that's more than 30 pixels below Hestmor's head
 
 > Default Transition: 0.1 s to recover from landing (other actions are blocked during this time)
 
@@ -122,7 +129,7 @@ On enter, Hestmor will stop moving both horizontally and vertically, and the Gra
 - **Fall**, if the Down key is pressed while hanging
 
 ## Melee Attack
-Still under development. Will trigger the Melee Attack animation, which controls the attack hitbox and duration. Can transition to:
+Will trigger the Melee Attack animation, which controls the attack HitBox and duration. Can transition to:
 - **Idle**, when the attack animation finishes
 
 ## Look Up
@@ -148,6 +155,30 @@ For now, this difference is purely visual. Can transition to:
 - **Idle**, after the animation finishes
 
 ## Vault
-No animations exist for this State yet, so it's very rough. Performs the Climbing animation used by the Grab Ledge State, and moves Hestmor when the animation finishes. Can transition to:
+Vaults over an obstacle directly in front of Hestmor by playing the Vault animation and snapping Hestmor to a point above the obstacle when the animation finishes. Can transition to:
 
 - **Idle**, after the animation finishes
+
+> - **Duration**: 0.5 s (other actions cannot be performed during this time)
+
+## Take Damage
+This special State is mostly used to manage the animation aspect of taking damage, since most of the logic is tied to the `Player` class. If Hestmor takes damage and her HP is still above 0, she will enter this State automatically. The Take Damage animation will play, and Hestmor's Sprite will flash white for a few seconds, during which her HurtBox will be disabled, making her immune to damage caused by other HitBoxes (but not special damage, like falling off a pit, for example). After the defined amount of time passes, her Sprite will return to normal and her HurtBox will be re-enabled. Can transition to:
+
+- **Idle**, after the Take Damage animation finishes (the Sprite blinking and invulnerability is not tied to this State and will remain active for the defined time)
+
+> - **Duration**: 0.2 s
+> - **Invulnerability Duration**: 1 s
+
+## Die
+This special State is entered automatically if Hestmor's HP drops below 0 after taking damage. Cannot transition to any other State, and will trigger the Event `PlayerDied` after a few seconds, prompting the game to reload the current scene and apply any necessary changes to it.
+
+> - **Duration**: 0.5 s
+> - **Event Trigger Delay**: 2 seconds after the Die animation finishes
+
+## Crawl
+On enter, the Crawling animation will begin playing. If the movement input is released, the animation will be paused until inputs are received again. For now, the movement speed is constant and Hestmor cannot jump or perform any other actions besides moving horizontally while Crawling. Can transition to:
+
+- **Idle**, if Hestmor moves to flat ground or to a slope between 1 and 39º
+
+> - **Crawling Speed**: 50 📤
+> - **Start/End Crawl Delay**: instant (there are no transitions between States, Hestmor will snap to the new animation)
