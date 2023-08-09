@@ -2,6 +2,12 @@ The State Machine of Hestmor currently looks like this:
 
 ``` mermaid
 stateDiagram-v2
+    state special: Special { 
+       any_state: Any State
+       any_state --> TakeDamage
+       any_state --> Die
+    }
+
     [*] --> Idle
     Idle --> Walk
     Idle --> Run
@@ -30,8 +36,10 @@ stateDiagram-v2
     Jump --> Idle
     Jump --> Fall
     Jump --> Grab_Ledge
+    Jump --> Vault
     Fall --> Idle
     Fall --> Grab_Ledge
+    Fall --> Vault
     Slide --> Idle
     Slide --> Jump
     Grab_Ledge --> Fall
