@@ -106,9 +106,9 @@ So as stated before, there are two gun extracting animations. Fast Glory Kill an
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e6175b2c-882c-4c68-8c61-d4131601698c)
 
 
+#### Lore 
 
-
-
+[TO BE ADDED]
 
 
 
