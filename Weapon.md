@@ -8,6 +8,9 @@
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b57c13dd-ee44-4ffc-acb7-37fa7601b7bb)
 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cff0db89-3f46-4764-87f5-411128e3bd0a)
+
+
 Imagine a mosquito sting mounted on this one. 
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/60984cda-d5a5-488d-ad49-12a3ee90a7ba)
