@@ -641,67 +641,25 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 #### Appearance
 ##### Front-End
 * The face of Old Testament Priests, resembles a mixture of a skinned-wolf with no fur. Their jawline is unusual for their faces, and certain parts of their bones poke out from their chin, though never piercing it. 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fb7cb175-a703-4194-8b1f-1477df3ced4c)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/79e7727c-f849-4309-aebb-7080f6fa8922)
 
 * They have yellow eyes, that can glow in the dark. While them in concept could work, they are not completely necessary for sprite work, as we can hide their eyes with the hood the priest wears.
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a395896d-09e6-4952-9bf3-8d13f365bf8b)
-
 * They have the old sigil of Zagara on their forehead. I am still working and thinking on the sigils, as they would be part of their cloth as well. Though, for contextual sake, if a sigil was to be made, this is how it would be placed upon their forehead (see bottom image).
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c7bb25fd-a597-47c3-9da2-825b228eb386)
 
 * Since they are old people, their lips are thin and their teeth are crooked. (see image on the bottom)
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/02ccdcd4-4ac5-40b9-8cc3-40558938bf7f)
-
 * While I have some internal debate inside my mind on whether to give them human like hands or paws, a mixture of both can work. Here are some types of hands references, that you can use to come to your own conclusion on what kind of hands can be most useful.
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6d146052-eca5-4446-b9d3-250ae97ebde3)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bc901978-f43d-4087-be04-b897c44f0484)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2b27fda5-d822-4edb-8155-e80ec874882d)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e5a4779-e362-49c6-832e-dff09782acab)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7e4ee7e4-f246-4334-8320-3553020d7142)
-
 * They carry a staff that is made out of bones. Think of those classic fantasy evil mages/wizards, and you get the idea. In this staff, you can make out strings of flesh acting as ropes to keep the staff together. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a3361355-c640-46c9-bd1f-0207473af10f)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9999cdf1-a0d5-4ca1-82d3-994d943433dc)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/99fa1895-b56c-40cf-a366-a1eba1458949)
-
 
 ##### Back-End
 * Most of their behind is covered by the robe/hood they wear. I will once again share that image from M. Night Shyamalan's The Village, to give some idea. Plus the dementors from Harry Potter as well, if that helps.
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8a5fcdd3-3dab-498d-939c-5ff9b0cefb57)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6427a044-d54a-4df5-8a87-73d3deddba9b)
-
-
 * If we are to ever share their back (which I technically don't plan to, but just in case), their back would be a mixture of this back and the porcupine back like The Village.
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/06f78128-91aa-49e7-9734-4d518a6d693d)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5df4e157-4dcd-4dd9-bed8-96c2362f742b)
   
 * At the spots where said porcupine pines emerges from, there is a little tearing of skin. Suggesting that it is not a natural evolution or mutation. Feel free to ask for more details if necessary. 
 
 * The feet, if we ever show them, are shaped like an Ostrich's feet but are covered in hair like a wolf's feet. Instead of nails, they have open bones at their toes that are shaped like an ostrich's nails. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ead28830-52d2-4370-945f-2a40999098e0)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7261b939-4f25-419f-a909-303157c3cec2)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/48120d07-7caa-4238-98a9-8251d70c20e9)
-
 
 #### Creature Behavior and Animations
 * The first animation of the priests is them tapping their sticks on the ground, in relation to the musical rhythm of "Song Of Old Testament". 
