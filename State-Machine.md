@@ -92,14 +92,10 @@ Triggers the Running animation, and applies a horizontal velocity to the charact
 > **Running Condition**: when playing on a controller with the Retro Control Scheme, pressing Select will toggle between Walking and Running. In all other cases, the Run Modifier key must be held
 
 ## Crouch
-Triggers the Crouch animation, reducing the character's Main HitBox size (the HitBox used to determine collision against the world). In the future, will also the character's HurtBox size (the HitBox used to detect attacks that hit the character). While Crouching, the character cannot move. After a short delay, the camera will pan down to show what's beneath the character, and will remain lowered until the Crouch key is released. When this happens, the camera will return to it's original position, ending the State on arrival. Can transition to the following states:
-- **Idle**, if the Crouch key is released. The transition will only happen when the camera reaches it's original position
+Triggers the Crouch animation, reducing the character's Main HitBox size (the HitBox used to determine collision against the world). In the future, will also the character's HurtBox size (the HitBox used to detect attacks that hit the character). While Crouching, the character cannot move. Can transition to the following states:
+- **Idle**, if the Crouch key is released. The transition will only happen when the Standing Up animation finishes playing
 
 > - **Transition**: 0.4 s to crouch/un-crouch. Other actions are blocked during this time
-> - **Camera Movement Start Delay**: 0.5 s 📤
-> - **Camera Ending Position**: 75 units below Hestmor
-> - **Movement Duration**: 0.5 s 📤
-> - **Return Duration**: 0.2 s
 
 ## Slide
 Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide starts, the value of `FloorMaxAngle` of the character will be set to 0, meaning it cannot go up slopes, and will move faster when going down slopes. After the slide ends, the value of `FloorMaxAngle` will be set to 45, returning the slope interaction to it's default. Can transition to the following states:
