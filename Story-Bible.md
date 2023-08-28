@@ -602,13 +602,9 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
 ### The Old Priests Of Zagara
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8766dd08-5f0b-4344-bd3a-d22b70328673)
+**Drafted Concept Art For Old Priest Of Zagara as made by Skaers:**
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b23286c2-88d5-497f-98c3-0c2016282f70)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cd2f2a80-6dbb-4482-a38a-d083e4d39a21)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/213c6844-bb56-4207-9e47-8479e90d8eb3)
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/38b500df-c54d-4d2c-8400-d323dd603709)
 
 
  **Symbol number 10, as chosen for the symbol of destruction:**
