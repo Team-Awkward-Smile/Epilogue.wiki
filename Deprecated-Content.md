@@ -1,4 +1,4 @@
-# Used Reference Images Of Old Priest Of Zagara**
+# Used Reference Images Of Old Priest Of Zagara
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8766dd08-5f0b-4344-bd3a-d22b70328673)
 
