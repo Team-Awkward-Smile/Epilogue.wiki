@@ -609,6 +609,12 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cd2f2a80-6dbb-4482-a38a-d083e4d39a21)
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/213c6844-bb56-4207-9e47-8479e90d8eb3)
+
+
+ **Symbol number 10, as chosen for the symbol of destruction:**
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6d77e8b1-b09b-445e-9c1f-3b552528dea3)
+
  
 **Biological Name:** 4-4 Erethizon dorsatum, 7-4, Di-organism, Canis lupus, 54-isotope Uranium Dioxide 
 
