@@ -378,7 +378,7 @@ The current one that Yuna is in, was comissioned by Captain Ahab (pseudonym take
 
 ### Lore And Stuff
 
-Patches belong to the same species as Hestmor, and so have lived a very similar life. At some point, he grew obsessed with wrapping human faces around his skin, and so he became obsessed to the point that he even killed his brother and sisters, when they tried to eat one of the human skins for food. He is know to lure monsters alike into the pit, so he could throw them down to the spider pit, where spider mother (the boss of said bonus level), can devour them. In response to his loyalty, spider mother shares with his whatever human corpses she could find, just so he can keep his obssession alive. Some say, though spider mother is giant in size, she too fears patches turning on her someday.   
+Belonging to the same species as Hestmor, Patches was born in Sokuta, Montenegro, near an artificial cave for preservation and observation purposes. His mother, and three other siblings (one brother, and two sisters) were all test subjects meant to be observed and utilized as animal testing by humans, who were desperate to find a cure for the Helios cell virus that had wiped most of the humanity. Ethics of this plant, which also contained a chimerical sub-species of Lions and Buffalos called, "Kusyara", by their own admission were highly questionable. 
  
 ### Biological Specifications 
 
