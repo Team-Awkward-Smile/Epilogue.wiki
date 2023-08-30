@@ -4,6 +4,10 @@
 
 [TO BE ADDED]
 
+## Stage 1 - Joint Outline Of All Rooms (Prototype)
+
+[TO BE ADDED]
+
 ## Stage 1 - Room 1 
 The first room, just comprises of Hestmor's Nest, as it is. It is mostly a walking and melee room, as Hestmor doesn't get the very first weapon until the second room. The details of the actual "Hestmor's Nest" is provided below. 
 
