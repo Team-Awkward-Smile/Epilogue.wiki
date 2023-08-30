@@ -1,5 +1,9 @@
 # Stage 1 - Hestmor's Nest 
 
+## Stage 1 look concept art 
+
+[TO BE ADDED]
+
 ## Stage 1 - Room 1 
 The first room, just comprises of Hestmor's Nest, as it is. It is mostly a walking and melee room, as Hestmor doesn't get the very first weapon until the second room. The details of the actual "Hestmor's Nest" is provided below. 
 
@@ -98,12 +102,32 @@ At the very bottom, like **10 percent** bottom of the screen, we can make out sh
 
 Since Hestmor, lives in a mostly darkened cave, the background here is really dark, but that doesn't mean that there is nothing else. Refer to the Castlevania: Symphony Of The Night image above, and see that the background is while mostly dim, there is a certain piece of waterfall background at the end. Similarly, while background of ROOM 1 is mostly dark, certain parts under the red light illuminated by the horizontal windows are illuminated, and shows much more smaller and crumbled images of rocks, in comparison to the big rocks of the ceilings above. 
 
-#### Stage 1 - Room 1 - Level Outline 
+#### Stage 1 - Room 1 - Level Outline (Prototype) 
 
 [TO BE ADDED]    
   
 
 
+## Stage 2 - Room 2
 
+### Stage 2 - Room 2: Lighting 
+
+Most of the Room 2 uses similar sprites and all. Though the one difference being the background is more visible, as the light that falls from the cracks about ceiling is more normal, albeit faint. Like light on a rainy day. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8ddf2a6c-5f67-43a6-97b0-f7757ce384d8)
+
+Hestmor's sprite is now completely visible to the eyes. Including the background, where we can make out the Castlevania symphony of the night type cave walls in the background in much clarity. 
+
+### Stage 2 - Room 2: Objects 
+
+#### Object 1: The Fleshy Door 
+
+The fleshy door blocks the pathway in a web like manner. The flesh is thick and juicy, and there its edges to the frame of the pathway are stuck like spider-web. Here are some examples. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e13229ff-945e-4dcf-bc43-e0d4bbaf2e7e)
+
+Just think of a similar pattern but with more flesh like substances like heart and meat, instead of the more rocky surface of this piece. 
+
+   
 
 
