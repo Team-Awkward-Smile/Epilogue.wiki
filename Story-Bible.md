@@ -230,7 +230,8 @@ The cutscene happens from two perspectives:
 
 ##### Yuna's Pod
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c0661936-7e09-4124-8619-99e3e1ddb9f3)
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fbed469d-a6de-4a34-8868-10997a39680a)
+
 
 **Name Of The Pod:** Filerma 89-97, Unit 2
 
@@ -239,8 +240,7 @@ The cutscene happens from two perspectives:
 **Special Equipments Inside:** 
 * Heart rate monitor
 
-* Electrodes to Yuna's chest that is connected to Heart rate monitor (see image below) 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/84c079ea-bb53-4f37-a7c3-c2a686be394a)
+* Electrodes to Yuna's chest that is connected to Heart rate monitor 
 
 * An oxygen mask that is connected to a hole at the bottom.
 
@@ -248,25 +248,15 @@ The cutscene happens from two perspectives:
 
 * A car like ac grid at the bottom (this is attached to the oxygen grid outsidde)
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9c58b6b5-5360-4a94-88c4-9c3e66f0ee8a)
+* Walls that are shaped like organs, akin to how the walls of the spaceship from Alien (1979) is shaped. While it is clearly made out of metal substance (possibly aluminium).
 
-* Blue Colored walls that are shaped like organs, akin to how the walls of the spaceship from Alien (1979) is shaped. While it is clearly made out of metal substance (possibly aluminium, but you are free to deviate). 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f4d14460-08f3-4504-909b-a3c6a54d318a)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/716cf53b-5d24-499d-9e8b-ebbae8b9630b)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d5fccf9b-c401-4f4e-bd3a-cdc91422959c)
-
-* Algae/mould growing on the blue metal. 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7718b431-b84e-4e16-85a9-203cc538f5ec)
+* Algae/mould growing on the metal. 
 
 * On the bottom of the pod, tree vines could be seen wrapped around. Around it, some flowers grow. 
 
 * A pod glass with a few minor cracks (see the alien pod image again for reference).
 
 * There are also six exhaust ports (three to the left and three to the right) on the pod, and in all of them, tree vines could be seen entering it (as this serves as an explanation of Yuna's voice reaching underneath, as all of them, are being propogate by the vines). There is obvious death star exhaust port image reference for this. But feel free to experiment. 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/03ac6cbc-c3f1-43cc-9dfb-dc9797b9e04e)
 
 **Commissioning Date:** January 2, 2140 
 
