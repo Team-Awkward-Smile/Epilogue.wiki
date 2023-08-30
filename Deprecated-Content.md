@@ -48,3 +48,22 @@
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/48120d07-7caa-4238-98a9-8251d70c20e9)
 
+
+# Used Reference Images Of Yuna's Pod
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c0661936-7e09-4124-8619-99e3e1ddb9f3)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/84c079ea-bb53-4f37-a7c3-c2a686be394a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9c58b6b5-5360-4a94-88c4-9c3e66f0ee8a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f4d14460-08f3-4504-909b-a3c6a54d318a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/716cf53b-5d24-499d-9e8b-ebbae8b9630b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d5fccf9b-c401-4f4e-bd3a-cdc91422959c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7718b431-b84e-4e16-85a9-203cc538f5ec)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/03ac6cbc-c3f1-43cc-9dfb-dc9797b9e04e)
+
