@@ -106,7 +106,7 @@ At the very bottom, like **10 percent** bottom of the screen, we can make out sh
 
 Since Hestmor, lives in a mostly darkened cave, the background here is really dark, but that doesn't mean that there is nothing else. Refer to the Castlevania: Symphony Of The Night image above, and see that the background is while mostly dim, there is a certain piece of waterfall background at the end. Similarly, while background of ROOM 1 is mostly dark, certain parts under the red light illuminated by the horizontal windows are illuminated, and shows much more smaller and crumbled images of rocks, in comparison to the big rocks of the ceilings above. 
 
-#### Stage 1 - Room 1 - Level Outline (Prototype) 
+#### Stage 1 - Room 1 - Outline (Prototype) 
 
 [TO BE ADDED]    
   
@@ -124,14 +124,90 @@ Hestmor's sprite is now completely visible to the eyes. Including the background
 
 ### Stage 2 - Room 2: Objects 
 
-#### Object 1: The Fleshy Door 
+#### Object 1: The Fleshy Door/wall 
 
-The fleshy door blocks the pathway in a web like manner. The flesh is thick and juicy, and there its edges to the frame of the pathway are stuck like spider-web. Here are some examples. 
+The fleshy door/wall blocks the pathway in a web like manner. The flesh is thick and juicy, and there its edges to the frame of the pathway are stretched and almost to the breaking point. Here are some examples.  
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e13229ff-945e-4dcf-bc43-e0d4bbaf2e7e)
 
 Just think of a similar pattern but with more flesh like substances like heart and meat, instead of the more rocky surface of this piece. 
 
+Some other examples may also include something like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/38a7c104-6a5f-4f37-9138-164ee297da1f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b61b39ca-abfc-4c44-993a-0df3542070dc)
+
+Example of stretched flesh as mentioned above:
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7520bdfb-7a36-4915-8ef8-afac260a79f7)
+
+Said fleshy wall/door can only be broken by a gun. There is a higher wall above, but it not reachable to the player. However...
+
+#### Object 2: The broken bone ladder 
+
+So imagine a ladder made out of complete bones. Just bones. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5478b3ef-06aa-4d3b-a528-426909d44273)
+
+You imagined it, good. Now have that ladder be broken apart, and most of it be shattered on the ground. A part of the broken ladder leans by the flesh door, indicating it was broken from above, when the enemy of this room entered the place. 
+
+### Stage 1 - Room 2 - Outline (Prototype) 
    
+[TO BE ADDED]
+
+
+## Stage 1 - Room 3 
+
+Nothing worth mentioning here right now, so I will just leave an outline here when I draw it. Most of it uses the same background sprites and the only difference is the enemies appear in larger number, as the game is kind of out of tutorial places, and ready to rumble. 
+
+### Stage 1 - Room 3 - Outline (Prototype)
+
+[TO BE ADDED]
+
+
+## Stage 1 - Room 4
+
+So two things here, are the environmental enemy of Terra Bischem, which is kind of attached to the hip of one of the walls, blocking the way. The other one being the Rumaki Karana door. 
+I will leave the Terra Bischem concept to the character concept artist, and try to make them more relevant in terms of their attachment to the background. 
+
+### Stage 1 - Room 4 - Objects
+
+#### Object 1: The Statue Of Rumaki Karana
+
+This statue is edged onto the pathway, and shows Rumaki Karana, the first ever form of Zagara, in its tree form. Since the Rumaki Karana form is also a boss fight, I will try to see if I can have a concept for that be made earlier. The statue on the other hand, is similarly carved on stone to something like this round boulder like statue from Tumbbad. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ad696611-601d-451a-b2ce-f910ea9dcfec)
+
+Some other examples of a statue made on a boulder:
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b32d01c8-9fb9-4e71-aafc-9ce20f760a53)
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/506b8372-5834-43ae-a978-5f045ed3b798)
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fb0409d2-f738-47b4-81df-60d5522d4aa0)
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c01c46db-97b0-436c-9671-5654da412041)
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5537c6e2-7baf-482b-93cd-a1eac37ff624)
+
+
+### Stage 1 - Room 4 - Outline (Prototype)
+ 
+[TO BE ADDED]
+
+
+## Stage 1 - Room 5 
+
+Reuses enemies and sprites from previous stages, nothing new. 
+
+### Stage 1 - Room 5 - Outline (Prototype)
+[TO BE ADDED]
+
+
 
 
