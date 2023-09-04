@@ -24,3 +24,26 @@
 * Obvious to mention, but the two glory kill state. 
 
 * When Hestmor fails to kill Icarasia during the glory kill period, it would flutter from the ground and attempt a charge attack like that fly from Rayman (1995). Details to be given further during the animation period.   
+
+
+## Vafa' Keleth 
+
+* When Vafa' Keleth doesn't notice Hestmor, they just roam around left and right in search of her. 
+
+* When they notice Hestmor, whether on higher or lower plane, they will first attempt a flame attack. Depending on the either, the flame could go straight from their mouth, or go down like a fountain. 
+
+* When they are damaged, they will attempt to run and get close to Hestmor. 
+
+* If Hestmor shoots at them while they are running, sometimes they may slide. 
+
+* When they are in close proximity, and I mean very close proximity, that is when they will attempt their melee, i.e., a punch to Hestmor's jaw. 
+
+* Their getting hurt damage is actually opposite to Icarasia. For since they are of more muscular variety: 
+
+  * When shot they will slide back a little. 
+
+  * When melee they won't budge an inch, though the i-frame will still blink and damage will still be done. 
+
+* The two glory kill animation. 
+
+* When Hestmor fails to kill them in the glory kill animation, they will get up, run towards Hestmor, and try to bite her head off.  
