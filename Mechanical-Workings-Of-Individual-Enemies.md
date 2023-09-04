@@ -1,6 +1,8 @@
 # Stage 1 Enemies 
 
-## Icarsia 
+## Regular Enemies
+
+### Icarsia 
 
 
 * If their position is assigned to a higher position (i.e, near the ceiling) and Hestmor is not in line of sight, Icarasia can be seen flying near the ceiling to check for any Terra Bischem nearby. 
@@ -26,7 +28,7 @@
 * When Hestmor fails to kill Icarasia during the glory kill period, it would flutter from the ground and attempt a charge attack like that fly from Rayman (1995). Details to be given further during the animation period.   
 
 
-## Vafa' Keleth 
+### Vafa' Keleth 
 
 * When Vafa' Keleth doesn't notice Hestmor, they just roam around left and right in search of her. 
 
