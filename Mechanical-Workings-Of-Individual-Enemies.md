@@ -49,3 +49,45 @@
 * The two glory kill animation. 
 
 * When Hestmor fails to kill them in the glory kill animation, they will get up, run towards Hestmor, and try to bite her head off.  
+
+
+## Environmental Enemies
+
+Environmental enemies don't have as complex of mechanical work as Regular enemies and they obviously don't possess any glory kill state. Still defining them nonethless.
+
+### Terra Bischem 
+
+* When Hestmor is not in sight, animation of its eye looking around is played. 
+
+* When Hestmor is first noticed, the animation of its eye fixating on her briefly plays. 
+
+* Depending on the area, Terra Bischem can transform into plenty of obstacles: 
+
+  * A Swinging Axe
+
+  * Rotating Axe 
+
+  * Basically a yo-yo type of ball with its eye. Defined better in the story bible entry, it can basically shoot its eye towards Hestmor like a yoyo. 
+
+* When in said yo-yo animation, Hestmor can time her attack right, and send the eye back to its socket. If that happens, then the eye blink, signifying damage. 
+
+* When Terra Bischem gets a sucessful shot at Hestmor, hurting her, then its mouth cackling animation would play. 
+
+* It can only be hurt when a melee or projectile is shot at its eye. Any other part of the skin would deflect projectile. 
+
+* When in swinging axe mode, its eye can only be hurt at a certain height, when it is swinging towards the player's screen, and not away from it. 
+
+* When in rotating axe mode, its eye can only be hurt when the projectile actually hits the eye. Since it would be rotating left and right, the player would need to shoot their shot in advance to hurt it. 
+
+
+### Moss Plant Of Guwama 
+
+* When Hestmor is not nearby, they look around in fear. 
+
+* When they notice Hestmor, briefly their eye grow in fear. 
+
+* They only have one attack, the poison ball projectile. 
+
+* When the ball is out and towards Hestmor or bouncing around, they will not attempt a second attack, until that projectile ball is destroyed. 
+
+* They could be killed two ways, either by Hestmor shooting at them directly, as their entire body can be hurt, or throwing the projectile back at them with a well timed melee. 
