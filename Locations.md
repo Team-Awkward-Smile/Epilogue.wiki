@@ -231,4 +231,64 @@ Obviously the ceiling and the ground are the same, but the background wall has a
 [To Be Added]
 
 
+## Stage 1 - Room 7 
+
+So, here is a different kind of room. It is not illuminated by the light coming from the cracks, as the ceilings here are without cracks. As...
+
+### Stage 1 - Room 7 - Lighting 
+
+The place is instead illuminated by these makeshift torches that are mounted on the background wall. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cdc12b2f-2598-4a2e-9700-278e038f4631)
+
+
+So the place is illuminated by these torches, with a warm orange glow bathing the entire place. 
+
+#### Stage 1 - Room 7 - Object: The Torch
+
+These torches are mounted in a similar vein to how regular burning torches are mounted on a cave. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8b7efd9d-4821-44cf-8d8f-a6dfc2035115)
+
+However, they are not made of wood, but of scattered bones...because nothing in this game is ever made of normal stuff. The point being, just how the Old Priest sticks are made of bones, so are these. 
+
+So you see a torch like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ced69a49-c71d-46a4-9af0-66bb044e2bf3)
+
+
+Well, imagine the same shape, but the stick is made of a long femur bone, and the above part of the burning torch is made up and set up, like bones from a rib cage. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/eff6553b-7305-40e9-a273-f57fb9143d8d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/448a0057-3794-4850-9742-28ce154e15bc)
+
+
+And so, yeah, there is your burning torch, also they are tied to strings of flesh (see background: background wall below for more detail). 
+
+#### Stage 1 - Room 7 - Background 
+
+#### Stage 1 - Room 7 - Background: The Ceiling
+
+Nothing much of note to the artist, but more to when we use the tilesets for making the level. The thing being, the ceiling is completely packed, and in fact, in comparison to the previous rooms of this stage, are much more lower and thicker to give a tighter feeling. 
+
+#### Stage 1 - Room 7 - Background: The Background Wall 
+
+Well, the background wall is where things change for the first time. Instead of seeing some distant waterfall or some other caves, what we will see, is more of the rocks. Maybe a different shade than the above ceiling and lower ground to make it stand out. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1ef97097-3f81-4af6-a980-20d801e1dac4)
+
+And from these walls, protrude outs the flesh in a repeated shape, tied around like a shoe lace viewed sideways but **without the knot**.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0cd577f6-6872-4320-a87e-76dd37a9d282)
+
+Just imagine the above photo sideways, and have the open strings around the aglet (in case you are confused what is aglet, here is a song about it https://www.youtube.com/watch?v=r_DuY0CQUz4) be tied to the burning torches mentioned above. 
+
+### Stage 1 - Room 7 - Outline (Prototype)
+
+[To Be Added]
+
+
+
+
 
