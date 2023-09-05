@@ -25,7 +25,13 @@
 
 * Obvious to mention, but the two glory kill state. 
 
-* When Hestmor fails to kill Icarasia during the glory kill period, it would flutter from the ground and attempt a charge attack like that fly from Rayman (1995). Details to be given further during the animation period.   
+* When Hestmor fails to kill Icarasia during the glory kill period, it would flutter from the ground and attempt a charge attack like that fly from Rayman (1995). Details to be given further during the animation period.
+
+* Growl Mechanics In Relation To Icarasia (timing subjective to change in relation to the testing):
+  * The Growl at full health or 3 HP or higher, the lower growl, makes Icarasia stop at its position for 1.5 seconds. 
+  * The Growl at 2 HP, the medium growl, makes Icarasia slowly backs away from its position for 2 seconds. 
+  * The Growl at 1 HP, the high growl, makes Icarasia run away immediately and not return to its previous position for 3 or 3.2 seconds.  
+   
 
 
 ### Vafa' Keleth 
@@ -48,12 +54,21 @@
 
 * The two glory kill animation. 
 
-* When Hestmor fails to kill them in the glory kill animation, they will get up, run towards Hestmor, and try to bite her head off.  
+* When Hestmor fails to kill them in the glory kill animation, they will get up, run towards Hestmor, and try to bite her head off. 
+
+* Growl Mechanics In Relation To Vafa' Keleth (timing subjective to change in relation to the testing):
+  * The Growl at full health or 3 HP or higher, the lower growl, Vafa' Keleth stops its attack for 0.6 seconds.
+  * The Growl at 2 HP, the medium growl, Vafa' Keleth walks backward while huffing in anger. Said walking backward may last for 1 second. 
+  * The Growl at 1 HP, the high growl, makes Vafa' Keleth walk backwards while huffing in anger for 0.4 or 0.6 second, and then it rushes in anger towards Hestmor to give a similar punch that it attempts to give when Hestmor fails a glory kill animation, but without all the blinking.   
+   
+ 
 
 
 ## Environmental Enemies
 
 Environmental enemies don't have as complex of mechanical work as Regular enemies and they obviously don't possess any glory kill state. Still defining them nonethless.
+
+Note: Growl mechanics have no effects on Environmental enemies as of yet. At least, not one in Stage 1. 
 
 ### Terra Bischem 
 
