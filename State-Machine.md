@@ -154,7 +154,24 @@ HP | Animation
 2  | growl_medium
 3+ | growl_weak
 
-For now, this difference is purely visual. Can transition to:
+Each animation has a specific point in which a circular `Area2D` will be created at Hestmor's position. The radius of this area depends on growl type, and each value can be set from the Editor. The area will remain active until the animation finishes, at which point it will be destroyed. Every enemy inside the area will be affected by the growl, depending on how far away they are from Hestmor, and on cover. Each type of Growl (Weak, Medium, and Strong) is defined by a custom object, and each of it's properties can be set from the Editor. Those are:
+
+``` c#
+float Strength // The base Strength of the Growl
+float StrengthFallOff // How much the Strength is affected by distance. Higher values decrease the distance penalty
+float AreaRadius // The radius of the circular area created by the Growl
+float MinimumDistance // Enemies that are closer than this value suffer the full effect of the Growl, with no distance penalty
+```
+
+The formula for calculating the Strength of the Growl applied to a particular enemy is: $Strength - ({Distance * 0.2} / FallOff) - Penalty$
+
+Where:
+- Strength is the base Strength of the Growl performed
+- Distance is the distance (in units) from the target to Hestmor (enemies closer than the Growl's `MinimumDistance` have this value set to 0)
+- FallOff is the value of `StrengthFallOff` from the Growl performed
+- Penalty is either 0 (if the enemy is not blocked by cover) or 200 (if the enemy is behind cover, but still close enough to be affected by the Growl)
+
+Can transition to:
 
 - **Idle**, after the animation finishes
 
