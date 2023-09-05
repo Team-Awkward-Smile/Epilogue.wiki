@@ -209,5 +209,26 @@ Reuses enemies and sprites from previous stages, nothing new.
 [TO BE ADDED]
 
 
+## Stage 1 - Room 6
+
+While most of it still reuses the assets and the lighting is also similar and all that jazz, there is a chasm here in the beginning to teach player about running and jumping. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3a1072cc-b99a-4f3f-8df6-e0aa24d42f9d)
+
+
+### Stage 1 - Room 6 - Background 
+
+#### Stage 1 - Room 6 - Background: The Background Wall
+
+Obviously the ceiling and the ground are the same, but the background wall has a slight difference to them. There is a large gif of a waterfall in the background, but instead of dropping clean water, it drops polluted and muddy water. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a56562fd-9848-465d-8c26-007a5a544067)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c23d94b7-0d09-4f6b-a110-2e21cff2d60b)
+
+### Stage 1 - Room 6 - Outline (Prototype)
+
+[To Be Added]
+
 
 
