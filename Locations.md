@@ -288,7 +288,46 @@ Just imagine the above photo sideways, and have the open strings around the agle
 
 [To Be Added]
 
+## Stage 1 - Secret  
+
+### The Path To The Secret Room 
+
+A Path that was buried over the ground before, is opened in New Game +. From above normal ground, it looks like a pit. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e394d0db-3a8a-4e4d-a2bb-eaa4f4737fee)
 
 
+The pit isn't larger, as upon jumping down, Hestmor immediately reaches to the a set of stone stairs. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5fec92c9-66a8-4e4f-918b-030b8fbf5b50)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2ad65ee7-9d9f-4df7-a744-54e79a4105c5)
+
+These stairs lead to the secret room. 
+
+#### The Path To Secret Room - Outline (Prototype)
+
+[TO BE ADDED]
+
+
+### Stage 1 - Secret Room  
+
+A really box sized room, and we reuse the sprite assets and tilesets that we saw above in Stage 7. However, there is an addition. 
+
+#### Additional Tileset Or PNG 
+
+Since this one has the dead body of Captain Ahab here, there maybe blood splatter on the walls behind. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3ef40e59-22b1-4786-85ac-402028c9f36a)
+
+The splatter maybe closer to the sharp type splatter seen above, since when we see Captain Ahab's dead body, an Icarasia is chomping on it. 
+
+#### Stage 1 - Secret Room: Lighting 
+
+The room is lit the same way Stage 7 is lit. 
+
+#### Stage 1 - Secret Roon - Outline (Prototype)
+
+[TO BE ADDED]
 
 
