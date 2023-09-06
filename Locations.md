@@ -331,3 +331,75 @@ The room is lit the same way Stage 7 is lit.
 [TO BE ADDED]
 
 
+## Stage 1 - Room 8 
+
+Most of the room uses similar lighting and assets to Room 7. There is one addition though. 
+
+### Stage 1 - Room 8 - Object: The Broken Statue Of Rumaki Karana 
+
+So to understand how a broken version of Rumaki Karana's statue may look like, to understand the well formed version of Rumaki Karana's statue, go the Stage 1 Room 4 section of this location section, and check the references there. 
+
+But basically the statue is broken in large chunks and pieces like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/05702b91-fdc7-46af-a0c7-d0819684bd1b)
+
+### Stage 1 - Room 8 - Outline (Prototype)
+
+[TO BE ADDED]
+
+## Stage 1 - Room 9 
+
+Mostly reusing assets here, with a side path that  leads to a Tupois. Here, however, is one big object of node. The door to the boss room is a reuse of the flesh door we saw earlier in the stage.  
+
+### Stage 1 - Room 9 - Objects: Cup Of Sedallis  
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/34c578ef-336f-4493-988a-abd2c02b7485)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b7a991bc-8cbc-4f43-bb48-ebbb9794ff43)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/598b1c58-1087-4bb8-89b6-c7557c540796)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4ec6cb0c-925d-416c-8a10-6c31ffa3d5e6)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bb2f6832-abf8-4be0-94e8-37dfffcc6ed8)
+
+The cup of Sedallis large, and almost reaches the shoulder length of Hestmor. It is also pretty width in length. 
+
+On it, is made the image of Sedallis, the very first old priest of Zagara. Now, you have seen the concept of Old Priest, so basically imagine someone like that, but standing on a view of utopia. The view of utopia that the old priest sees, are one wrought with destruction. 
+
+So imagine something like this,
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a00a84b5-daf9-4375-b7fc-c9ec7e476a05)
+
+
+Mix it with the ancient romanticism of heaven like this, 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7d15c46c-7f61-4e65-9f38-255bcc598d35)
+
+
+And said imagery be engraved on the cup like this, 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bbd9a433-a274-47d4-bde1-5dd963a56bbd)
+
+
+### Stage 1 - Room 9 - Outline (Prototype)
+
+[TO BE ADDED]
+
+
+## Stage 1 - Boss Room - Euyor 
+
+Nothing special in the boss room, all the platforms and grounds and lighting is similar to what we saw in Room 7 earlier. However, obviously, if you read the script you will know that Euyor at one point bursts out of the background cave wall. When it bursts out, I am thinking of two options. 
+
+* A) Either To Use just complete darkness on that broken part of the wall to suggest something mysterious behind it. 
+
+or 
+
+* B) Show a little bit of the running water to tease the second stage. 
+
+Either way needs discussion. 
+
+### Stage 1 - Boss Room - Outline (Prototype) 
+
+[TO BE ADDED]
+
