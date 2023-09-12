@@ -46,3 +46,28 @@ Go Back | Esc | Esc | Circle | Circle | ✔️
 Change Value | Both   Arrow Keys and Mouse Can Be Utilized To Change Value On A Slider | Both Arrow Keys and Mouse Can Be   Utilized To Change Value On A Slider | Both Analog Stick And D-Pad Can Be   Utilized To Change Value On A Slider | Both Analog Stick And D-Pad Can Be   Utilized To Change Value On A Slider | ✔️
 Enter Cheats/ Console Command (Disabled   For Hardcore Mode) | ~ | ~ | (Not Available) | (Not Available) | ✔️
 Konami Code | Up, Up, Down, Down, Left, Right, Left,   Right, Mouse Button 2, Mouse Button 1, Enter | Up, Up, Down, Down, Left, Right, Left,   Right, Mouse Button 2, Mouse Button 1, Enter | Up, Up, Down, Down, Left, Right, Left,   Right, Circle, X, Start | Up, Up, Down, Down, Left, Right, Left,   Right, Circle, X, Start   (Note: The Konami Code can only be   entered through D-pads) | ✔️
+
+## Cheats
+(Note: Cheats are enabled in console command only. They are only available for PC.) 
+Action | Keyword | Implemented 
+-- | -- | -- 
+Replace All Soundtrack With Jingle Bells | jingy-jingy-joo-joo | 
+Invincibility | Okay-I-admit-to-have-a-small-peepee |
+Spawn Icarasia Gun | Hip-Like-A-Fly |
+Spawn Vafa' Keleth Gun | From-the-stomach-of-the-fire-breathing-arsehole |
+Increase Jump Value By 500 (this may break the game but would be fun) | This-is-major-tom-to-ground-control | 
+Increase Slide Value By 500 | Highway-To-The-Danger-Zone |
+All Enemies Die From One Hit Of Melee (Excluding Bosses) | One-Puuuuuunchhhh | 
+Replace All Enemy Sprites (Including Bosses) With A Jpeg Of A Cat | Give-me-pussy-or-give-me-death |
+Pseudo's Reccomendation Of Song List Appears | Okay-mister-pretentious-whatcha-got-for-me | 
+Vitor's Reccomendation Of Song List Appears | Mental-Factory-Vegan-Music-Deluxe-Edition | 
+Play The Whisper In Their Eyes | April-1-2023 |
+All Guns SFX is replaced by Fart Noises | Guns-N-Gastrics | 
+Unlocks New Game + | I-saw-the-spoiler-online-already-and-just-want-them-spidey-titties | 
+Unlocks Hardcore Mode | John-Romero-Is-About-To-Make-You-His-Female-Dog-By-Transporting-Condoms-From-Illegal-Anime-Convention-Held-In-Kenya |
+Unlock All Soundtrack | Get-Set-Radio | 
+Unlocks All Concepts/Gallery | Colonel-Kurtz-Is-My-Favorite-Anime-Girl |  
+ 
+
+ 
+ 
