@@ -67,6 +67,15 @@ Unlocks New Game + | I-saw-the-spoiler-online-already-and-just-want-them-spidey-
 Unlocks Hardcore Mode | John-Romero-Is-About-To-Make-You-His-Female-Dog-By-Transporting-Condoms-From-Illegal-Anime-Convention-Held-In-Kenya |
 Unlock All Soundtrack | Get-Set-Radio | 
 Unlocks All Concepts/Gallery | Colonel-Kurtz-Is-My-Favorite-Anime-Girl |  
+Open Player Webcam | The-Scariest-Thing-In-The-World | 
+In Console Command, reply with the phrase "Your Life" | The-Funniest-Thing-In-The-World |
+Give Cheat List Without Specifications Of What They Do | Hello |
+Pseudo's Reccomendation Of Video Games Appears | I-hate-this-game-give-me-better-games | 
+Pseudo's Reccomendation Of Movies Appears | Life-Was-Like-A-Box-Of-Chocolates | 
+Pseudo's Reccomendation Of Novels Appears | What-A-Novel-Idea |
+Pseudo's Reccomendation Of Visual Novel Appears | Move-my-hips-like-an-educated-prostitute | 
+Pseudo's Reccomendation Of Anime Appears | Titties-dodging-bullets | 
+Pseudo's Reccomendation Of Manga Appears | Is-Vagabond-Still-On-Hiatus | 
  
 
  
