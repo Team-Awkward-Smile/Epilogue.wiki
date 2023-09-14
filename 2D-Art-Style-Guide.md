@@ -12,6 +12,7 @@ At behest of lead artist mint, for now, we have a 3-5 shade of different color, 
 * Sprite Art should be facing right. 
 * Maintain symmetry where possible. 
 * 200ms sprite frame speed. 
+* 3-5 shade limit (not manditory but try to maintain if possible).
 
 
 ## Guidelines to Exporting 2D Sprites To Godot 
