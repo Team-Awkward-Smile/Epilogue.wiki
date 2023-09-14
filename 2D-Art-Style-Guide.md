@@ -9,7 +9,10 @@ At behest of lead artist mint, for now, we have a 3-5 shade of different color, 
 
 
 ## Sprite Parameter
-[TO BE FILLED]
+* Sprite Art should be facing right. 
+* Maintain symmetry where possible. 
+* 200ms sprite frame speed. 
+
 
 ## Guidelines to Exporting 2D Sprites To Godot 
 Each kind of sprite must follow the rules below, but regardless of type, all sprites must follow a few guidelines:
