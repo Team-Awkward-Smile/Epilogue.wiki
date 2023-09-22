@@ -67,3 +67,10 @@
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/03ac6cbc-c3f1-43cc-9dfb-dc9797b9e04e)
 
+# Used Reference Images For Yuna 
+
+![thumb-1920-781291](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/53e59faa-3581-471e-8828-c652d8ddc41a)
+
+![images](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e28ea24-f9c1-4438-98e7-2b6fbd467e23)
+
+![noair3eaaaaa](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7afbeb26-3a0e-4ab2-8889-45ba32d22638)
