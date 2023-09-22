@@ -91,4 +91,29 @@
 
 * Her nails are unsually long for a child of her age, and are broken unevenly.
 * Mostly, she is very sickly and pale, and further details, including her pod appearance, can be discussed or written later. 
+
+# Old Priest Of Zagara Appearance Description 
+
+#### Appearance
+##### Front-End
+* The face of Old Testament Priests, resembles a mixture of a skinned-wolf with no fur. Their jawline is unusual for their faces, and certain parts of their bones poke out from their chin, though never piercing it. 
+
+* They have yellow eyes, that can glow in the dark. While them in concept could work, they are not completely necessary for sprite work, as we can hide their eyes with the hood the priest wears.
+
+* They have the old sigil of Zagara on their forehead. I am still working and thinking on the sigils, as they would be part of their cloth as well. Though, for contextual sake, if a sigil was to be made, this is how it would be placed upon their forehead (see bottom image).
+
+* Since they are old people, their lips are thin and their teeth are crooked. (see image on the bottom)
+
+* While I have some internal debate inside my mind on whether to give them human like hands or paws, a mixture of both can work. Here are some types of hands references, that you can use to come to your own conclusion on what kind of hands can be most useful.
+
+* They carry a staff that is made out of bones. Think of those classic fantasy evil mages/wizards, and you get the idea. In this staff, you can make out strings of flesh acting as ropes to keep the staff together. 
+
+##### Back-End
+* Most of their behind is covered by the robe/hood they wear. I will once again share that image from M. Night Shyamalan's The Village, to give some idea. Plus the dementors from Harry Potter as well, if that helps.
+
+* If we are to ever share their back (which I technically don't plan to, but just in case), their back would be a mixture of this back and the porcupine back like The Village.
+  
+* At the spots where said porcupine pines emerges from, there is a little tearing of skin. Suggesting that it is not a natural evolution or mutation. Feel free to ask for more details if necessary. 
+
+* The feet, if we ever show them, are shaped like an Ostrich's feet but are covered in hair like a wolf's feet. Instead of nails, they have open bones at their toes that are shaped like an ostrich's nails. 
  
