@@ -162,11 +162,11 @@ While, in optimal condition, her kind can live upto 22 years (equivalent to 110 
 
 ## Non-Playable Characters
 ### Yuna
-![thumb-1920-781291](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/53e59faa-3581-471e-8828-c652d8ddc41a)
 
-![images](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e28ea24-f9c1-4438-98e7-2b6fbd467e23)
+**First Draft By mintbiscuits:**
 
-![noair3eaaaaa](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7afbeb26-3a0e-4ab2-8889-45ba32d22638)
+![Copy of yuna concept](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5e2ef70c-12a7-470b-8b03-9bfed34dfc05)
+
 
 **Full Name:** Yuna (last name unknown)
 
@@ -245,6 +245,8 @@ Upon the day of the ship wreck, Yuna was put into Filerma 89-97, Unit 2, to save
 Yuna suprisingly survived due to the nature of the pod, and now, as she runs out of oxygen and slowly loses her consciousness, with Zagara wishing to consume her flesh, and multiple creatures attempting to break her cage, she is in a semi-coma state, as because of lack of vocal development, her inner body expresses itself through rhythm and sound. And that sound, is what reached Hestmor's ears.              
 
 ##### Yuna's Pod
+
+**First Draft Created By mintbiscuits:**
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fbed469d-a6de-4a34-8868-10997a39680a)
 
