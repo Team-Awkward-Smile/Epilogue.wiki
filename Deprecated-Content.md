@@ -74,3 +74,21 @@
 ![images](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e28ea24-f9c1-4438-98e7-2b6fbd467e23)
 
 ![noair3eaaaaa](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7afbeb26-3a0e-4ab2-8889-45ba32d22638)
+
+# Yuna Appearance Description 
+
+##### Appearance
+* She is short heighted and heavily malnourished. 
+* A metallic oxygen mask, that shows some signs of rust, is attached to her, so there is some signs of sickly spots on her face due to rust. 
+* She is wearing one sickly drab of a cloth and nothing else. That cloth has tears around the edges of her arm side. 
+![Grave+of+the+Fireflies](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a548eff8-be0f-4c57-9292-a1d559de4b58)
+
+* Her hair is almost grey, bordering on white, though at a few strands, and right around the middle of her head, you can make out black hair, suggesting that grey hair is not her nautral hair color. 
+* Though we don't possibly see them, would still require this part in case the oxygen mask at the end is provided some transparency, her lips are chapped and pale from starvation. 
+* She has a small sack locket strapped to her neck, certain ropey edges of said sack, gives her slight scars near neck side.
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ec5af383-9354-49c7-bbbb-2e2a1545162b)
+
+
+* Her nails are unsually long for a child of her age, and are broken unevenly.
+* Mostly, she is very sickly and pale, and further details, including her pod appearance, can be discussed or written later. 
+ 
