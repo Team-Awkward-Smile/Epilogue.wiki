@@ -209,21 +209,7 @@ The cutscene happens from two perspectives:
 * From top down to show her full face and breathing.
 * From sideways, where our main character is standing. 
 
-##### Appearance
-* She is short heighted and heavily malnourished. 
-* A metallic oxygen mask, that shows some signs of rust, is attached to her, so there is some signs of sickly spots on her face due to rust. 
-* She is wearing one sickly drab of a cloth and nothing else. That cloth has tears around the edges of her arm side. 
-![Grave+of+the+Fireflies](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a548eff8-be0f-4c57-9292-a1d559de4b58)
 
-* Her hair is almost grey, bordering on white, though at a few strands, and right around the middle of her head, you can make out black hair, suggesting that grey hair is not her nautral hair color. 
-* Though we don't possibly see them, would still require this part in case the oxygen mask at the end is provided some transparency, her lips are chapped and pale from starvation. 
-* She has a small sack locket strapped to her neck, certain ropey edges of said sack, gives her slight scars near neck side.
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ec5af383-9354-49c7-bbbb-2e2a1545162b)
-
-
-* Her nails are unsually long for a child of her age, and are broken unevenly.
-* Mostly, she is very sickly and pale, and further details, including her pod appearance, can be discussed or written later. 
- 
 ##### Backstory (Brief)
 
 Yuna's mother is unknown to this day, but from her complexion, she is thought to be of Asian-European descent, hence making her mother belonging to somewhere from Bosnia, and possibly of Caucasian descent. 
@@ -671,29 +657,6 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 **Special Interest:** Sacrifices 
 
 **Description:** Priests Of Zagara that believes in the old testament of purification through blood, destruction, and restart. Has been living under the new testament priests of Zagara and the new testament version of Zagara. Have been planning a secret coup de etat of the new testament, and in the second last stage of the game, they manage to awaken the old testament of Zagara, but are defeated by Hestmor, which results in the new testament priest taking the essence and blood flow that was secretly given to old testament corpse, and redirect it to new testament of Zagara, so he can regain his power to the fullest. They look like a mixture of wolf and a procupine, while really lacking in skins and bones. They are of 30 years of age, which is a old age for a priest of Zagara. So, their bones are weak and thin, and their lips are thin. 
-
-#### Appearance
-##### Front-End
-* The face of Old Testament Priests, resembles a mixture of a skinned-wolf with no fur. Their jawline is unusual for their faces, and certain parts of their bones poke out from their chin, though never piercing it. 
-
-* They have yellow eyes, that can glow in the dark. While them in concept could work, they are not completely necessary for sprite work, as we can hide their eyes with the hood the priest wears.
-
-* They have the old sigil of Zagara on their forehead. I am still working and thinking on the sigils, as they would be part of their cloth as well. Though, for contextual sake, if a sigil was to be made, this is how it would be placed upon their forehead (see bottom image).
-
-* Since they are old people, their lips are thin and their teeth are crooked. (see image on the bottom)
-
-* While I have some internal debate inside my mind on whether to give them human like hands or paws, a mixture of both can work. Here are some types of hands references, that you can use to come to your own conclusion on what kind of hands can be most useful.
-
-* They carry a staff that is made out of bones. Think of those classic fantasy evil mages/wizards, and you get the idea. In this staff, you can make out strings of flesh acting as ropes to keep the staff together. 
-
-##### Back-End
-* Most of their behind is covered by the robe/hood they wear. I will once again share that image from M. Night Shyamalan's The Village, to give some idea. Plus the dementors from Harry Potter as well, if that helps.
-
-* If we are to ever share their back (which I technically don't plan to, but just in case), their back would be a mixture of this back and the porcupine back like The Village.
-  
-* At the spots where said porcupine pines emerges from, there is a little tearing of skin. Suggesting that it is not a natural evolution or mutation. Feel free to ask for more details if necessary. 
-
-* The feet, if we ever show them, are shaped like an Ostrich's feet but are covered in hair like a wolf's feet. Instead of nails, they have open bones at their toes that are shaped like an ostrich's nails. 
 
 #### Creature Behavior and Animations
 * The first animation of the priests is them tapping their sticks on the ground, in relation to the musical rhythm of "Song Of Old Testament". 
