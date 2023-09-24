@@ -701,6 +701,9 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 #### Additional Character Of Same Spiecies 
 
 ##### The High Priest Of Old Testament
+
+**Drafted Concept Art By Skaers:**
+
 ![Opera_senza_titolo](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6336753b-4fa8-4fec-a339-efc915b96fc3)
 
 ###### Lore 
