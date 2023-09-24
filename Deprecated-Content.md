@@ -117,3 +117,20 @@
 
 * The feet, if we ever show them, are shaped like an Ostrich's feet but are covered in hair like a wolf's feet. Instead of nails, they have open bones at their toes that are shaped like an ostrich's nails. 
  
+
+# The Appearance Description And Reference Images Of The High Priest 
+
+(**Note:** Considering this character is of the same species and group, I didn't want to create a whole new entry for him. Since the difference are just ornamental and maybe scar based). 
+
+* So, this is the appointed high Priest Of Old Testament, who was secretly inaugurated to high priest peers among the old testament, somewhere around 2049. He is of the same age as other, for all old testament priests are of the same age. Here are some ornaments he wears:
+  * A ring made of wood, with shining frozen mercury as its tip.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/59c1817f-c652-4ce5-a1c8-c78e00c52d4c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a80910d2-300c-44b6-8399-670d8a7f9f48)
+
+  * A small mini lantern, that is tied to his staff with a string of guts. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e005581-169b-42da-871e-25955f60123d)
+
+  * A locket around his neck. This locket's string is made of cut guts, and ties together four shiny pieces of stone shapes: The Moon (signifying the birth of Old Testament Zagara on a crescent moon night), The Hand (Signifying the birth of Old Testament priests through the veins of Old Testament Zagara), The Eye (signifying the moment of Old Testament's Death, as he foretold to them at his birth), and The Tree (signifying the rebirth of Old Testament through the blood supply in Forest Of Veins).   
