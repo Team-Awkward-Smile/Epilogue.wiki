@@ -18,6 +18,7 @@ stateDiagram-v2
     Idle --> LookUp
     Idle --> Growl
     Idle --> Vault
+    Idle --> Slide
     Walk --> Crouch
     Walk --> Jump
     Walk --> Fall
@@ -25,6 +26,7 @@ stateDiagram-v2
     Walk --> Run
     Walk --> Idle
     Walk --> Crawl
+    Walk --> Slide
     Run --> Slide
     Run --> Jump
     Run --> Fall
@@ -59,7 +61,7 @@ The main state. Will trigger the Idle animation on enter. Can transition to the 
 - **Crouch**, when the Crouch key is held down
 - **Fall**, when the character leaves ground (for example, if the ground crumbles beneath the character's feet while standing still)
 - **Jump (Vertical)**, when the Jump key is pressed
-- **Slide**, when the Slide key is pressed
+- **Slide (Front Roll)**, when the Slide key is pressed
 - **Growl**, when the Growl key is pressed
 - **Vault**, when the Jump key is pressed near a wall that does not reach Hestmor's height
 - **Attack (Swipe)**, when the Attack key is pressed without a gun equipped
@@ -75,6 +77,7 @@ Triggers the Walking animation, and applies a horizontal velocity to the charact
 - **Run**, if the Running Condition is met while moving
 - **Crawl**, if walking over a slope steeper than 40º
 - **Attack (Uppercut)**, when the Attack key is pressed without a gun equipped
+- **Slide (Knee Slide)**, when the Slide key is pressed
 
 > - **Speed**: 100 📤
 
@@ -84,7 +87,7 @@ Triggers the Walking animation, and applies a horizontal velocity to the charact
 Triggers the Running animation, and applies a horizontal velocity to the character. When playing with a controller, the movement speed is determined by how far you move the analog stick. Moving the analog left/right will linearly speed up Hestmor, until the maximum speed is reached. If the player runs backwards (i.e. in the direction opposite to the direction Hestmor is facing), the running speed will be reduced by 50%. Can transition to the following states:
 - **Idle**, if the player let go of the movement key, or if they try moving towards a wall
 - **Jump (Long)**, is the Jump key is pressed
-- **Slide**, if the Crouch key is pressed
+- **Slide (Long)**, if the Crouch key is pressed
 - **Fall**, if the character leaves the ground while moving (walking off of a platform, for example)
 - **Walk**, if the Running Condition is not met while moving
 - **Crawl**, if running over a slope steeper than 40º
@@ -101,13 +104,21 @@ Triggers the Crouch animation, reducing the character's Main HitBox size (the Hi
 > - **Transition**: 0.4 s to crouch/un-crouch. Other actions are blocked during this time
 
 ## Slide
-Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide starts, the value of `FloorMaxAngle` of the character will be set to 0, meaning it cannot go up slopes, and will move faster when going down slopes. After the slide ends, the value of `FloorMaxAngle` will be set to 45, returning the slope interaction to it's default. 
+Triggers the Slide animation. For now, no changes are applied to the character's HitBox, but this will change in the future. When the slide ends, the character's horizontal speed will be reduced by 50% while the Standing Up animation plays. When the slide starts, the value of `FloorMaxAngle` of the character will be set to 0, meaning it cannot go up slopes, and will move faster when going down slopes. After the slide ends, the value of `FloorMaxAngle` will be set to 45, returning the slope interaction to it's default. The speed of the slide is determined based on Hestmor's previous State, according to the following table:
+
+Previous State | Slide Type | Slide Speed
+-------------- | ---------- | -----------
+Idle           | Front Roll | 100 (default)
+Walk           | Knee Slide | 160 (default)
+Run            | Long Slide | 220 (default)
 
 If the Attack State was triggered while running, Hestmor will transition to this State instead, and a damaging HitBox will be spawned for the duration of the slide. Can transition to the following states:
 - **Idle**, after sliding for the full duration of the state (0.5 second by default), or by pressing the Up key during the slide. 
 - **Jump (Long)**, by pressing the Jump key while sliding
 
-> - **Speed**: 220 📤
+> - **Speed (Long)**: 220 📤
+> - **Speed (Knee)**: 160 📤
+> - **Speed (Front Roll)**: 100 📤
 > - **Duration**: 0.5 s 📤
 > - **Transition**: 0.3 s to stand up (other actions are blocked during this time)
 
