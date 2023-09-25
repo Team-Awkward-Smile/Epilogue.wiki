@@ -110,13 +110,23 @@ Triggers the Slide animation. For now, no changes are applied to the character's
 > Maybe transition to the Fall state if the player slides off of a platform? For now, the slide continues as normal
 
 ## Jump
-Triggers the animation of the character leaving ground. On enter, the character's horizontal speed is set to 0 as the animation plays. When the animation ends (and thus the character finished the "crouching a little to gain more power" animation), the second part of the animation plays, and the character's horizontal speed will be set to a value according to it's facing position or previous speed. If the Jump happens while Hestmor is moving, it will follow the same direction, allowing the player to jump forwards and backwards. If the Jump happens while standing still, it will move Hestmor forward in the direction she's currently facing. Can transition to the following states:
+Triggers the animation of the character leaving ground. On enter, the character's horizontal speed is set to 0 as the animation plays. When the animation ends (and thus the character finished the "crouching a little to gain more power" animation), the second part of the animation plays, and the character's horizontal speed will be set to a value according to it's facing position and jump type, according to the following table:
+
+Previous State | Jump Type     | Horizontal Speed
+---------------| ------------- | -----------------
+Idle           | Vertical Jump | 0
+Walk           | Low Jump      | 80 (default)
+Run            | Long Jump     | 160 (default)
+
+The type of jump determines the horizontal speed used. All 3 types use the same vertical speed. Can transition to the following states:
 - **Fall**, if the character's vertical speed increases above 0 (meaning the character is no longer rising from the jump, but falling after reaching it's peak)
 - **Idle**, if the character hits the ground while ascending (for example, by jumping towards a slope)
 - **Grab Ledge**, if the player touches a ledge that's between 0 and 30 pixels below Hestmor's head
 - **Vault**, if the player touches a ledge that's more than 30 pixels below Hestmor's head
 
-> - **Speed**: -400 📤
+> - **Vertical Speed**: -400 📤
+> - **Horizontal Speed (Low Jump)**: 80 📤
+> - **Horizontal Speed (Long Jump)**: 160 📤
 
 ## Fall
 Triggers the animation of the character falling. If the character reaches the ground, the landing animation will play, and only after it is finished the character will transition to the next state. Can transition to the following states:
