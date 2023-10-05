@@ -776,9 +776,14 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
 * Unlike old testament priest, who have sigil of destruction on their red cloth, the new priest have sigil of assimilation on their white cloth.
 
-* They too have spikes, but their spikes are much thicker and longer in compared to the thin spikes of the Old Testament Priest (look at the image below).
+* They too have spikes, but their spikes are much thicker and shorter in compared to the thin spikes of the Old Testament Priest (look at the image below for the shape).
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b6f05add-0d82-4f19-ad9a-c92e4313f214)
+
+Below for size
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3bb47f75-8157-4e6f-a2ac-2fa34bb06fc8)
+
 
 * Their back if we ever show them, is similar to Old Testament Priest, but again, with yellow hair and buff body, because of their youth and mutation with Plutonium. 
 
