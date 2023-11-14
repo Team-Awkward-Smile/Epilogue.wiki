@@ -9,8 +9,8 @@ Actions | Retro   (PC) | Modern   (PC) | Retro   (Controller) | Modern   (Contro
 -- | -- | -- | -- | -- | --
 Walk Forward (Right Side) | Right Arrow | D | D-pad Right | Analog Right | ✔️ 
 Walk Forward (Left Side) | Left Arrow | A | D-pad Left | Analog Left | ✔️
-Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | Press Select Button To Toggle Between Run and Walk | L1 + Move Left Analog stick right| 
-Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | Press Select Button To Toggle Between Run and Walk | L1 + Move Left Analog to Left | 
+Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | L1 + R1 + Direction Of Dpad You Wish TO Walk AT | L1 + Move Left Analog stick right| 
+Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | L1 + R1 + Direction Of Dpad You Wish To Walk AT  | L1 + Move Left Analog to Left | 
 Jump | F | Space | X | X | ✔️
 Slide    (Note: If Direction Button are not pressed, then Hestmor will slide whatever direction his sprite is facing to) | Space | F | Circle | Circle | 
 Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up | ✔️
