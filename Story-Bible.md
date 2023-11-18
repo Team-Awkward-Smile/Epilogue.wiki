@@ -34,7 +34,12 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 
 # Characters 
 ## Player Character 
-(Note: Current Pictures are there for concept art references only, real concept art will be added later for sprite artist's convenience.)
+
+**First Draft Concept From Skaers:**
+![0B2CE511-FA3D-477D-8965-A2F08D7E17C2](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7ad0c3f6-cd05-471b-8814-364447c7135f)
+
+**First Draft Concept Of Hestmor During Growl Mechanic**
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/09a7df7d-91b8-4689-b6a1-24c9b323de51)
 
 
 
