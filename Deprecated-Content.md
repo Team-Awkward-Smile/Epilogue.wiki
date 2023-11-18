@@ -134,3 +134,36 @@
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e005581-169b-42da-871e-25955f60123d)
 
   * A locket around his neck. This locket's string is made of cut guts, and ties together four shiny pieces of stone shapes: The Moon (signifying the birth of Old Testament Zagara on a crescent moon night), The Hand (Signifying the birth of Old Testament priests through the veins of Old Testament Zagara), The Eye (signifying the moment of Old Testament's Death, as he foretold to them at his birth), and The Tree (signifying the rebirth of Old Testament through the blood supply in Forest Of Veins).   
+
+# Used Reference Images for Hestmor 
+
+![IMG_20230502_103120](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/196bae48-18eb-4fc9-b593-f2b71c9a57cb)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/42fd5a66-bca9-4a88-ac0a-e7f977654ad0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/843b3b44-43c6-40aa-a8b9-0b0997d0eb6d)
+
+
+![Pale-Man-pans-labyrinth-photo-credit-David-Marti](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c0d508ac-1280-4309-9b6f-2b1a4bea1d43)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e7cf2c6-429c-4e72-bfdf-b341ef655d98)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0b1b7f08-54d8-4b12-abd3-2970cbc43027)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b15b918e-3b3b-46ba-a959-0d74aa54abf6)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b34d2017-dd0c-4541-98cd-756f17af90d3)
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/590ee072-5993-4a5c-9542-5df027c513be)
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/106a4027-4d2e-49bb-8584-2dc11417145a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5be39074-efef-4a32-a7a3-cc15765b4519)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bb632f20-5454-4760-a1a0-7d21d0c70b6c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d271924d-e5af-4efd-9516-7009b7c40a49)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/35919ec9-70bd-448d-b105-677b370c1303)
