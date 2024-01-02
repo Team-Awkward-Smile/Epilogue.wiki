@@ -28,8 +28,8 @@
 - [ ] When Hestmor fails to kill Icarasia during the glory kill period, it would flutter from the ground and attempt a charge attack like that fly from Rayman (1995). Details to be given further during the animation period.
 
 - [ ] Growl Mechanics In Relation To Icarasia (timing subjective to change in relation to the testing):
-  - [ ] The Growl at full health or 3 HP or higher, the lower growl, makes Icarasia stop at its position for 1.5 seconds. 
-  - [ ] The Growl at 2 HP, the medium growl, makes Icarasia slowly backs away from its position for 2 seconds. 
+  - [x] The Growl at full health or 3 HP or higher, the lower growl, makes Icarasia stop at its position for 1.5 seconds. 
+  - [x] The Growl at 2 HP, the medium growl, makes Icarasia slowly backs away from its position for 2 seconds. 
   - [ ] The Growl at 1 HP, the high growl, makes Icarasia run away immediately and not return to its previous position for 3 or 3.2 seconds.  
    
 
