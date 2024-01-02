@@ -17,7 +17,7 @@
  
 - [x] When noticing Hestmor from lower ground, they will fly near her and try to sting her with their sting. The point of attack would be the chest. 
 
-- [ ] When in close proximity, Icarasia will try to stab Hestmor on her head (by bringing the sting downwards) instead of her heart.
+- [x] When in close proximity, Icarasia will try to stab Hestmor on her head (by bringing the sting downwards) instead of her heart.
 
 - [x] When shot by Hestmor, Icarasia will remain at its position but would blink with i-frames signifying damage. 
 
