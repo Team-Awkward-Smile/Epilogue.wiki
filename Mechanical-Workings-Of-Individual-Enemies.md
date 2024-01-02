@@ -19,9 +19,9 @@
 
 - [ ] When in close proximity, Icarasia will try to stab Hestmor on her head (by bringing the sting downwards) instead of her heart.
 
-- [ ] When shot by Hestmor, Icarasia will remain at its position but would blink with i-frames signifying damage. 
+- [x] When shot by Hestmor, Icarasia will remain at its position but would blink with i-frames signifying damage. 
 
-- [ ] When melee by Hestmor, Icarasia will be pushed back a little bit. 
+- [x] When melee by Hestmor, Icarasia will be pushed back a little bit. 
 
 - [ ] Obvious to mention, but the two glory kill state. 
 
