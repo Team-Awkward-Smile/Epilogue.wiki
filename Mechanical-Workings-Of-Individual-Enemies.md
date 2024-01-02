@@ -5,11 +5,11 @@
 ### Icarsia 
 
 
-- [ ] If their position is assigned to a higher position (i.e, near the ceiling) and Hestmor is not in line of sight, Icarasia can be seen flying near the ceiling to check for any Terra Bischem nearby. 
+- [x] If their position is assigned to a higher position (i.e, near the ceiling) and Hestmor is not in line of sight, Icarasia can be seen flying near the ceiling to check for any Terra Bischem nearby. 
 
 - [x] If a Terra Bischem is nearby, Icarasia can be seen flying around them. (Note: we don't need to do this dynamically, just place the flying sprite near a Terra Bischem from time to time, depending on the stage.)
 
-- [ ] When assigned to a lower platform or ground and Hestmor is not in line of sight, they would be flying left and right in wait for Hestmor.
+- [x] When assigned to a lower platform or ground and Hestmor is not in line of sight, they would be flying left and right in wait for Hestmor.
 
 - [x] When noticing Hestmor from a higher or middle place, they will first fire a mud ball at her. 
 
