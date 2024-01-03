@@ -52,7 +52,7 @@
 
       - [ ] C.1) cue normal death animation if shot with gun. 
  
-       -[ ] C.2) Cue execution choices if melee.  
+      - [ ] C.2) Cue execution choices if melee.  
 
  - [ ] Health Depletion (Hypothetical): 
        
@@ -70,9 +70,9 @@
              
        - [x] Death if Glory Kill not performed: 
 
-          -[ ] Cue normal death animation if gun. 
+         - [ ] Cue normal death animation if gun. 
 
-          -[ ] Cue execution if melee. 
+         - [ ] Cue execution if melee. 
 
 ### Vafa' Keleth 
 
