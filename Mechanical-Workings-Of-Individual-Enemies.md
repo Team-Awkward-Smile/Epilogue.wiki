@@ -52,7 +52,7 @@
 
  - [ ] Health Depletion (Hypothetical): 
        
-    - [ ] Death by Gunshot: Immediately cue normal death animation. 
+    - [x] Death by Gunshot: Immediately cue normal death animation. 
        
        
     - [ ] Death by Melee: Glory state is activated, so three possible cues: 
