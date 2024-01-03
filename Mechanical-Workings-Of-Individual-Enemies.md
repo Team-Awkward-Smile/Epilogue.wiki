@@ -36,7 +36,7 @@
   - [x] Normal Melee Attack (No Death): Will be unable to move for 0.4 seconds, and is pushed back a little farther away as in comparison to gun attack. Damage amount in conjunction to melee to be defined in the excel sheet. But you are free to use hypothetical damage values for now. 
   - [ ] Melee Damage During Growl Periods: They work on multipliers to normal melee attack. 
         
-       - [ ] Weak Growl: Stun and other effects are defined above already (check for bold letter above), timing to be determined so it doesn't become broken. During a weak growl state, any melee attack may do 1.2-1.5x multipler of damage. If taken damage during this period, stay stunned.
+       - [x] Weak Growl: Stun and other effects are defined above already (check for bold letter above), timing to be determined so it doesn't become broken. During a weak growl state, any melee attack may do 1.2-1.5x multipler of damage. If taken damage during this period, stay stunned.
         
        - [ ] Medium Growl: Possible 1.5-1.8x multiplier of damage. If taken damage during this period, speed of retreat slightly increased. 
         
