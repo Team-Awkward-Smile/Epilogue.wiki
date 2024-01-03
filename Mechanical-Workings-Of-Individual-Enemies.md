@@ -52,19 +52,19 @@
 
  - [ ] Health Depletion (Hypothetical): 
        
- - [ ] Death by Gunshot: Immediately cue normal death animation. 
+    - [ ] Death by Gunshot: Immediately cue normal death animation. 
        
        
-- [ ] Death by Melee: Glory state is activated, so three possible cues: 
+    - [ ] Death by Melee: Glory state is activated, so three possible cues: 
             
              
-- [ ] Death by Slow Glory kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue slow glory kill animation. More ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate. 
+       - [ ] Death by Slow Glory kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue slow glory kill animation. More ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate. 
              
              
-- [ ] Death by Fast Glory Kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue fast glory kill animation. Less ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate.  
+       - [ ] Death by Fast Glory Kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue fast glory kill animation. Less ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate.  
             
              
-- [ ] Death if Glory Kill not performed: Cue normal death animation. 
+       - [ ] Death if Glory Kill not performed: Cue normal death animation. 
 
 
 ### Vafa' Keleth 
