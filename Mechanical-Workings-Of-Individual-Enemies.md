@@ -46,11 +46,11 @@
         
       - [ ] A) Blink Continues and the Icarasia tries to kill Hestmor by fluttering slightly up from the ground and attempt a charge/Kamikaze attack like that fly from Rayman (1995). 
        
-      - [ ] B) If Damaged with guns during glory state kill, cue normal death animation.  
+      - [x] B) If Damaged with guns during glory state kill, cue normal death animation.  
       
-      - [ ] C) If damaged with melee after failing to do a glory kill after the first time:
+      - [x] C) If damaged with melee after failing to do a glory kill after the first time:
 
-      - [ ] C.1) cue normal death animation if shot with gun. 
+      - [x] C.1) cue normal death animation if shot with gun. 
  
       - [x] C.2) Cue execution choices if melee.  
 
