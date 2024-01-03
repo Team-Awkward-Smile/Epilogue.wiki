@@ -44,11 +44,11 @@
   
  - [ ] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
         
-       - [ ] A) Blink Continues and the Icarasia tries to kill Hestmor by fluttering slightly up from the ground and attempt a charge/Kamikaze attack like that fly from Rayman (1995). 
+      - [ ] A) Blink Continues and the Icarasia tries to kill Hestmor by fluttering slightly up from the ground and attempt a charge/Kamikaze attack like that fly from Rayman (1995). 
        
-       - [ ] B) If Damaged with guns during glory state kill, cue normal death animation.  
+      - [ ] B) If Damaged with guns during glory state kill, cue normal death animation.  
       
-       - [ ] C) If damaged with melee after failing to do a glory kill after the first time, cue normal death animation.  
+      - [ ] C) If damaged with melee after failing to do a glory kill after the first time, cue normal death animation.  
 
  - [ ] Health Depletion (Hypothetical): 
        
