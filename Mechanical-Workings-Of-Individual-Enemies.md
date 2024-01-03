@@ -48,7 +48,11 @@
        
       - [ ] B) If Damaged with guns during glory state kill, cue normal death animation.  
       
-      - [ ] C) If damaged with melee after failing to do a glory kill after the first time, cue normal death animation.  
+      - [ ] C) If damaged with melee after failing to do a glory kill after the first time:
+
+      - [ ] C.1) cue normal death animation if shot with gun. 
+ 
+       -[ ] C.2) Cue execution choices if melee.  
 
  - [ ] Health Depletion (Hypothetical): 
        
@@ -64,8 +68,11 @@
        - [ ] Death by Fast Glory Kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue fast glory kill animation. Less ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate.  
             
              
-       - [x] Death if Glory Kill not performed: Cue normal death animation. 
+       - [x] Death if Glory Kill not performed: 
 
+          -[ ] Cue normal death animation if gun. 
+
+          -[ ] Cue execution if melee. 
 
 ### Vafa' Keleth 
 
