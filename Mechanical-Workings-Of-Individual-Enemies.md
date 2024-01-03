@@ -13,7 +13,7 @@
 
 - [x] When noticing Hestmor from a higher or middle place, they will first fire a mud ball at her. 
 
-- [ ] If Hestmor is able to dodge the mudball and damage them even a single bit, they will flutter downwards to her and attempt mudball again while they do so.
+- [ ] If Hestmor is able to dodge the mudball (projectile in relation to them being at a higher place) and damage them even a single bit, they will flutter downwards to her and attempt mudball again while they do so. Clarification: as they flutter down, they will keep shooting projectiles at her until, they are on the same plane or same level of axis as her. Think of it in way of this. Hestmor is at (0,0) graph scale of a x and y graph. The Icarasia was at (5,5) per se, and upon getting hit, it is making its way back to (0,0) where Hestmor stands. While it does and traveses from (5,5) to (0,0), it will keep throwing projectiles as it flutters down from (5,5), to (4,4), to (3,3), to (2,2), to (1,1), to (0,0). Of course the trajectory is not as straight as that, but I think you get the point. 
  
 - [x] When noticing Hestmor from lower ground, they will fly near her and try to sting her with their sting. The point of attack would be the chest. 
 
@@ -23,15 +23,32 @@
 
 - [x] When melee by Hestmor, Icarasia will be pushed back a little bit. 
 
-- [ ] Obvious to mention, but the two glory kill state. 
-
-- [ ] When Hestmor fails to kill Icarasia during the glory kill period, it would flutter from the ground and attempt a charge attack like that fly from Rayman (1995). Details to be given further during the animation period.
+- [ ] Obvious to mention, but the two glory kill animations. Clarification: The two glory kill animations, slow kill and fast kill. Slow kill yields more ammo, while fast kill yields less ammo. The amount of ammo to be extracted from each of them will be given in the excel sheet, but yeah, you can experiment with random values for now.  
 
 - [ ] Growl Mechanics In Relation To Icarasia (timing subjective to change in relation to the testing):
-  - [x] The Growl at full health or 3 HP or higher, the lower growl, makes Icarasia stop at its position for 1.5 seconds. 
-  - [x] The Growl at 2 HP, the medium growl, makes Icarasia slowly backs away from its position for 2 seconds. 
-  - [ ] The Growl at 1 HP, the high growl, makes Icarasia run away immediately and not return to its previous position for 3 or 3.2 seconds.  
+  - [x] Weak Growl: The Growl at full health or 3 HP or higher, the lower growl, **makes Icarasia stop at its position for 1.5 seconds. **
+  - [x] Medium Growl: The Growl at 2 HP, the medium growl, **makes Icarasia slowly backs away from its position for 2 seconds. **
+  - [ ] Strong Growl: The Growl at 1 HP, the high growl, **makes Icarasia run away immediately and not return to its previous position for 3 or 3.2 seconds.**
    
+- [ ] Damage Taken (Hypothetical): 
+  - [ ] Normal Gun Attack (No Death): Will be unable to move for 0.2 seconds and is pushed back a little. Blinks for very brief second. Damage amount in conjunction to guns to be defined in the excel sheet. But you are free to use hypothetical damage values for now.
+  - [ ] Empty Gun Thrown (No Death): 2x multiplier to normal gun attack when it is equipped. Blinks for the same amount of time.
+  - [ ] Normal Melee Attack (No Death): Will be unable to move for 0.4 seconds, and is pushed back a little farther away as in comparison to gun attack. Damage amount in conjunction to melee to be defined in the excel sheet. But you are free to use hypothetical damage values for now. 
+  - [ ] Melee Damage During Growl Periods: They work on multipliers to normal melee attack. 
+        - [ ] Weak Growl: Stun and other effects are defined above already (check for bold letter above), timing to be determined so it doesn't become broken. During a weak growl state, any melee attack may do 1.2-1.5x multipler of damage. If taken damage during this period, stay stunned.
+        - [ ] Medium Growl: Possible 1.5-1.8x multiplier of damage. If taken damage during this period, speed of retreat slightly increased. 
+        - [ ] Strong Growl: 2-2.5x multiplier of damage. If taken damage during this period, stay stun at place.    
+  - [ ] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
+        - [ ] A) Blink Continues and the Icarasia tries to kill Hestmor by fluttering slightly up from the ground and attempt a charge/Kamikaze attack like that fly from Rayman (1995). 
+        - [ ] B) If Damaged with guns during glory state kill, cue normal death animation.  
+        - [ ] C) If damaged with melee after failing to do a glory kill after the first time, cue normal death animation.  
+
+ - [ ] Health Depletion (Hypothetical): 
+       - [ ] Death by Gunshot: Immediately cue normal death animation. 
+       - [ ] Death by Melee: Glory state is activated, so three possible cues: 
+            - [ ] Death by Slow Glory kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue slow glory kill animation. More ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate. 
+            - [ ] Death by Fast Glory Kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue fast glory kill animation. Less ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate.  
+            - [ ] Death if Glory Kill not performed: Cue normal death animation. 
 
 
 ### Vafa' Keleth 
