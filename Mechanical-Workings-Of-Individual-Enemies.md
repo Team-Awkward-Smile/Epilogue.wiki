@@ -38,9 +38,9 @@
         
        - [x] Weak Growl: Stun and other effects are defined above already (check for bold letter above), timing to be determined so it doesn't become broken. During a weak growl state, any melee attack may do 1.2-1.5x multipler of damage. If taken damage during this period, stay stunned.
         
-       - [ ] Medium Growl: Possible 1.5-1.8x multiplier of damage. If taken damage during this period, speed of retreat slightly increased. 
+       - [x] Medium Growl: Possible 1.5-1.8x multiplier of damage. If taken damage during this period, speed of retreat slightly increased. 
         
-       - [ ] Strong Growl: 2-2.5x multiplier of damage. If taken damage during this period, stay stun at place.    
+       - [x] Strong Growl: 2-2.5x multiplier of damage. If taken damage during this period, stay stun at place.    
   
  - [ ] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
         
@@ -52,7 +52,7 @@
 
       - [ ] C.1) cue normal death animation if shot with gun. 
  
-      - [ ] C.2) Cue execution choices if melee.  
+      - [x] C.2) Cue execution choices if melee.  
 
  - [ ] Health Depletion (Hypothetical): 
        
@@ -70,9 +70,9 @@
              
        - [x] Death if Glory Kill not performed: 
 
-         - [ ] Cue normal death animation if gun. 
+         - [x] Cue normal death animation if gun. 
 
-         - [ ] Cue execution if melee. 
+         - [x] Cue execution if melee. 
 
 ### Vafa' Keleth 
 
