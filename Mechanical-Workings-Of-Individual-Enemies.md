@@ -30,11 +30,11 @@
   - [x] Medium Growl: The Growl at 2 HP, the medium growl, **makes Icarasia slowly backs away from its position for 2 seconds.**
   - [x] Strong Growl: The Growl at 1 HP, the high growl, **makes Icarasia run away immediately and not return to its previous position for 3 or 3.2 seconds.**
    
-- [ ] Damage Taken (Hypothetical): 
+- [x] Damage Taken (Hypothetical): 
   - [x] Normal Gun Attack (No Death): Will be unable to move for 0.2 seconds and is pushed back a little. Blinks for very brief second. Damage amount in conjunction to guns to be defined in the excel sheet. But you are free to use hypothetical damage values for now.
   - [x] Empty Gun Thrown (No Death): 2x multiplier to normal gun attack when it is equipped. Blinks for the same amount of time.
   - [x] Normal Melee Attack (No Death): Will be unable to move for 0.4 seconds, and is pushed back a little farther away as in comparison to gun attack. Damage amount in conjunction to melee to be defined in the excel sheet. But you are free to use hypothetical damage values for now. 
-  - [ ] Melee Damage During Growl Periods: They work on multipliers to normal melee attack. 
+  - [x] Melee Damage During Growl Periods: They work on multipliers to normal melee attack. 
         
        - [x] Weak Growl: Stun and other effects are defined above already (check for bold letter above), timing to be determined so it doesn't become broken. During a weak growl state, any melee attack may do 1.2-1.5x multipler of damage. If taken damage during this period, stay stunned.
         
