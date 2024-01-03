@@ -35,13 +35,20 @@
   - [ ] Empty Gun Thrown (No Death): 2x multiplier to normal gun attack when it is equipped. Blinks for the same amount of time.
   - [ ] Normal Melee Attack (No Death): Will be unable to move for 0.4 seconds, and is pushed back a little farther away as in comparison to gun attack. Damage amount in conjunction to melee to be defined in the excel sheet. But you are free to use hypothetical damage values for now. 
   - [ ] Melee Damage During Growl Periods: They work on multipliers to normal melee attack. 
-        - [ ] Weak Growl: Stun and other effects are defined above already (check for bold letter above), timing to be determined so it doesn't become broken. During a weak growl state, any melee attack may do 1.2-1.5x multipler of damage. If taken damage during this period, stay stunned.
-        - [ ] Medium Growl: Possible 1.5-1.8x multiplier of damage. If taken damage during this period, speed of retreat slightly increased. 
-        - [ ] Strong Growl: 2-2.5x multiplier of damage. If taken damage during this period, stay stun at place.    
-  - [ ] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
-        - [ ] A) Blink Continues and the Icarasia tries to kill Hestmor by fluttering slightly up from the ground and attempt a charge/Kamikaze attack like that fly from Rayman (1995). 
-        - [ ] B) If Damaged with guns during glory state kill, cue normal death animation.  
-        - [ ] C) If damaged with melee after failing to do a glory kill after the first time, cue normal death animation.  
+        
+       - [ ] Weak Growl: Stun and other effects are defined above already (check for bold letter above), timing to be determined so it doesn't become broken. During a weak growl state, any melee attack may do 1.2-1.5x multipler of damage. If taken damage during this period, stay stunned.
+        
+       - [ ] Medium Growl: Possible 1.5-1.8x multiplier of damage. If taken damage during this period, speed of retreat slightly increased. 
+        
+       - [ ] Strong Growl: 2-2.5x multiplier of damage. If taken damage during this period, stay stun at place.    
+  
+ - [ ] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
+        
+       - [ ] A) Blink Continues and the Icarasia tries to kill Hestmor by fluttering slightly up from the ground and attempt a charge/Kamikaze attack like that fly from Rayman (1995). 
+       
+       - [ ] B) If Damaged with guns during glory state kill, cue normal death animation.  
+      
+       - [ ] C) If damaged with melee after failing to do a glory kill after the first time, cue normal death animation.  
 
  - [ ] Health Depletion (Hypothetical): 
        - [ ] Death by Gunshot: Immediately cue normal death animation. 
