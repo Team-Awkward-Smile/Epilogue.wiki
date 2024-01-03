@@ -23,7 +23,7 @@
 
 - [x] When melee by Hestmor, Icarasia will be pushed back a little bit. 
 
-- [ ] Obvious to mention, but the two glory kill animations. Clarification: The two glory kill animations, slow kill and fast kill. Slow kill yields more ammo, while fast kill yields less ammo. The amount of ammo to be extracted from each of them will be given in the excel sheet, but yeah, you can experiment with random values for now.  
+- [x] Obvious to mention, but the two glory kill animations. Clarification: The two glory kill animations, slow kill and fast kill. Slow kill yields more ammo, while fast kill yields less ammo. The amount of ammo to be extracted from each of them will be given in the excel sheet, but yeah, you can experiment with random values for now.  
 
 - [x] Growl Mechanics In Relation To Icarasia (timing subjective to change in relation to the testing):
   - [x] Weak Growl: The Growl at full health or 3 HP or higher, the lower growl, **makes Icarasia stop at its position for 1.5 seconds.**
