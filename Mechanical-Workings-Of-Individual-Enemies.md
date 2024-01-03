@@ -26,8 +26,8 @@
 - [ ] Obvious to mention, but the two glory kill animations. Clarification: The two glory kill animations, slow kill and fast kill. Slow kill yields more ammo, while fast kill yields less ammo. The amount of ammo to be extracted from each of them will be given in the excel sheet, but yeah, you can experiment with random values for now.  
 
 - [ ] Growl Mechanics In Relation To Icarasia (timing subjective to change in relation to the testing):
-  - [x] Weak Growl: The Growl at full health or 3 HP or higher, the lower growl, **makes Icarasia stop at its position for 1.5 seconds. **
-  - [x] Medium Growl: The Growl at 2 HP, the medium growl, **makes Icarasia slowly backs away from its position for 2 seconds. **
+  - [x] Weak Growl: The Growl at full health or 3 HP or higher, the lower growl, **makes Icarasia stop at its position for 1.5 seconds.**
+  - [x] Medium Growl: The Growl at 2 HP, the medium growl, **makes Icarasia slowly backs away from its position for 2 seconds.**
   - [ ] Strong Growl: The Growl at 1 HP, the high growl, **makes Icarasia run away immediately and not return to its previous position for 3 or 3.2 seconds.**
    
 - [ ] Damage Taken (Hypothetical): 
