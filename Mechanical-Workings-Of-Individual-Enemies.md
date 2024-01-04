@@ -2,8 +2,9 @@
 
 ## Regular Enemies
 
-### Icarsia 
+### Icarasia 
 
+[icarasia-ai-1.2.pdf](https://github.com/Team-Awkward-Smile/Epilogue/files/13834831/icarasia-ai-1.2.pdf)
 
 - [x] If their position is assigned to a higher position (i.e, near the ceiling) and Hestmor is not in line of sight, Icarasia can be seen flying near the ceiling to check for any Terra Bischem nearby. 
 
@@ -42,9 +43,9 @@
         
        - [x] Strong Growl: 2-2.5x multiplier of damage. If taken damage during this period, stay stun at place.    
   
- - [ ] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
+ - [x] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
         
-      - [ ] A) Blink Continues and the Icarasia tries to kill Hestmor by fluttering slightly up from the ground and attempt a charge/Kamikaze attack like that fly from Rayman (1995). 
+      - [x] A) Blink Continues and the Icarasia tries to kill Hestmor by fluttering slightly up from the ground and attempt a charge/Kamikaze attack like that fly from Rayman (1995). 
        
       - [x] B) If Damaged with guns during glory state kill, cue normal death animation.  
       
