@@ -1912,6 +1912,208 @@ Though more seriously, its nail types maybe like ivory white, since nails are ou
 
 
 
+### Enemies Appearing In Stage 2
+#### Tadaki Ei' Tsko 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/98b1cf1a-1267-4f47-8196-b0d99eb9aa17)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2cf26612-5daf-4d4f-95eb-d5b6e5d620d4)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/615a3997-f1a2-4b37-96d8-ef624e6c7f60)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d6fde9a9-35f0-4c0f-aaba-ffe28ad3c46e)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/daa5c87d-10ca-4ceb-b4ec-9981df18bb2d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/11444ffb-f405-44cd-8bb5-c68c0fbf453d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c747ae70-1fe7-4668-8c20-2fa08212872c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ba7ee40a-e9f8-404b-93c8-4c57d0c298bd)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d0dd9dcd-a1a7-42e3-bd6f-71246400140d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c491e900-2c98-433d-964d-c48309470957)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d654db87-810e-4827-9b94-15af45173dec)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/03177bcd-db63-4ace-a240-7e2780baee7b)
+
+
+
+* **Name: ** Tadaki Ei' Tsko (Human language), Hikarwarnah (Old priest Language), Hikarwsamah (New Priest Language)
+
+* **Biological Name:** 77-B Classification A, 23- Semi-Isopoda, 64(A) - Terminal - Psychrolutes marcidus, 67-54-23 (Pseudo-isotope) Chlamydoselachus anguineus, 11-A Neoclinus blanchardi, 33-Y Homo-Sapien
+
+* ** Possibly evolved from: ** Sarcastic Fringehead, Crustaceans, Frilled Shark, Blob Fish, Humans (Speculated) 
+
+* **Gender: ** Only Males 	
+
+* **Lifespan:** 120 Years (Optimal condition), 21 years (Current Conditions)
+
+* **Height:** 6ft 9 inches (205.74 cm)
+
+* **Weight:** 96-102 kilograms (pre-maturation to Unantunala transformation; if chosen)  
+
+* **Creature Type:** Walking slimy poisonous fishes 
+
+* **Enemy Type:** Poisonous, High-Jumpers
+
+* **Voice Type:** [TBD] 
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** [TBD] 
+ 	
+* **Stun:** [TBD]  	
+
+* **Speed:** [TBD] 
+
+* **Dmg (Normal):** [TBD]  
+
+* **Status (After Effects):** Poison 
+
+* **Weakness:** Fire 
+
+* **Resistance:** Water
+
+* **Descriptions:** These high jumping human legged fishes can pop out of water with a really high jump (like those castlevania fishes), or roam on the ground. In the water, they are more formidable, because they are faster there, on land, they are slower and tankier (easier to kill). In water or more acurately sewer, you can see their bubbles before they themselves pop out, kind of like the splatterhouse monsters. And then they jump. They have two attacks -- a spear from their mouth that they send flying towards Hestmor (projectile) or taking out spears from their mouth and using them as melee towards hestmor (melee). In glory kill state, if they manage to grab hestmor, they are a ONE HIT KILLERS. If they grab Hestmor, and the player doesn't mash button faster to get out of their grab, then they will split their head open and chomp Hestmor's head off. They yield the spear-crossbow weapon.   
+
+##### Appearance
+
+###### Size:
+
+* They are six feet 9 inches in size, and are 6 inch shorter than Hestmor. 
+
+* They have a very pale figure, kind of slender man or pale skin type. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/72a51b12-770d-4900-b248-a90fbb8fae9f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d9db89fb-fd84-4ab2-8acb-0dab9a26defd)
+
+
+###### Skin:
+
+* Their skin is slimy looking like blob fish. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bc062160-0d51-41c9-8514-c2cdb3cfe246)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/68e18c36-7c7f-4775-adc2-981ab59532c2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e8881f68-0f71-4a3e-b93b-4f80deac9c42)
+
+
+###### Face:
+
+* Their eyes resemble that of a frilled shark. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f10e2b44-2c1c-4a39-b73b-9c4491820843)
+
+
+* Meanwhile their mouth resemble a sarcastic fringehead, cross breeded with that parasyte maxim monster. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4f873091-3d23-44e9-a65e-b372df136a20)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1d7cbe4a-4bca-4e30-b469-c6071afc1d3f)
+ 
+* When their head/mouth is closed, we can see some bruises on their head, from a part where they bleed. This is because, all of the Tadaki Ei' Tsko were prematurely cut from Unantunala's belly. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/eac92052-3d13-4677-b906-3df19456821f)
+
+* When their head opens, a large bone like spear can be seen popping out from their mouth. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/95374d92-9437-4dd1-b81b-a313c5f6c992)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fa2077f2-fb72-4072-ac1f-238c4411d091)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ac0775d7-0240-4cc6-b7dd-2c65e1287ba6)
+
+
+These are their trachea bones, that they can regenerate at their will. So, they use it as a throwable projectile. 
+
+ 
+###### Torso:
+
+* Hehe, so imagine a crustacean 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/045158da-f50b-46c7-a2c1-1c5c064703d8)
+
+mixed with a little bit of a facehugger
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e26cf938-3870-4a62-8cf1-2c303c6c0e5a)
+
+and fish gills near the chest area where the lungs should be. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/16c76792-e553-442e-a49f-25df135a049e)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8f15b5dc-d6d0-4c29-b8f6-8bed1943890a)
+
+
+
+###### Behind:
+
+* They have a large, ripped apart, penis popping out of their back of their skin. (Dunno if this will make into sprite, but I want this in fucking concept at the very least.) 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3278c5c8-7615-41a0-ba55-3ce9fc928e22)
+
+
+
+###### Legs:
+ 
+* Kind of like human legs, if they were very slimy. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/05c7de65-f566-4894-9c70-240a8703b47f)
+
+* There is a mermaid like tail as their feet. The tail resembles that of a sarcastic fringehead with the thickness and sturdiness of a crustacean leg. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a2072c30-2f00-4d5d-a4e4-c212507b5a5f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ef8e2b9b-3e02-4710-81c7-59cf105c4a26)
+
+
+
+##### Enemy Behavior
+
+(In water)
+
+* They will hide underwater, but before they pop out, bubbles can be seen forming at their place. 
+
+* They are high jumpers, so in water, they will always jump and throw projectile (spear from their mouth) at hestmor. 
+
+* If hestmor is standing near, they will attempt to scratch her with their crustacean type legs popping out from their chest. 
+
+* If glory kill, they will attempt to bite hestmor's head off by grabbing her. In water, their speed is faster, so caution adviced.
+
+(In ground)
+
+* They are slower on ground, and cannot jump very high. They also make a splishy splashy noise when walking on ground. 
+
+* They will rarely attempt a jump on ground. 
+
+* On ground, they will either throw the spear from their mouth at the same level, or they will take the spear out from their mouth, hold it with their crustacean fingers and attempt to slice at hestmor. 
+
+* On ground, they will do the same at a failed glory kill. However, their speed is slower.  
+
+##### Lore and Stuff
+[TBD]
+
+##### Biological Implications	
+
+* **Breathing:** They breathe from gills on their chest. Since the gills on their chest, they expand and contract their gills at a faster rate, hence bubbles form if their are under water.
+
+* **Feeding:** They are strictly carnivores, and will eat any meat provided to them. They however, have a strict no eat policy for their fellow Tadaki Ei' Tsko, not because of any emotional solidarity, but because they cannot stand each other's smell when they are closed enough. That's why in the game, they rarely group around hestmor, and instead, maintain their distances and prefer projectile. 
+
+* **Hydration:** Water of any kind, whether it be fresh, salt, or sewer kind. They live less on sewer water though, so fresher or saltier water is adviced. Currently the Tadaki Ei' Tsko lives in Sewers, because they were exiled from their fresh water homes when Jonan and Jovam took over them. They also like to poke holes at their prey and drink their blood. Though that activity is less of a need and more of a them performing luxury act.   
+
+
+* **Digestion:** They have a detachable trachea. If they try to eat without their trachea, then they are at a higher risk to die from choking, though digestion is still possible, if a little painful. That's why they use it as a last measure. Otherwise, the digestive system is almost similar to humans, leading to theories that they share some DNA with humans as well.  
+
+* **Reproduction:** These creatures, in a way, don't have a female. In fact, all of them are born males, and over the years, they develop cancer that make them blow up in humongous size, and their semen start mixing with their blood cells, developing a special kind of cocoon in their bodies, dubbed, "Farishma" from the only existing record by the New Priest of Zagara. The sperm is then given minerals and time to incubate in the cocoon, as walking becomes more troubling for them over the period, until they are fat and large, holding thousand such babies from their skin. These babies hang from the quote-on-quote "mother's" skin, chewing away into her for minerals, until their penis fully develops and they all pop out of her, like an apple falling from the tree. All Tadaki Ei' Tsko in the game though, have undeveloped penises, since they were prematurely plucked out by the old priests to use her blood for their cause.   
+
+* **Toxic Waste Disposal:** Their poison is their toxic waste. Whether they shitting them or throwing them from their mouth in conjunction with their spear as a defense mechanism, that poison is the highly concentrated, and is capable of killing anyone in a few moment. The only way to survive said poison is to shoot the original shooter, because the blood they spill all over the place, acts a decompresser for it, and in their introduction cutscene, Hestmor can be seen licking it as it falls.  
+
+
+* **Thought Processes:** Not enough data is collected about their thinking processes, but few facts are known. They avoid each other after maturation and before transformation into Unantunala. They are highly vicious and have barbaric tendencies when it comes to killing their prey. Prefering to skin them alive and stabbing them with plentiful holes and drain their blood. 
+
 
 
 
