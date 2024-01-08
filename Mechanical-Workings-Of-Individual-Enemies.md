@@ -138,12 +138,12 @@ Note: Growl mechanics have no effects on Environmental enemies as of yet. At lea
 
 ### Moss Plant Of Guwama 
 
-- [ ] When Hestmor is not nearby, they look around in fear. 
+- [x] When Hestmor is not nearby, they look around in fear. 
 
 - [ ] When they notice Hestmor, briefly their eye grow in fear. 
 
-- [ ] They only have one attack, the poison ball projectile. 
+- [x] They only have one attack, the poison ball projectile. 
 
-- [ ] When the ball is out and towards Hestmor or bouncing around, they will not attempt a second attack, until that projectile ball is destroyed. 
+- [x] When the ball is out and towards Hestmor or bouncing around, they will not attempt a second attack, until that projectile ball is destroyed. 
 
 - [ ] They could be killed two ways, either by Hestmor shooting at them directly, as their entire body can be hurt, or throwing the projectile back at them with a well timed melee. 
