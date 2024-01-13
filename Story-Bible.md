@@ -1915,6 +1915,8 @@ Though more seriously, its nail types maybe like ivory white, since nails are ou
 ### Enemies Appearing In Stage 2
 #### Tadaki Ei' Tsko 
 
+![CAPTURE - TADAKI](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d0cf4135-6aab-49e2-a75b-ef0116796da0)
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/98b1cf1a-1267-4f47-8196-b0d99eb9aa17)
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2cf26612-5daf-4d4f-95eb-d5b6e5d620d4)
