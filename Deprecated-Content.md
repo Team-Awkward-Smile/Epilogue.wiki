@@ -167,3 +167,16 @@
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d271924d-e5af-4efd-9516-7009b7c40a49)
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/35919ec9-70bd-448d-b105-677b370c1303)
+
+
+# Used Reference Images For New Testament Priests Of Zagara
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/96b3d35f-cd74-4bf4-bd79-4c45f4a4b12c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e04de511-0ac4-46d4-896a-01d91c52d91c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6d45e9da-d83a-4b57-b2aa-5df7d2b9887d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/725c83fa-b7e4-4f12-8396-0b6484bb2d0c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/dec4b107-a509-4317-bcbe-1f6c78784c9c)
