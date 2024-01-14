@@ -112,29 +112,22 @@ Environmental enemies don't have as complex of mechanical work as Regular enemie
 Note: Growl mechanics have no effects on Environmental enemies as of yet. At least, not one in Stage 1. 
 
 ### Terra Bischem 
-
-- [ ] When Hestmor is not in sight, animation of its eye looking around is played. 
-
-- [ ] When Hestmor is first noticed, the animation of its eye fixating on her briefly plays. 
-
 - [ ] Depending on the area, Terra Bischem can transform into plenty of obstacles: 
 
   - [ ] A Swinging Axe
+    - [ ] When in swinging axe mode, its eye can only be hurt at a certain height, when it is swinging towards the player's screen, and not away from it. 
 
   - [ ] Rotating Axe 
+    - [ ] When in rotating axe mode, its eye can only be hurt when the projectile actually hits the eye. Since it would be rotating left and right, the player would need to shoot their shot in advance to hurt it. 
 
   - [ ] Basically a yo-yo type of ball with its eye. Defined better in the story bible entry, it can basically shoot its eye towards Hestmor like a yoyo. 
-
-- [ ] When in said yo-yo animation, Hestmor can time her attack right, and send the eye back to its socket. If that happens, then the eye blink, signifying damage. 
+    - [ ] When Hestmor is first noticed, the animation of its eye fixating on her briefly plays. 
+    - [ ] When Hestmor is not in sight, animation of its eye looking around is played. 
+    - [ ] When in said yo-yo animation, Hestmor can time her attack right, and send the eye back to its socket. If that happens, then the eye blink, signifying damage. 
 
 - [ ] When Terra Bischem gets a sucessful shot at Hestmor, hurting her, then its mouth cackling animation would play. 
 
 - [ ] It can only be hurt when a melee or projectile is shot at its eye. Any other part of the skin would deflect projectile. 
-
-- [ ] When in swinging axe mode, its eye can only be hurt at a certain height, when it is swinging towards the player's screen, and not away from it. 
-
-- [ ] When in rotating axe mode, its eye can only be hurt when the projectile actually hits the eye. Since it would be rotating left and right, the player would need to shoot their shot in advance to hurt it. 
-
 
 ### Moss Plant Of Guwama 
 
