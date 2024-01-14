@@ -688,15 +688,9 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
 ### The New Testament Priest Of Zagara
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/96b3d35f-cd74-4bf4-bd79-4c45f4a4b12c)
+** First Draft Concept by Skaers: **
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e04de511-0ac4-46d4-896a-01d91c52d91c)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6d45e9da-d83a-4b57-b2aa-5df7d2b9887d)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/725c83fa-b7e4-4f12-8396-0b6484bb2d0c)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/dec4b107-a509-4317-bcbe-1f6c78784c9c)
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/50ca6474-058a-4c0c-a8ed-c9068802ec72)
 
 
 **Biological Name:**  5-6 Erethizon dorsatum, 7-9, Di-organism, Canis lupus, 61-isotope Uranium Dioxide
@@ -722,49 +716,6 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 **Special Interest:** Recording History and Mantras in Books 
 
 **Description:** An evolved form of priest of Zagara, they rule the island of Siwang Zhe Men and the members of old testament. While the old testament priests wear red robes, they wear white. They believe in the power of purification through control. If all thoughts and all wills of all the creatures on  the planet were assimilate into one being, i.e., the new testament of Zagara, then the world can once again standstill into a new state of sanctity. They are buff and in prime of their youth, and have hair that is colored golden.
-
-#### Appearance
-##### Front-End
-
-* Mostly, shape wise they are similar to Old Testament priest, however they are muscular and have golden hair. 
-
-* Their arm is also muscular. 
-
-* Their mouth is sharp and shiny. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1b948e06-4fdc-4afb-ae57-c0384c3a0840)
- 
-* They don't carry staff, instead, they carry books in left hand and knife in other hand. 
-
-  * The books are leatherbound, and made of flesh skin of creatures. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a097e94d-1e6c-421f-a9b7-717b35396c48)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/921fb959-3e5a-40d5-9186-e330f04b6233)
-
-  * The knife's handle is made of bones (I am unable to find a relevant reference, but think of the texture of this gun from Scorn being used as a knife handle).
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/519c3db4-f0e4-4f19-b9f2-cf68ecef832d)
-
-* **Important One:** They do not have a sigil on their forehead. And the sigil is not same as the old testament priest. The sigil the old testament priest wears are sigil of destruction, while the sigil new testament priest wears are sigil of Assimilation. Both sigils may need concept, from both my end and/or Lorenzo.
-
-##### Back-End
-
-* Unlike old testament priest, who have sigil of destruction on their red cloth, the new priest have sigil of assimilation on their white cloth.
-
-* They too have spikes, but their spikes are much thicker and shorter in compared to the thin spikes of the Old Testament Priest (look at the image below for the shape).
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b6f05add-0d82-4f19-ad9a-c92e4313f214)
-
-Below for size
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3bb47f75-8157-4e6f-a2ac-2fa34bb06fc8)
-
-
-* Their back if we ever show them, is similar to Old Testament Priest, but again, with yellow hair and buff body, because of their youth and mutation with Plutonium. 
-
-* Their legs are also similar to Old Testament Priest.
-
 
 #### Creature Behavior and Animations
 * Them flipping through the page of a book.
