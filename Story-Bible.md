@@ -688,7 +688,7 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
 ### The New Testament Priest Of Zagara
 
-** First Draft Concept by Skaers: **
+**First Draft Concept by Skaers:**
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/50ca6474-058a-4c0c-a8ed-c9068802ec72)
 
