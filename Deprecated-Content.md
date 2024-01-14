@@ -180,3 +180,49 @@
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/725c83fa-b7e4-4f12-8396-0b6484bb2d0c)
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/dec4b107-a509-4317-bcbe-1f6c78784c9c)
+
+## Appearance Description Of New Priest Of Zagara 
+
+#### Appearance
+##### Front-End
+
+* Mostly, shape wise they are similar to Old Testament priest, however they are muscular and have golden hair. 
+
+* Their arm is also muscular. 
+
+* Their mouth is sharp and shiny. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1b948e06-4fdc-4afb-ae57-c0384c3a0840)
+ 
+* They don't carry staff, instead, they carry books in left hand and knife in other hand. 
+
+  * The books are leatherbound, and made of flesh skin of creatures. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a097e94d-1e6c-421f-a9b7-717b35396c48)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/921fb959-3e5a-40d5-9186-e330f04b6233)
+
+  * The knife's handle is made of bones (I am unable to find a relevant reference, but think of the texture of this gun from Scorn being used as a knife handle).
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/519c3db4-f0e4-4f19-b9f2-cf68ecef832d)
+
+* **Important One:** They do not have a sigil on their forehead. And the sigil is not same as the old testament priest. The sigil the old testament priest wears are sigil of destruction, while the sigil new testament priest wears are sigil of Assimilation. Both sigils may need concept, from both my end and/or Lorenzo.
+
+##### Back-End
+
+* Unlike old testament priest, who have sigil of destruction on their red cloth, the new priest have sigil of assimilation on their white cloth.
+
+* They too have spikes, but their spikes are much thicker and shorter in compared to the thin spikes of the Old Testament Priest (look at the image below for the shape).
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b6f05add-0d82-4f19-ad9a-c92e4313f214)
+
+Below for size
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3bb47f75-8157-4e6f-a2ac-2fa34bb06fc8)
+
+
+* Their back if we ever show them, is similar to Old Testament Priest, but again, with yellow hair and buff body, because of their youth and mutation with Plutonium. 
+
+* Their legs are also similar to Old Testament Priest.
+
+
