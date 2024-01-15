@@ -2067,7 +2067,149 @@ and fish gills near the chest area where the lungs should be.
 
 * **Thought Processes:** Not enough data is collected about their thinking processes, but few facts are known. They avoid each other after maturation and before transformation into Unantunala. They are highly vicious and have barbaric tendencies when it comes to killing their prey. Prefering to skin them alive and stabbing them with plentiful holes and drain their blood. 
 
+#### Kak-Karau-Hakan 
+
+* **Name:** Kak-Karau-Hakan
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e832cfaa-4b7f-4105-923c-fae323f5139f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/322aaf0c-52c5-4a28-991b-056552eb26f2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/9284
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0da3e030-d5cb-460c-8918-67e0ce747b56)
+5232/8cf8cd90-f75b-471c-a34d-3c052a598a08)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a0c8a25c-fb7d-4efc-86bf-c4e92bc7209b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/54c88a00-c5c9-4726-b1f9-df7cf1268742)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/89363174-e656-4ac3-8593-8d7589fc6af4)
+
+
+* **Biological Name:** 	U-Semi 12 Euglenophyta, Itenariation-A-12 Classification B - Dionaea muscipula, 43 - A West-Forward Pseudo-Homo Sapien, Di- Anura
+
+* **Possibly Mutated From:** Venus Fly Trap, Algae, Humans, Frogs
+
+* **Lifespan:** 3 months
+
+* **Height (horizontally):** 2ft 7 inches (78.74 inches)
+
+* **Height (vertically) without tongue out:** 2ft 3 inches (68.58 cm) 
+
+* **Height (vertically) with tongue out:** 12 ft 5 inches (378.4 cm)
+
+* **Weight:** 20 kilogram (without food), 120 kilogram (with food)
+
+* **Creature Type:** Long Tongues Trap, Eater
+
+* **Enemy Type:** Environmental Enemy (no weapon extractable)
+
+* **Damaging Weapon/Body Part/Trap:** Hanging Tongue (basically works similar to Barnacle from Half Life)
+
+* **Voice Type:** Gulping, Squishy
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** [TO BE ADDED]	
+
+* **Stun:** [TO BE ADDED] 
+
+* **Speed:** [TO BE ADDED]
+
+* **Dmg (Normal):** [TO BE ADDED] 
+
+* **Status (After Effects):** If the player gets trapped by Tongue at 3 hearts or more, they lose a heart, same thing with 2 hearts; if the player is at 1 heart and gets carried up the screen cuts to black and we hear gulping noises and game over 
+
+* **Weakness:** [TBD]
+
+* **Resistance:** [TBD] 
+
+##### Appearance 
+
+###### Skin 
+
+It's skin is like that a human skin covered in algae. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4c55b74f-43b5-41fc-95b4-5d1943decdae)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1f308002-a539-4529-b9cb-7ef747bad1c6)
+
+It is kind of stretchy so when it eats, it's cheeks stretches like a frog's throat on both sides. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2d5b624f-2050-409f-a70b-b71e4dde4c51)
+
+
+###### Face 
+
+Imagine this....
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f6384a79-abb3-470d-b482-5f4b9478d52e)
+
+
+mixed with teeth like this....
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f8a2f4da-951b-4c83-86e5-41c73ae99f7f)
+
+
+and mouth shape like this...
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e734ae9f-92fe-4a15-9369-1eca81a2dc8f)
+
+
+Plus, there's not one eye. THERE MANY! That are sprouting out and dangling from its skull like this...
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/243b1f6d-aff9-4600-8a7b-c4fe3324033c)
+
+
+###### Tongue 
+
+So this Junji Ito artwork you saw above,
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7afc1fb9-a158-4112-94b5-5b7b1237e943)
+
+Give it the stretchiness of the tongue of a frog,
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/df142a33-249b-4a6a-a7c2-a2eb05c55d8b)
+
+
+And the tongue width of a human. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/041ca9ea-ad10-4325-a462-dfd576e9058d)
 
 
 
+**NOTE: This creature is just a face, so there's no dead body or shit. So, that's it when it comes to appearance.**
+
+
+##### Lore And Stuff
+[TBD]
+
+##### Enemy Behavior 
+* Behavior wise, this is the least complex enemy. It just has its tongue hanging out like the barnacle from half life, though these tongues can be rearranged in different patterns to make thing challenging. 
+
+* If the player steps on the tongue out nowhere, and has a health of 2 hearts or more, it will lost a heart. If the player only has one heart, the player will die. 
+
+* When caught by the tongue, the tongue will immediately attach itself to Hestmor's neck and start pulling her up. In case of other hearts, Hestmor will break free, in case of one heart, she will die. (Question: Do we need an animation of Hestmor getting her head chopped off or would that be too much work?) 
+
+* The tongue cannot be shot, only the creature. 
+
+* POSSIBLE TRICK: Since they are technically Venus Fly traps, and Icarasia are technically flies, we can try to see if we can have a death animation for Icarasia as well if they are caught in their grasp. So if the player lures an Icarasia to them, they can just sit back and see them devoured by the Kak-Karau-Hakan.
+
+##### Biological Implications 
+
+* **Breathing:** Plant pores baby. They got tiny little pores all over their body, which lets in the air, and the toxic gas it doesn't need, goes out. Fun fact though, they breathe both Carbon Di Oxide and Oxygen, but only lets out Oxygen, as the plant parts of its biology is much more significant than its mammals or humans parts. 
+
+* **Feeding:** They are omnivores plants, so they are capable of photosynthesis, and eat and cannibalize other plants. They also eat unsuspecting Icarasia or any other creature.
+
+* **Hydration:** Water from the sewer grounds, hydration from eaten prey as well. 
+
+* **Digestion:** Utilizes eaten prey and converts them to starch. Their ability to digest anything is considered fascinating by scientists, but unfortunately they have been unable to test full biology of the creature, as any who attempted to get closer have...met with unsubstantial fates. The creatures are mostly found in dangerous locations as well, so all that exists of the knowing of their biology is from observation alone. Not even New Priests have managed to make significant progress when it comes to determining the truth behind Kak-Karau-Hakan's digestion.
+
+* **Reproduction:** Asexual; after 3 months a Kak-Karau-Hakan bursts from its age and weight, spreading pores and seeds all over the place. 
+
+* **Toxic Waste Disposal:** Starch.
+
+* **Thought Processes:** None known. As they are observed to be very stationary throughout their life, only doing two things: hanging out their tongue or eating. They cannot move, as they are plants and have roots on walls, and they have sturdy body, so they don't sway to wind either. Icarasia's avoid them, because they are easily eaten by them, and they are also known to eat animals like Hestmor and the fabled Uramastama, which are now extinct to the island of Siwang Zhe Men. 
+However, though it's just rumors among storytellers and overtly imaginative, but some say, that the human parts of this plant is comprised of humans who died long ago in chemical warfare, and that somewhere inside the plant, their consciousness is still alive, begging for death. 
 
