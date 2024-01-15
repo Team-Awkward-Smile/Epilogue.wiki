@@ -2069,7 +2069,6 @@ and fish gills near the chest area where the lungs should be.
 
 #### Kak-Karau-Hakan 
 
-* **Name:** Kak-Karau-Hakan
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e832cfaa-4b7f-4105-923c-fae323f5139f)
 
@@ -2086,6 +2085,8 @@ and fish gills near the chest area where the lungs should be.
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/89363174-e656-4ac3-8593-8d7589fc6af4)
 
+
+* **Name:** Kak-Karau-Hakan
 
 * **Biological Name:** 	U-Semi 12 Euglenophyta, Itenariation-A-12 Classification B - Dionaea muscipula, 43 - A West-Forward Pseudo-Homo Sapien, Di- Anura
 
