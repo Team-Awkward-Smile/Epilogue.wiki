@@ -2214,3 +2214,158 @@ And the tongue width of a human.
 * **Thought Processes:** None known. As they are observed to be very stationary throughout their life, only doing two things: hanging out their tongue or eating. They cannot move, as they are plants and have roots on walls, and they have sturdy body, so they don't sway to wind either. Icarasia's avoid them, because they are easily eaten by them, and they are also known to eat animals like Hestmor and the fabled Uramastama, which are now extinct to the island of Siwang Zhe Men. 
 However, though it's just rumors among storytellers and overtly imaginative, but some say, that the human parts of this plant is comprised of humans who died long ago in chemical warfare, and that somewhere inside the plant, their consciousness is still alive, begging for death. 
 
+
+### Boss Of Stage 2
+
+#### Unantunala 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/28ddee1f-79b1-41ed-b93a-46a851b425d0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a1e5fb2d-73b5-4e1c-87f8-d76e943e6a71)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bf745b7a-50e5-4567-8a70-cac8ff1e658a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7b76a948-68bb-43d8-b347-e336d5009689)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cad13085-7dd4-4868-84ca-2d7bb0838c6c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ef879990-01b2-45fd-aa58-4b6e7fa9e07e)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/74d91524-adb1-4115-ac09-afacd01f90d6)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c4d6d236-b8f6-46fc-a828-b770173e4424)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3ab6bdbf-884d-4880-be71-bc929f7bc2bf)
+
+
+* **Name:** Unantunala 
+
+* **Biological Name:** 77-B Classification A, 23- Semi-Isopoda, 64(A) - Terminal - Psychrolutes marcidus, 67-54-23 (Pseudo-isotope) Chlamydoselachus anguineus, 11-A Neoclinus blanchardi, 33-Y Homo-Sapien -- GENERATION 2 
+
+* **Possibly Mutated From:** Sarcastic Fringehead, Crustaceans, Frilled Shark, Blob Fish, Humans (Speculated) 
+
+* **Gender:** Male (But debated Female through gender transfusion and evolution)	
+
+* **Age:** 20 Years Old 
+
+* **DOB:** February 28, 2031
+
+* **Height:** 25 ft 11 inches (789.93 cm)
+
+* **Weight:** 10,000 Kg (11 tons)
+
+* **Creature Type:** Giant Boss, Not Moving And Stationary One, Musical Boss
+
+* **Enemy Type:** Boss Of Stage 2
+
+* **Voice Type:** Crying Female-esque voice, gurgling noises 
+
+* **Stats (as stated in excel sheet) -** [TO BE DETERMINED]
+
+* **HP (Phase 1):** [TO BE DETERMINED] 	
+
+* **Stun (Phase 1):** [TO BE DETERMINED] 	
+
+* **Speed (Phase 1):** Stationary, So none
+
+* **Dmg (Quarter 1):** [TO BE DETERMINED]
+
+* **Dmg (Quarter 2):** [TO BE DETERMINED]
+
+* **Dmg (Quarter 3):** [TO BE DETERMINED]
+
+* **Dmg (Quarter 4):** [TO BE DETERMINED]
+
+* **After Effects:** None
+
+* **Projectile Attack (Quarter 1):** Acid
+
+* **Projectile Attack (Quarter 3):** Acid
+
+* **Melee Attack (Quarter 2):** Chain
+
+* **Melee Attack (Quarter 3):** Head and Chain 
+
+* **Weakness:** [TO BE DETERMINED]
+
+* **Resistance:** [TO BE DETERMINED]
+
+* **Descriptions:** An evolution of the stage 2 enemy Tadaki Ei' Tsko, which is like bloated to almost 20 feet. Chained and in pain, she lives near a river of blood, with tubes to extract blood from her, and chains to keep her at place. As the pain of constant birth and control of her birth takes over her mind, she is slowly being driven insane. 
+
+##### Appearance
+
+###### Size:
+
+* She is basically a swollen version of Tadaki Ei's Tsko, so comparison to that is utmost important. The closest the transformation I can describe is the transformation in Akira (1988). 
+
+https://youtu.be/31V_tvJFAJE?si=ZIPM8XJBUmMebtBZ
+
+* She is chained heavily, as it pierces on her skin. The BMI is really unhealthy, as her large weight seems to outshine even her large body. She is overtly fat without her consent, the cancer cells inside her mutating further as they expand her flesh more and more. Think Clotho from God Of War II but somehow, even worse. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2b8b3efa-924e-4d85-8434-5fa95e383a53)
+
+
+###### Face 
+
+* Her face is swollen, similar to an overweight person beyond their health limits. So her chin is swollen up all the way. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f9faf4b1-83e9-43bd-b008-1fb1c1ad3159)
+
+
+* This also results in her throat being jammed and not being able to throw out a spear like an agile young Tadaki Ei' Tsko is able to. 
+
+###### Chains 
+
+* The chains are dug onto skin a very painful manner, and so are the pipes. Stretching her skin, beyond bearable pain. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/44f92a9d-1d24-44ff-b964-c714bcfc5980)
+
+
+###### Scars 
+
+* Plenty of open skin dangles from her body. Scars are endless. Signs of her children prematurely ripped apart from her. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d304c92c-30b9-4403-b1f9-66de8db436c3)
+
+
+###### Eyes 
+
+* Barely open, always crying. Eyes swollen as if bitten by bee sting.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bc216353-2ecf-41ae-a0f5-1c5da859c16f)
+
+
+##### Enemy Behavior 
+
+* This boss works musically. 
+
+* The first quarter, Freedom, in this one where Urantunala just spits acid at Hestmor as Hestmor has to dodge that all over the place. It is easy to dodge and the spit doesn't do much damage.
+
+* The Second quarter, Capture, is the one where Urantunala will pull hard at one of her chains, and start stomping her hand all over the place, trying to kill Hestmor. This hand can literally kill in one hit. However, it is easy to dodge.
+
+* The Third Quarter,  Madness, is pure act of randomness. As Urantunala will spit, then stomp her free hand, and even try to hit the ground with her head. A strategy of escaping the head attack would be to drop down to very below.
+
+* The Fourth Quarter, Suicide, is the part, where Urantunala stops her attacks, and instead slits her own throat and from her, the blood starts to flood the room. The player will have to shoot and make her dead body fall, otherwise they will drown.   
+
+* Now, if the player has chipped off Urantunala's health in any of the previous Quarters, she would just simply, nod her head and die, and the music will abruptly stop, with no music to replace it.
+
+* If the player kills Urantunala in the suicide phase, then the amount of blood filling the screen will drain out, and there would be no music until Hestmor leaves to room by shooting the rock.
+
+##### Biological Implication 
+
+* **Breathing:** Breathing is hard for this creature as their usual air passages from their Tadaki Ei' Tsko days are blocked due to fat and meat. So, their mouth is usually dangling open, so as to allow them to breathe. Still, you can hear their wheezing from miles away, because of the amount of miraculous oxygen they require to stay alive. 
+
+* **Feeding:** They sometimes able to feed from whatever small Icarasia or other flying monster they pass by, but have trouble feeding themselves most of the time, as the weight makes it unbearably hard for them to move. Most of the time, her new born children would chomp on her skin. So its almost like, she is the food herself, nourishing her newborns with her own skin and suffering in eternal pain to her final breaths.
+
+* **Hydration:** Sometimes a miraculous water may drop from the above ceiling onto her mouth, and hopefully make it down her throat that remains ever so slight blocked by the expanded cells, muscles, skins, and meat. Most times, its constant pain and suffering, as the throat becomes drier and drier.
+
+* **Digestion:** Nothing to digest. If anything or any nourishment is taken, it transforms or are eaten by her cancer cells to develop the baby. Till this date, no scientist have been able to observe how a childless digest in Unantunala is possible....if it is possible. 
+
+* **Reproduction:** They are the reproduction.
+
+* **Toxic Waste Disposal:** Same point as digestion. No poop or any sort of toxic waste, outside of sweat from the glands, have ever been observed. 
+
+* **Thought Processes:** Constant pain and suffering, with no end in sight. It can make anyone go mad. Some believe, that an Unantunala's mind always hallucinates until its death, as the body in itself constantly overwhelms their sense with the amount of pain inflicted on them. Constant screams and suffering. Nothing to show for. Death awaits.
+
+
+
