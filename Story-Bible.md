@@ -2368,4 +2368,201 @@ https://youtu.be/31V_tvJFAJE?si=ZIPM8XJBUmMebtBZ
 * **Thought Processes:** Constant pain and suffering, with no end in sight. It can make anyone go mad. Some believe, that an Unantunala's mind always hallucinates until its death, as the body in itself constantly overwhelms their sense with the amount of pain inflicted on them. Constant screams and suffering. Nothing to show for. Death awaits.
 
 
+### Enemies Appearing In Stage 3
+
+#### Temela Umami Chibara (or short for TUC)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1db25463-8acf-4783-ac04-909dabc42f02)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9ad914db-46b7-4c39-bc76-623897154bd6)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/92d68a4c-e16c-4500-9d25-bd3d77ad4b2b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/56c2ab85-cc44-4284-b15d-bd259db7e463)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5dfa282c-3f0a-4ed0-9fec-206da9b94dbe)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/21e3378c-4519-4099-9684-694ca1ef39e2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/818d0ea7-0988-48ae-b5bf-3d446dcc781d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/920f5b29-c0c6-4732-987a-1b6e0392c8ba)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/667aada5-cc9b-4cf1-8a2b-3795049e029f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/46e306a6-8c90-4b5e-9a0d-e3a736f6d9ee)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5f739ef8-2f3c-4efc-8cf4-4d343dd8cbb4)
+
+
+* **Name:** Temela Umami Chibara
+
+* **Biological Name:** 15-2 A Hippopotamus amphibius, Semi-Di-nutrient Phytoplankton, 14-4 Octopus Vulgaris, Iso-Exocoetidae (Version B) 
+
+* **Possibly Mutated From:** Hippo, Flying Fish, Octopus, Blue Sea Algae (Phytoplankton)
+
+* **Lifespan:** 14-15 years
+
+* **Height (horizontally):** 8 ft 11 inches (271.78 cm)
+
+* **Width:** 9 ft 7 inches (292.1 cm)
+
+* **Weight:** 6803 kilograms (7.4 tons)
+
+* **Creature Type:** Large bulkier creature, slower creature 
+
+* **Enemy Type:** Regular 
+
+* **Weapon extracted:** Machine Gun Type 
+
+* **Voice Type:** Heavy Grunts, Overweight squeals  
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** [TO BE ADDED]	
+
+* **Stun:** [TO BE ADDED] 
+
+* **Speed:** [TO BE ADDED]
+
+* **Dmg (Normal):** [TO BE ADDED] 
+
+* **Status (After Effects):** Stunned 
+
+(Note: This is partially based on the Rob sprite provided by Agoichi)
+
+* **Projectile Attack:** It's very own head.
+
+* **Melee Attack:** Kicks
+
+* **Glory Kill Attack:** Charge like a bull
+
+* **Weakness:** [TBD]
+
+* **Resistance:** [TBD] 
+
+* **Description:** A heavy large creature, that is possibly the heaviest of all the regular enemies, and also the slowest. It charges at you when damaged too much, and it kicks can do make player knockback by a heavy margin. 
+
+##### Appearance 
+
+###### Skin 
+
+* This creature has two forms of skins. One it is non glory kill skin. The non glory kill skin looks similar to that of an octopus. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ddb587e7-628e-4c57-852f-98236cdbe75e)
+
+With veins showing heavily, and bluishly, as if about to pop out. 
+
+* The glory kill skin, is something special. At this point, most its skin is chipped off, and it transforms into something, majestically scary. 
+
+It's skin basically turn bluish, as if replicating the blue sea algae. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/527ae2b2-49cd-4679-9b09-1016ce621d74)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4bcc53e7-7e33-470f-8bfc-301ebf40edbe)
+
+And veins pop out of its skin. Basically, upon being damaged to death, it becomes an exo-blood vessel creature. With blood vessels hanging from its body like a banyan tree or an emo's haircut. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a7aac15d-06a6-4511-b818-18bbdb8b11f9)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4b8c3f0b-20f8-4759-95bd-cfd3fa18532f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ae6d8a81-9c4d-407a-8ecd-bc5daa274cea)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6822f022-19ab-4e4e-8ac1-eb613735ab47)
+
+
+##### Face(s)
+
+* When in non glory kill state, it kind of have two faces. 
+
+There is the front one, that resembles that of a flying fish.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ec7776fe-e88f-44fe-8f49-3ea144af0a01)
+
+But without an eye socket. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/717df4e8-5b2a-4398-9bc2-e358143e6637)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a8cb25fa-49da-48c6-842a-f1c810682d2a)
+
+
+* It's eyes, are actually in its torso, and they are fucking huge. 
+
+So think a normal Hippo eye. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6d2c5de1-2f66-4ba4-b3e5-aec3c8ebc91a)
+
+
+But imagine it huge, and at the middle of its body. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/949595df-9c0d-4c2d-bca4-b7a54e7e4268)
+
+
+* The other head is literally popping out of his ass. It is a crushed hippo head, covered in yellow liquid, with the skull open and eyes popping out. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d05a6583-df1f-4093-a2af-37a2ad88a596)
+
+Like, this Jim carry image kind of gives the idea of what I want. :) 
+
+Also the yellow color, could be similar like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/98e4492b-f8a3-4f7a-80fa-e810ea9a1731)
+
+
+* When in glory kill, all its part start shining like the algae thing i mentioned with veins popping out. So, its flying flish head gets a yellow eye. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bdd983e7-845c-4d27-aedd-4b5f200b99f9)
+
+While its backside projectile head gets buried beneath the blood vessels. 
+
+
+###### Legs 
+
+* It has four legs that are similar to that of hippos. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7850620d-5661-4c16-8cd8-1fb9d329edbb)
+
+
+* When in glory kill state, some blood vessels will pop out of its nails areas as well.
+
+##### Enemy Behavior
+
+* When in distance, it will projectile attack it's own head out of its ass towards the player direction. 
+
+* When closer to Hetmor, it will try to kick it. 
+
+* When in Glory Kill State, they will charge at the player kill a bull. 
+
+* When not detecting Hestmor, they chill and sleep in the water. Like a real hippo.
+
+* Some TUC's maybe found running around instead of sleeping because of recent flesh eaten. If these TUC's are there, a dead body could be seen nearby.  
+
+##### Lore And Other Stuff
+
+[TBA]
+
+
+##### Biological Implications 
+
+* **Breathing:** It breaths through its nose on the flying fish head end, and has an almost regular hippo like breathing circulation system. However, there is an extra tube connected to its breathing vessels that pour out openly onto its algae area. Thus, storing backup oxygen for in case they are damaged too much and transformed into their glory kill state.
+
+* **Feeding:** Omnivores in nature, they are capable of eating both flesh and plants. However, if taken flesh, they don't eat for a longer period of time than something like a plant, because it takes longer for their body to digest flesh and makes them even heavier to walk. The algae also have trouble digesting all the vitamins and minerals and oxygens gained from flesh eating. So, they prefered to run a lot after flesh eating. 
+
+* **Hydration:** Water. 
+
+* **Digestion:** They have a very interesting metabolic digestion. If they digest plants then they turn that it yellow paste waste. But if they eat flesh, then somehow, that gets converted and transformed into an actual hippo head. Scientist have scratched their head over this unique digestion, but the most possible theory suggested by now deceased biologist, Greta Hunterberg, is that all TUCs are possibly Hermaphrodite and some parts of their initial Hippo reproduction system are there as leftovers in their body, similar to how humans have appendix from a leftover evolution. She also claimed that eating of meat somehow might trigger a reproductive phenomenon in itself, with leftover semen mixing with leftover ovaries, but without enough reproductive organs or a lack of traditional hippo digestive system, it results in an incomplete birth. However, questions have been raised on why is it just simply the head, and not heart. Explanations have been made that the heart possibly gets digested easily, but the amount of flesh utilized in structuring of the head is indigestible. 
+
+* **Reproduction:** They do have an exterior penis and vagina, though they differ heavily from a traditional hippo reproductive organs. They are retractable, and when not used, they merge into the body. When giving birth, the (possible) female only eats plants, and forgoes of any meat, so as if not to trigger a hippo head. When, the baby has matured 6 weeks in the womb, his egg is popped out in form of a blue bubble like algae, in which its basic body can be seen. Then the male carries said egg in its mouth giving it warmth, after which in 6 hours, the baby form enough heat and body to pop out.
+
+* **Toxic Waste Disposal:** They poop very openly and some even use their poop as a mating call. The plants are digested into yellow paste and the flesh into an unborn hippo head. The mating call is maid when a female (or possibly male) throws its yellow plant liquid onto its mating calls face. Another method of mating call have been observed with males dangling their penis over female head and shaking it. If the female agrees then she will bite on the penis, making it bleed. If she disagrees, then she will throw the unborn hippo baby head at its face. This phenomena has also been observed in male-male pair. And in case of female-female pair, many times they try to make their mating call through a bump to bump touch, especially if a hippo baby head is popping out. The toxic indigested hippo baby head has also been observed in sexual activities, with sometimes partners literally eating their partners indigested hippo baby head as an act of sexual pleasure. 
+
+* **Thought Processes:** They are highly intelligent creatures capable of sensing danger and prey. They have high sense of hearing, and are capable of and seen forming plans. They are loyal when domesticated, as they are in this game, domesticated by Jovam and Jonan, who use them as common defense force. They are also highly sexual creatures, needing to perform some sort of sexual activity atleast once a day to keep their metabolism burning. They are also intelligent in determining and finding edible plants, capable of distinguishing between a poisonous and non-poisonous plant.
+
+
+
+
+
+
+
 
