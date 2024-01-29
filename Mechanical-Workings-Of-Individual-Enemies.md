@@ -123,9 +123,9 @@ Note: Growl mechanics have no effects on Environmental enemies as of yet. At lea
   - [ ] Basically a yo-yo type of ball with its eye. Defined better in the story bible entry, it can basically shoot its eye towards Hestmor like a yoyo. 
     - [x] When Hestmor is first noticed, the animation of its eye fixating on her briefly plays. 
     - [x] When Hestmor is not in sight, animation of its eye looking around is played. 
-    - [x] When in said yo-yo animation, Hestmor can time her attack right, and send the eye back to its socket. If that happens, then the eye blink, signifying damage. 
+    - [ ] When in said yo-yo animation, Hestmor can time her attack right, and send the eye back to its socket. If that happens, then the eye blink, signifying damage. 
 
-- [ ] When Terra Bischem gets a sucessful shot at Hestmor, hurting her, then its mouth cackling animation would play. 
+- [x] When Terra Bischem gets a sucessful shot at Hestmor, hurting her, then its mouth cackling animation would play. 
 
 - [x] It can only be hurt when a melee or projectile is shot at its eye. Any other part of the skin would deflect projectile. 
 
