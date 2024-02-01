@@ -24,4 +24,102 @@ Happens in the second part of the boss fight, as Euyor, at first seemingly dead,
 
 ## SFX Details
 
-[To Be ADDED]
+### Walking noise
+
+The sfx of hestmor walking on the ground. The ground is cave like and the surface texture is rocky, so that is to be kept in mind. 
+
+### Hestmor's claws scartching against the rock 
+
+If Hestmor melees near a wall, then a scratching SFX is to be played to show how the claws are scartching against the rocky surface. 
+
+### Icarasia Flying Noise 
+
+The flying noise of Icarasia. It is far away from your standard fly buzzing noises, as it is (atleast in my mind) supposed to be a weird culmination of a fly noise and the noise of a flying bat. Experimentation maybe needed for it. 
+
+### Rubbles of Rock falling 
+
+At points Hestmor may slide down rubbles which make rock falls, so like rubble falling noises like that of small pebbles of stones going apart. 
+
+### Hestmor sliding noises 
+
+The noise of Hestmor when she slides on the rocky ground. 
+
+### The sound of rocks/boulder falling apart 
+
+At point, Hestmor's way might be blocked by rocks. Upon breaking them, noises will be made. Maybe an edited version of rubble of rock falling could be utilized for this. 
+
+### Icarasia stabbing noise 
+
+Icarasia with use its sting to stab Hestmor. 
+
+### Icarasia projectile noise 
+
+Icarasia throws projectile out of its mouth from a distance. 
+
+### Icarasia noticing hestmor 
+
+Some sort of sound for the creature when it notices Hestmor. 
+
+### Noise of Hestmor getting hurt (Universal) 
+
+Whenever Hestmor is hurt, she is to make a scream of some sort. 
+
+### Noise of Icarasia zooming (Kamikaze attack) 
+
+When a failed Icarasia glory kill happens, it will attempt to stab Hestmor with a zoom attack like that fly from Rayman (1995). Obviously the noise in Rayman was more cartoonish, but here we are looking for a more realistic sound, which is to be kept in mind in the tandum with the Icarsia flying noise, and should feel like a natural progressing from that. 
+
+### Icarsia Normal Death noise 
+
+The noise of Icarasia dying normally, by gunshot. 
+
+### Icarasia pistol noise 
+
+The noise of the Icarasia pistol when used by Hestmor. 
+
+### Icarasia slow glory kill noise 
+
+When Icarasia dies through slow glory kill and weapon is extracted from it. 
+
+### Icarasia fast glory kill noise 
+
+When Icarasia dies through fast glory kill and weapon is extracted from it. 
+
+### Cutscene of Icarasia on Hestmor's back 
+
+During the introduction of Icarasia as the first enemy, it descends down on Hestmor from above, starts stabbing her back. Hestmor struggles and screams before getting it away from her, starting a proper encounter and teaching the players the basic of melee combat and how a gun could be extracted. Perhaps already mentioned above sfx could be utilized. But it is yet to be seen if any additional sfx would be needed for this scene. So leaving it here in case. 
+
+### Hestmor dying noises 
+
+SFX for when Hestmor dies. 
+
+### Fleshy wall noises 
+
+Some walls and ground are made of flesh. Including the intital Hestmor nest.  
+
+### Hestmor jumping noise (on rocky ground)
+
+SFX Hestmor makes when jumping on rocky grounds. 
+
+### Hestmor jumping noise (on flesh) 
+
+SFX Hestmor's feet makes when jumping and landing of flesh grounds. 
+
+### Hestmor sliding noise (on flesh) 
+
+SFX Hestmor makes when sliding on flesh. 
+
+### Hestmor Running noise 
+
+SFX Hestmor makes when running on rocks. 
+
+### Hestmor Running noise (flesh) 
+
+SFX Hestmor makes when running on flesh. 
+
+### Hestmor getting impaled by a spike 
+
+The spikes are rocky stalagmite spikes. 
+
+### Stalactite falling 
+
+SFX of Stalactite shaking and falling. 
