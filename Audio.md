@@ -1,3 +1,59 @@
+# Audio Export Guidelines 
+
+(Note: The current audio export is written by someone who is not a musician, and is based completely on hunches and feedback from sound designers. It is subject to change on both an overall basis, and maybe even individual sfx basis if we wish to use it. And my research only led me so far, because I do not have even the basic mastery on the subject. If any of the testing sounds from this comes out wrong, and anyone loses their hearing ability because of the imabalancing in sound...well I cannot pay for your surgery, but I will gift you a free copy of "I am deaf now, and it's all my director's fault" by Hans Zimmer, who by now, I am pretty sure, cannot hear a single shit because Nolan keeps telling him to blast noises so loud that it makes half of United Kingdom deaf.) 
+
+## SFX 
+
+### UI SFX 
+
+* **Format:** .wav 24 bit 32 khz  
+
+* **Lufs:**  -20
+
+* **Note from pseudo:** Since UI sound is supposed to be more easier on the ears, and less loud, I am thinking of it being more smoother on the ears. So, I kept the khz closer to what Ryan gave. I think khz unlike lufs work in a positive manner, so Davide's usual 48khz might be too hard on the UI level. But again, I am stupid. I once ate cockroach wing thinking it was a fallen chocolate piece. I wasn't even a child, I was 15. 
+
+### General SFX 
+
+* Note: From general it refers to walking, melee, and you know, your usual jumping noises. This may also include the walking, flying, noises of creatures as well. However, to maybe show differences in size through audio, footsteps and stuff like this of enemies heavier and smaller than Hestmor may have slightly higher or lower lufs. 
+
+* **Format:** .wav 24 bit 48 khz (going with Davide's one on this) 
+
+* **Lufs:** -18 (for Hestmor walking noise, we will treat it as a middle of crux.), -16 (for enemies heavier than Hestmor, this obviously does not include bosses because for them, we would need to discuss, since 90% of the boss fight is Hestmor going against someone who is like 10 feet + larger than her), -19/-20 (for enemies smaller than Hestmor, that includes environmental enemies like Moss Plant of Guwama and those medusa heads from Stage 4 or regular enemies like Icarasia). 
+
+* **Note from pseudo:** So  I think I already mentioned it above, but my idea with some enemies have higher luf than Hestmor and some having lower, is obviously to differentiate between the power dynamics of combat at play. This idea could ideally poetic or ideally stupid. Judging my quantitative aptitude, I personally lay on the later.  
+
+### Background SFX 
+
+(Note: Depending on scene and area, some areas might've a louder sound than the other.) 
+
+* **Format:** .wav 24 bit 44.1khz 
+ 
+* **Lufs:** -22 to -24 
+
+* **Note from pseudo:** This low range is to accomodate for the fact that some lufs from enemies might be lower than hestmor, whose generic in between sfx luf we have taken -18 for now. 
+
+### Weapon noises 
+
+Note: I am a little confused on this one. Considering the realistic end of the sfx we are going for, the sfx of guns being softer than other sfx sounds kind of weird, but apparently upon digging things up, usually gun sounds are softer than other sfx. But there are cases of games where the guns are like louder than any fucking thing. So I am going softer for now, since I am pretty sure that gun should go softer than other sfx otherwise the constant "do-do-do" of something like a machine gun would become annoying. 
+
+Note 2: Gun audios will also depend on the area. For like example, the opening level takes place in a cave, hence echo and gun noises are loud. Meanwhile, stage 2 and 3 takes place in areas with constant running water, so echoes maybe softer or non existent, because of the amount of noise covering that area. 
+
+* **Format:** .24 bit 44.1 khz 
+
+* **Lufs:** -22 to -24 (Davide if you are reading this, from your experience, would the format of guns and backgrounds having almost the same lufs export  be an issue. Like what kind of disruptions it may cause. Let me know.) 
+
+### Dying noises 
+
+Note: This game is fucking metal. So, the screams upon dying should be the most painful thing in the world. But also brief, because the player will killing a lot of them. Hearing like a 6 second dying noise every time you kill an enemy can get annoying. 1-2 seconds of a loud scream is a good spot but could vary depending on size of the creature.   
+
+* **Format:** .wav 24bit 32 khz 
+
+* **Luf:** General deaths : -25 to -28 (let me know if this is too low), Glory kill deaths: -23 to -25
+
+### Soundtrack 
+
+Currently I am confused, and may need some samples from Rinkaku to determine things. Like previously I have only worked with them on visual novels, but soundtrack export in a visual novel and a 2d sidescroller shooter, is obviously different. So currently, I am putting the guideline under the **LET RINKAKU COOK**. The entire thing is going to be balanced after further testing anyway. 
+
 
 # Stage 1
 
