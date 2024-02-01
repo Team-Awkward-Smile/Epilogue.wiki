@@ -52,7 +52,9 @@ Note: This game is fucking metal. So, the screams upon dying should be the most 
 
 ### Soundtrack 
 
-Currently I am confused, and may need some samples from Rinkaku to determine things. Like previously I have only worked with them on visual novels, but soundtrack export in a visual novel and a 2d sidescroller shooter, is obviously different. So currently, I am putting the guideline under the **LET RINKAKU COOK**. The entire thing is going to be balanced after further testing anyway. 
+* **Format:** .ogg
+
+Currently I am confused on the rest of the stuff like bit (like all audio here is 24 bit because that is the one that provides most dynamic range, but I am unsure about how the bit stuff works in context to the soundtrack, so there's that), khz (most possibly 44.1 or 48, because as Davide suggested, it a sweet spot of sorts for the audio file-quality thing), and lufs, and may need some samples from Rinkaku to determine things. Like previously I have only worked with Rinkaku on visual novels, where i usually didn't care about the overall audio conflicts that maybe brought by ranging sfx's noises competing each other in real time, and like soundtrack export in a visual novel and a 2d sidescroller shooter, are obviously different. So currently, I am putting the guideline under the **LET RINKAKU COOK** category. The entire thing is going to be balanced after further testing anyway. 
 
 
 # Stage 1
