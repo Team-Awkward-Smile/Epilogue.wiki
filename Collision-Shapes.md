@@ -19,8 +19,22 @@ Red Collision Shapes are used as HitBoxes. They are responsible for detecting co
 ## White
 White Collision Shapes are shapes that exist but are disabled. For now it's impossible to see their types visually (as all types of Collision Shapes become white when disabled). They do not register collisions against other Collision Shapes, nor other Collision Shapes can collide against it. In short, they are there but do nothing. Disabling a Collision Shape that should be re-enabled later is faster than deleting the shape entirely and having to load a new object when needed (this causes a little bit of visual pollution, and we may update this behavior if needed).
 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/49737868/f4b7ba47-eeaf-4555-a4dc-51add79dac97)
+
+
 ## Yellow
 Yellow Collision Shapes represent the area an interactive object can be interacted with.
 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/49737868/45e933b0-0951-41a3-a25a-a46de3d42619)
+
+
 ## Purple
 A Purple Collision Shape is used to show the area affected by a Growl. Anything inside the area can be affected by the Growl and react according to their AI script.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/49737868/317ccd07-7c79-4dcd-8217-9ae36315b45e)
+
+
+## Cyan
+Cyan Collision Shapes represent Checkpoints. When the player touches one, the new Checkpoint will be recorded and be used as a spawn point if the player dies. To make it easier to debug, turning on the option `Debug > Show Checkpoints` will also draw a flag over the Collision Shape, with different colors to identify the current state of the Checkpoint.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/49737868/a9f50056-640c-4f32-98f4-838860533df2)
