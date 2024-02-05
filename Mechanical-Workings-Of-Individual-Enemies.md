@@ -75,6 +75,12 @@
 
          - [x] Cue execution if melee. 
 
+#### Icarasia AI Flow Chart 
+
+![Icarasia=ai=flowchart-1 3 drawio](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ed8a1302-3011-45f4-9c2c-4218bae2ef17)
+
+
+
 ### Vafa' Keleth 
 
 * When Vafa' Keleth doesn't notice Hestmor, they just roam around left and right in search of her. 
