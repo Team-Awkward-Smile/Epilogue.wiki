@@ -118,6 +118,8 @@ Environmental enemies don't have as complex of mechanical work as Regular enemie
 Note: Growl mechanics have no effects on Environmental enemies as of yet. At least, not one in Stage 1. 
 
 ### Terra Bischem 
+[terra-bischem-ai-1.1.pdf](https://github.com/Team-Awkward-Smile/Epilogue/files/14177593/terra-bischem-ai-1.1.pdf)
+
 - [ ] Depending on the area, Terra Bischem can transform into plenty of obstacles: 
 
   - [x] A Swinging Axe
@@ -136,7 +138,7 @@ Note: Growl mechanics have no effects on Environmental enemies as of yet. At lea
 - [x] It can only be hurt when a melee or projectile is shot at its eye. Any other part of the skin would deflect projectile. 
 
 ### Moss Plant Of Guwama 
-
+[moss-plant-ai-1.0.pdf](https://github.com/Team-Awkward-Smile/Epilogue/files/14177596/moss-plant-ai-1.0.pdf)
 - [x] When Hestmor is not nearby, they look around in fear. 
 
 - [ ] When they notice Hestmor, briefly their eye grow in fear. 
