@@ -2618,8 +2618,84 @@ While its backside projectile head gets buried beneath the blood vessels.
 
 * **Resistance:** Water Gun (Draft Name)
 
+* **Description:** A tentacle like monster sprouting out of the puddle of water, who smashes itself when a prey passes by. It has spikes in front of it, which could result in a one-hit-kill for Hestmor. 
+
+##### Appearance 
+
+* They are tentacle shaped, like straight up tentacle shaped. 
+
+* Their backside, is naturally blue in color. It's partitions are shaped like the rib cage of Xenomorph from Alien. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/94f60160-c73d-40f3-a665-caa4b80cf05e)
+So, imagine how the partitions of a leaf works, but it is shaped like the xenomorph rib cage instead. 
+
+* The backside also has a giant eye at the top part of the tentacle. This is its weakpoint, and the only damagable area. This eye is only revealed when the tentacle has slammed itself on the ground, revealing it's backside. So if the player wants to kill the tentacle for any reason, they will have to slide through it first, before it could slam itself. This eye resembles closely the eyes of Mniarogekko chahoua due. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e40d00c-c54a-484c-ac8d-7d2197024e8e)
+ 
+* Now the colors. So, the natural color of the backside is bluish in nature, and so is the front side. However, it is of light blue color. Another thing is that some of them maybe red, because they have been fed blood instead of water, so their entire skin has gone red. So, basically the color ratio between the front and back side of the creature, boils down to, Blue color on the back and light blue in front. Red color on the back, and light red in the front. The light red in the front is there to allow more detail of other things like the v-gina of the creature and the spikes to show better. Another thing i have planned, is that if the player shoots the water they inhabit with the dung gun (Icarasia weapon) then their color will turn brown-light brown. Now, hear me out, I am not going to kill the sprite artist with this one, or the concept artist. The thing boils down to just a color slider. So, all the sprite artist would have to do is change the color on of the sprite on the color slider, and that's it. I am not going to make you guys do three concept and sprites for this. :v
+
+Basically, this plant monster acts as a litmus test for the quality of water, as its color is literally determined by the color of water or blood or any types of particles it consume. 
+
+* The FRONTSIDE, is where the most details lie. The first thing first, is that it has a large v-gina at the place where its mouth should. And this v-gina opens and drips whenever it is about to slam its body to kill hestmor. As that would serve its indication. This v-gina has no hair. It is clean. Smooth. Shiny. 
+
+* Another thing its frontside is cover in, and the main thing at that, is the spikes. The spikes resemble that of an patient of Cutaneous Horn. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b9e2b569-0046-4497-91e0-24a12520055b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5ce415ae-b9a2-4195-aadc-6dcb8af6dce3)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0ba99210-b29f-4bf0-a20a-ebe4247e84ce)
+
+I am just going to tell the lore reason for this, these plants have homo sapiens dna in them, mainly, female homo sapiens. So, both the v-gina and the Cutaneous horns are resultant of said dna. 
+
+* Another thing is that it only grows on water, like a water lily or stuff. It can live both underwater or over the water, as long as water covers its roots. So, at the very least, its bottom part would always be covered in water. Like a swamp tree. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/66a12f49-2586-4934-a052-d4973d124842)
 
 
+##### Lore 
+
+###### Discovery by early mayans 
+[TBA]
+
+###### Suggested history of early versions
+[TBA]
+
+###### Mentions in lost Mayan Artificats and greek poems
+
+[TBA]
+
+###### Usage by Jovam and Jonan
+
+[TBA]
+
+###### The Year Of Winter
+
+[TBA]
+
+###### The Scientific Properties behind it
+[TBA]
+
+##### Enemy Behavior
+
+* It only has one behavior. If Hestmor passes in front of it, then it will slam itself on the ground in an attempt to kill her. 
+
+* In order to kill this enemy, the player will have to slide in front of it, so it will slam itself on the ground, revealing its eye, which can then be shot to kill it. 
+
+* If Hestmor meets with its slam, then its a one hit kill. No matter what life bar Hestmor has, it will all go to zero killing it. As the death animation will show its spikes dripping in blood. 
+
+##### Biological Implications 
+
+* **Breathing:** It is a peculiar plant, as it breathes oxygen through its pores, and then throws out both oxygen and carbon dioxide form itself. It's main way of getting oxygen seems to be from water themselves, as it gets oxygen from water molecules, or even human blood. Its ability to extract oxygen from water molecules is so good, that it is able to it even from muddy or dirty waters. 
+
+* **Feeding:** It can do both complete and semi photosynthesis processes. If it has sunlight and all the regular requirements, then it will do photosynthesis and produce both Blue Starch and Sea Salts. But if it is not provided with sunlight, it will only produce sea salts. To do all this, it requires some sort of mineral filled ground and water/blood bed. 
+
+* **Hydration:** Water, Blood, Muddy Water.  
+
+* **Digestion:**  Production of blue starch and sea salts. Using oxygen in pores for photosynthesis, and resultant production of carbon dioxide. 
+
+* **Reproduction:** While all plants are technically female in evolution, they do not produce asexual reproduction, as their reproduction is more sexual in nature. What happens is that one plant can only produce half a seed, and it requires another half a seed of a separate plant to complete it. Intermingling of seed from same plant is impossible due to salt concentration. What happens is, that it will release its sea salts (that carries its seeds) onto water in the time of maturation, and in seek of another seed. These seeds will float in water until the salt dies (in which case they die) or they intermingle with another seed of another dentacle who carry the salt, and when that happens, both seeds combine, and the salt is released. As both half a seed combine, they become heavier and settle down on the water/blood bed, where they grow to maturation. The concentration of the salt for these plants are like fingerprints for humans. While, to human measurements, and simplified eyes, they all may seem to have the same concentraion of salt, there is always a point decimal difference of concetration that distinguishes each of them. For example, if Plant A has a salt concentration of 34.000002, then Plant B would have concentration of 34.00000012. Things like that. Taste wise, it won't be distinguishable by Humans, but the plant salts manage to tell the difference between each other's concentration. Hence, incestous reproduction between seeds have not been noticed even one single time. 
+
+* **Toxic Waste Disposal:** Blue Starch, Sea salts.
+
+* **Thought Processes:** It's only concern is with photosynthesis. It must do photosynthesis at all times. That is why, it trying to kill any living thing that passes over the soil under which its roots lie, are less out of necessity for survival, and more of predatory nature to collect molecules for photosynthesis. 
 
 
 
