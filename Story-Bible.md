@@ -2560,6 +2560,63 @@ While its backside projectile head gets buried beneath the blood vessels.
 * **Thought Processes:** They are highly intelligent creatures capable of sensing danger and prey. They have high sense of hearing, and are capable of and seen forming plans. They are loyal when domesticated, as they are in this game, domesticated by Jovam and Jonan, who use them as common defense force. They are also highly sexual creatures, needing to perform some sort of sexual activity atleast once a day to keep their metabolism burning. They are also intelligent in determining and finding edible plants, capable of distinguishing between a poisonous and non-poisonous plant.
 
 
+#### Weeseat Dentacle (Environmental Enemy) 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c20aa97b-8331-4d79-8c36-0845ce8820cc)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a6169b7e-7dd9-4d7d-92e3-2806a109cd86)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cfb39bb4-aa1d-458a-8710-108bcc1c9d9f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0d7a33de-4227-4773-8ad6-5a664ba7b95f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/af68ec6c-4d4a-4789-b21d-85167938e02d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a37f0224-b194-4464-bd7e-a3561e9c9f22)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/54d82c68-5410-407b-b1c4-9eed85b3a7ec)
+
+
+
+* **Name:** Weeseat Dentacle
+
+* **Biological Name:**	T-5235, 42.451, Tema-nu phylum Cnidaria, 22.255_Category A (On debate) Petromyzon marinus, 22 BETA A Rhacodactylus chahoua, 11-T Proto-9 Semi Homo-sapien, 77620- Isa-7 Iso-2 Pro-anama Clathrus Archeri, m-0.8 Tella Teuthida   
+
+* **Possibly Mutated From:** Coral Reefs, Sea Lamprey, Fishes, Female Humans, Squids, Clathrus Archeri (Devil's Finger), Mniarogekko chahoua 
+
+* **Lifespan:** 180-210 years
+
+* **Height (horizontally):** 5 ft (152.4 cm) 
+
+* **Height (vertically):** 10 ft (304.8 cm)
+
+* **Weight:** 170 kilograms (374.786 kilograms)
+
+* **Creature Type:** Plant Monster
+
+* **Enemy Type:** Environmental Enemy (no weapon extractable)
+
+* **Projectile Type:** No Projectile
+
+* **melee type:** Hitting With Its Entire Body, Spikes/bones on the body as resultant of Cutaneous Horn 
+
+* **Voice Type:** Splashy, spike sounds
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** [TO BE ADDED]	
+
+* **Stun:** [TO BE ADDED] 
+
+* **Speed:** Stationary
+
+* **Dmg (Normal):** [TO BE ADDED] 
+
+* **Status (After Effects):** One Hit Kill Hestmor
+
+* **Weakness:** Dung Gun (Draft Name)
+
+* **Resistance:** Water Gun (Draft Name)
 
 
 
