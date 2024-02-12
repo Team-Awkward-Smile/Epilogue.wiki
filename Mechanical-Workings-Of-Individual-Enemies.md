@@ -83,33 +83,65 @@
 
 ### Vafa' Keleth 
 
-* When Vafa' Keleth doesn't notice Hestmor, they just roam around left and right in search of her. 
+- [ ] When Vafa' Keleth doesn't notice Hestmor, they just roam around left and right in search of her. 
 
-* When they notice Hestmor, whether on higher or lower plane, they will first attempt a flame attack. Depending on the either, the flame could go straight from their mouth, or go down like a fountain. 
+- [ ] When they notice Hestmor, whether on higher or lower plane, they will first attempt a flame attack. Depending on the either, the flame could go straight from their mouth, or go down like a fountain. 
 
-* When they are damaged, they will attempt to run and get close to Hestmor. 
+- [ ] When they are damaged, they will attempt to run and get close to Hestmor. 
 
-* If Hestmor shoots at them while they are running, sometimes they may slide. 
+- [ ] If Hestmor shoots at them while they are running, sometimes they may slide. 
 
-* When they are in close proximity, and I mean very close proximity, that is when they will attempt their melee, i.e., a punch to Hestmor's jaw. 
+- [ ] When they are in close proximity, and I mean very close proximity, that is when they will attempt their melee, i.e., a punch to Hestmor's jaw. 
 
-* Their getting hurt damage is actually opposite to Icarasia. For since they are of more muscular variety: 
+- [ ] Their getting hurt damage is actually opposite to Icarasia. For since they are of more muscular variety: 
 
-  * When shot they will slide back a little. 
+  - [ ] When shot they will slide back a little. 
 
-  * When melee they won't budge an inch, though the i-frame will still blink and damage will still be done. 
+  - [ ] When melee they won't budge an inch, though the i-frame will still blink and damage will still be done. 
 
-* The two glory kill animation. 
-
-* When Hestmor fails to kill them in the glory kill animation, they will get up, run towards Hestmor, and try to bite her head off. 
-
-* Growl Mechanics In Relation To Vafa' Keleth (timing subjective to change in relation to the testing):
-  * The Growl at full health or 3 HP or higher, the lower growl, Vafa' Keleth stops its attack for 0.6 seconds.
-  * The Growl at 2 HP, the medium growl, Vafa' Keleth walks backward while huffing in anger. Said walking backward may last for 1 second. 
-  * The Growl at 1 HP, the high growl, makes Vafa' Keleth walk backwards while huffing in anger for 0.4 or 0.6 second, and then it rushes in anger towards Hestmor to give a similar punch that it attempts to give when Hestmor fails a glory kill animation, but without all the blinking.   
-   
+- [ ] The two glory kill animation. 
  
+  - [ ] Fast Glory Kill
 
+  - [ ] Slow Glory Kill
+
+- [ ] When Hestmor fails to kill them in the glory kill animation, they will get up, run towards Hestmor, and try to bite her head off. 
+
+- [ ] Growl Mechanics In Relation To Vafa' Keleth (timing subjective to change in relation to the testing):
+  - [ ] The Growl at full health or 3 HP or higher, the lower growl, Vafa' Keleth stops its attack for 0.6 seconds.
+  - [ ] The Growl at 2 HP, the medium growl, Vafa' Keleth walks backward while huffing in anger. Said walking backward may last for 1 second. 
+  - [ ] The Growl at 1 HP, the high growl, makes Vafa' Keleth walk backwards while huffing in anger for 0.4 or 0.6 second, and then it rushes in anger towards Hestmor to give a similar punch that it attempts to give when Hestmor fails a glory kill animation, but without all the blinking.   
+ - [ ] Health Depletion: 
+      - [ ] Death by gunshot: Cue normal death animation.
+      - [ ] Death by Gunshot: Immediately cue normal death animation. 
+       
+       
+    - [ ] Death by Melee: Glory state is activated, so three possible cues: 
+            
+             
+       - [ ] Death by Slow Glory kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue slow glory kill animation. More ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate. 
+             
+             
+       - [ ] Death by Fast Glory Kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue fast glory kill animation. Less ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate.  
+            
+             
+       - [ ] Death if Glory Kill not performed: 
+
+         - [ ] Cue normal death animation if gun. 
+
+         - [ ] Cue execution if melee. 
+
+- [ ] Damage Taken (Hypothetical): 
+  - [ ] Normal Gun Attack (No Death): Will face knockback and slide back a little for 0.3 seconds. Then attempt to get closer to Hestmor. 
+  - [ ] Empty Gun Thrown (No Death): 2x multiplier to normal gun attack when it is equipped. Blinks for the same amount of time.
+  - [ ] Normal Melee Attack (No Death): Will be unable to move for 0.2 seconds, but will then continue its attack like normal. No knockback. 
+  - [ ] Melee Damage During Growl Periods: They work on multipliers to normal melee attack.  
+
+- [ ] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
+        
+      - [ ] Attempt to shoot a large gust of fire at Hestmor on all 8 directions, that is double or triple the fire intensity of its current projectile attack. 
+       
+      
 
 ## Environmental Enemies
 
