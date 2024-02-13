@@ -6,49 +6,46 @@
 
 ### UI SFX 
 
-* **Format:** .wav 24 bit 32 khz  
+* **Format:** .wav 24 bit 48 khz  
 
-* **Lufs:**  -20
+* **Lufs:**  -15
 
-* **Note from pseudo:** Since UI sound is supposed to be more easier on the ears, and less loud, I am thinking of it being more smoother on the ears. So, I kept the khz closer to what Ryan gave. I think khz unlike lufs work in a positive manner, so Davide's usual 48khz might be too hard on the UI level. But again, I am stupid. I once ate cockroach wing thinking it was a fallen chocolate piece. I wasn't even a child, I was 15. 
+
 
 ### General SFX 
 
 * Note: From general it refers to walking, melee, and you know, your usual jumping noises. This may also include the walking, flying, noises of creatures as well. However, to maybe show differences in size through audio, footsteps and stuff like this of enemies heavier and smaller than Hestmor may have slightly higher or lower lufs. 
 
-* **Format:** .wav 24 bit 48 khz (going with Davide's one on this) 
+* **Format:** .wav 24 bit 48 khz 
 
-* **Lufs:** -18 (for Hestmor walking noise, we will treat it as a middle of crux.), -16 (for enemies heavier than Hestmor, this obviously does not include bosses because for them, we would need to discuss, since 90% of the boss fight is Hestmor going against someone who is like 10 feet + larger than her), -19/-20 (for enemies smaller than Hestmor, that includes environmental enemies like Moss Plant of Guwama and those medusa heads from Stage 4 or regular enemies like Icarasia). 
+* **Lufs:** -16 to -18
 
-* **Note from pseudo:** So  I think I already mentioned it above, but my idea with some enemies have higher luf than Hestmor and some having lower, is obviously to differentiate between the power dynamics of combat at play. This idea could ideally poetic or ideally stupid. Judging my quantitative aptitude, I personally lay on the later.  
+(Note: Lufs variations maybe used to indicate power dynamics between creatures.)
 
 ### Background SFX 
 
 (Note: Depending on scene and area, some areas might've a louder sound than the other.) 
 
-* **Format:** .wav 24 bit 44.1khz 
+* **Format:** .wav 24 bit 48 khz 
  
-* **Lufs:** -22 to -24 
-
-* **Note from pseudo:** This low range is to accomodate for the fact that some lufs from enemies might be lower than hestmor, whose generic in between sfx luf we have taken -18 for now. 
+* **Lufs:** -18 to -20 
+ 
 
 ### Weapon noises 
 
-Note: I am a little confused on this one. Considering the realistic end of the sfx we are going for, the sfx of guns being softer than other sfx sounds kind of weird, but apparently upon digging things up, usually gun sounds are softer than other sfx. But there are cases of games where the guns are like louder than any fucking thing. So I am going softer for now, since I am pretty sure that gun should go softer than other sfx otherwise the constant "do-do-do" of something like a machine gun would become annoying. 
+* **Format:** .24 bit 48 khz 
 
-Note 2: Gun audios will also depend on the area. For like example, the opening level takes place in a cave, hence echo and gun noises are loud. Meanwhile, stage 2 and 3 takes place in areas with constant running water, so echoes maybe softer or non existent, because of the amount of noise covering that area. 
+* **Lufs:** -16 to -18
 
-* **Format:** .24 bit 44.1 khz 
-
-* **Lufs:** -22 to -24 (Davide if you are reading this, from your experience, would the format of guns and backgrounds having almost the same lufs export  be an issue. Like what kind of disruptions it may cause. Let me know.) 
+(Note: Based on Davide's feedback, the sfx of a gun should at least be equivalent to the volume of the walking sfx.)  
 
 ### Dying noises 
 
-Note: This game is fucking metal. So, the screams upon dying should be the most painful thing in the world. But also brief, because the player will killing a lot of them. Hearing like a 6 second dying noise every time you kill an enemy can get annoying. 1-2 seconds of a loud scream is a good spot but could vary depending on size of the creature.   
+* **Format:** .24 bit 48 khz
 
-* **Format:** .wav 24bit 32 khz 
+* **Lufs:** -16 to -18
 
-* **Luf:** General deaths : -25 to -28 (let me know if this is too low), Glory kill deaths: -23 to -25
+(Note: Based on Davide's feedback, the death noise should be leveled up in volume to general sfx. It is basically part of it.)
 
 ### Soundtrack 
 
