@@ -246,3 +246,37 @@ Note: Growl mechanics have no effects on Environmental enemies as of yet. At lea
 - [ ] Euyor Second and Final Death animation. 
 
 ## Euyor Boss Fight diagrams
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/08311e19-204b-4e91-a1eb-8efe8d745849)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4eadead6-0b02-42dc-8e2e-350ef26dbee7)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6b08944f-c90f-4374-a321-f0b2ad573403)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ff0439a3-d1e7-421e-91b2-6d7de5435e77)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4148f815-677f-4532-9966-29c14d5fab7b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5cfff73c-52d5-471f-8205-eb84396f25d9)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a1e3a1c7-18ed-4e33-a11f-0d6a03878111)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8bb627d7-785f-4fe6-a2d6-d1bf7ac062cc)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b4adebae-44e8-4955-bf9b-c7231aaddcb5)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8ed9a95a-7c82-4ba1-8ea5-45581391f20f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a244f468-8ecf-47da-ad2a-ac3df824d7a8)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8450351f-c670-45f1-8497-52fb134ebc4c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2cf50189-7fbb-4ad0-82ce-b67251f04d94)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4e55d213-19d9-4c0b-983c-22633d1ae0be)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/860f984d-a8ca-4ab5-9405-2fe8e1c8bf59)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/889c438f-e398-425c-babb-595bd5e8b215)
+
+
+
