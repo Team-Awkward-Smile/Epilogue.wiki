@@ -180,3 +180,69 @@ Note: Growl mechanics have no effects on Environmental enemies as of yet. At lea
 - [x] When the ball is out and towards Hestmor or bouncing around, they will not attempt a second attack, until that projectile ball is destroyed. 
 
 - [x] They could be killed two ways, either by Hestmor shooting at them directly, as their entire body can be hurt, or throwing the projectile back at them with a well timed melee. 
+
+
+# Stage 1 Boss - Euyor 
+
+- [ ] **Cutscene Of Entry:** 
+- [ ] Euyor suddenly bursts out of the background when the player is going back. 
+- [ ] Euyor grabbing Hestmor and picking it. 
+- [ ] Hestmor bites Euyor and he throws her on the side. 
+- [ ] Rocks fall as platforms. 
+- [ ] Hestmor gets up.
+- [ ] Euyor Roars and boss fight begins. 
+
+- [ ] **Phase 1:** 
+- [ ] **Attack 1:**
+- [ ] Euyor stomps his feet left and right if player is at medium distance or 
+     - [ ] if Euyor is angry after Hestmor getting hit
+- [ ] Euyor stomps his feet left and right until it gets hit or gets a hit. 
+- [ ] If the player gets hit by the stomping attack, then they leave themselves vulnerable to attack 2. 
+- [ ] **Attack 2:**
+- [ ] If the player is too close, then Euyor will hit or smash his club down. 
+     - [ ] This attack if followed by a stomping attack does twice the damage. 
+- [ ] If the player is standing on the top of the rock, then Euyor will hit his clu  
+- [ ] **Attack 3:**
+- [ ] When player distance is far from Euyor or if it gets 10% of its health drained (at intervals, basically it will only do a throw the first time its health drops below 90%, then when it first time drops below 80% and so on....) Euyor will throw his club as a boomerang. 
+- [ ] Swing 1 (Check diagram for pattern)
+- [ ] Swing 2 (Check diagram for pattern)
+
+- [ ] **Euyor Damage:**
+- [ ] Getting hit in the shin. 
+- [ ] Getting hit in the head. 
+
+- [ ] **Spawn an Icarasia in one of two cases:**
+- [ ] Euyor gets a hit on Hestmor. 
+- [ ] Euyor loses 25% of its health. 
+
+- [ ] **Euyor Phase 1 Death Animation**
+
+- [ ] **Euyor Phase 2 Revival Animation**
+
+- [ ] **Phase 2:**
+- [ ] **Attack 1: Yo-yo attack**
+- [ ] If the player is at medium distance.
+- [ ] Works as same as Terra Bischem, as Euyor Yo-yos its head towards Hestmor. 
+- [ ] Damage point is either shooting the head or melee it at right time. 
+- [ ] **Attack 2: Stomping attack**
+- [ ] If player is too close. 
+- [ ] Works as same as Phase 1. 
+- [ ] **Attack 3: Swing attack**
+- [ ] Works on the same logic as Attack 3 of Phase 1, with the percentage chip. 
+- [ ] Swing pattern 1 and 2 are randomized:
+- [ ] Swing pattern 1
+- [ ] Swing pattern 2
+- [ ] Euyor swings and hit his head around.
+- [ ] Only weakpoint is shin. 
+- [ ] If player starts camping on the rock three projectile shots from Attack 4 are sent their way.
+- [ ] **Attack 4: Projectile Attack**
+- [ ] One projectile on intervals will pop out of Euyor's fungus and bounce around. 
+- [ ] If the player is camping at rock in case of any of attack 3, they get hit by 3 projectiles instead of 1. 
+
+- [ ] **Spawn a Vafa' Keleth if:**
+- [ ] After every hit Hestmor takes.
+- [ ] Euyor loses 25% of its health. 
+
+- [ ] Euyor Second and Final Death animation. 
+
+## Euyor Boss Fight diagrams
