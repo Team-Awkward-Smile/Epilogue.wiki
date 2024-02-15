@@ -9,8 +9,8 @@ Actions | Retro   (PC) | Modern   (PC) | Retro   (Controller) | Modern   (Contro
 -- | -- | -- | -- | -- | --
 Walk Forward (Right Side) | Right Arrow | D | D-pad Right | Analog Right | ✔️ 
 Walk Forward (Left Side) | Left Arrow | A | D-pad Left | Analog Left | ✔️
-Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | Select To Toggle Between Run And Walk | L1 + Move Left Analog stick right| 
-Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | Select To Toggle Between Run And Walk | L1 + Move Left Analog to Left | 
+Run Forward    (Right Side) | Shift + Right Arrow | Shift + D | Triangle | L1 + Move Left Analog stick right| 
+Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | Triangle | L1 + Move Left Analog to Left | 
 Jump | F | Space | X | X | ✔️
 Slide    (Note: If Direction Button are not pressed, then Hestmor will slide whatever direction his sprite is facing to) | Space | F | Circle | Circle | 
 Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up | ✔️
@@ -24,8 +24,8 @@ Actions | Retro   (PC) | Modern   (PC) | Retro      (Controller) | Modern   (Con
 Melee (Swipe Attack) | Left Ctrl | Mouse Click 1 | Square | R1 | ✔️
 Melee (Slow/Deep Glory Kill) | Left Ctrl (when near an enemy in glory   kill state) | Mouse Click 1 (when near an enemy in   glory kill state) | Square   (when near an enemy in glory kill   state) | L1   (when near an enemy in glory kill   state) | ✔️
 Melee (Fast Glory Kill) | X (Keyboard) (when near an enemy in glory   kill state) | Mouse Click 2 (when near an enemy in  glory kill state) | Circle   (when near an enemy in glory kill   state) | R1   (when near an enemy in glory kill   state) | ✔️
-Pick Up Gun / Drop Gun | X (Keyboard) | Mouse Click 2 | Triangle | Triangle | ✔️
-Growling | X (Keyboard) | Mouse Click 2 | Triangle | Triangle | ✔️
+Pick Up Gun / Drop Gun | X (Keyboard) | Mouse Click 2 | L1+R1 | Triangle | ✔️
+Growling | X (Keyboard) | Mouse Click 2 | L1+R1 | Triangle | 
 Shoot Gun | Left Ctrl | Mouse Click 1 | Square | R1 | ✔️
 Aim Upwards | W | Mouse Aiming Up | L1 | Right Analog Up | ✔️
 Aim Downwards | S | Mouse Aiming Down | R1 | Right Analog Down | ✔️
