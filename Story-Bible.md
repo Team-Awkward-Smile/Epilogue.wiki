@@ -2372,6 +2372,8 @@ https://youtu.be/31V_tvJFAJE?si=ZIPM8XJBUmMebtBZ
 
 #### Temela Umami Chibara (or short for TUC)
 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b3cea287-c87e-4606-ab1f-c91b708f0cbe)
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1db25463-8acf-4783-ac04-909dabc42f02)
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9ad914db-46b7-4c39-bc76-623897154bd6)
@@ -2697,5 +2699,177 @@ I am just going to tell the lore reason for this, these plants have homo sapiens
 
 * **Thought Processes:** It's only concern is with photosynthesis. It must do photosynthesis at all times. That is why, it trying to kill any living thing that passes over the soil under which its roots lie, are less out of necessity for survival, and more of predatory nature to collect molecules for photosynthesis. 
 
+
+### Boss(es) of Stage 3
+
+#### Jonan, The Hirkashukh that flows the water 
+
+(Note: Two concepts of Jonan is needed. One with blue eyes + blue slugs, and another with red eyes + red slug. The blue eye + blue slug version is its "Normal Form" and the red eyes + red slug version is its possessed form.)  
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fcd93f1f-a675-4b6e-ab6f-63bd8e636e38)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/344fabce-ba6c-4ed0-b059-4505da45cc9c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2a23efe5-62c8-4a1d-9283-0592123b22ed)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/76b40ad5-c17c-4167-ac80-c42fb1d8e364)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9587fda1-7771-4b41-ae41-74c0d897bc3e)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8dcd2b17-5829-4e69-b1f7-f3eee6b0b504)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/daccfe18-ac39-48e5-8ae7-5c9d10e631a4)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/32fd0d33-54a8-48c6-8630-64470001aaf1)
+
+* **Name:** Jonan, The Hirkashukh Who Flew The Water (also known as, Terr Parrat Mamitom (Big fat slugs) in the book of terra used by Priest Of New Testament; Mirkiri (my one beloved) by Jovam; Telephatmic by Teon Of Origanga; Yerra Mashukh Waley (My enemy who talks to whales) by Jumangura)   
+
+* **Biological Name:** 133-7J Geomalacus maculosus, Iso- Gigantura (Mela 14), 567960-Erra Milena Pier Classification 56 (debated 57) Pongo, Semi-66-Artemia     
+
+* **Possibly Mutated From:** Kerry spotted slug, Orangutan, Brine Shrimp    
+
+* **Gender:** Male	
+
+* **Age:** 110 years, 23 days  
+
+* **DOB:** July 16, 2041
+
+* **Height:** 35 ft 2 inches (1071.88 cm)
+
+* **Weight:** 15,000 kilograms (16.53467 tons) 
+
+* **Creature Type:** Giant Boss, Not Moving an Stationary one 
+
+* **Enemy Type:** Boss Of Stage 3, Co-Parternring with Jovam
+
+* **Voice Type:** Large Roar, Giant Crying
+
+* **Stats (as stated in excel sheet) -** [TO BE DETERMINED]
+
+* **HP (Phase 1):** [TO BE DETERMINED] 	
+
+* **HP (Phase 2):** [TO BE DETERMINED]
+
+* **Stun (Phase 1):** [TO BE DETERMINED] 	
+
+* **Stun (Phase 2):** [TO BE DETERMINED]
+
+* **Speed (Phase 1):** [TO BE DETERMINED]
+
+* **Speed (Phase 2):** [TO BE DETERMINED]
+
+* **Dmg (Phase 1):** [TO BE DETERMINED]
+
+* **Dmg (Phase 2):** [TO BE DETERMINED]
+
+* **After Effects (Phase 1):**  [TO BE DETERMINED]
+
+* **After Effects (Phase 2):**  [TO BE DETERMINED]
+
+* **Projectile Attack (Phase 1):** NONE
+
+* **Projectile Attack (Phase 2):** Red Tears
+
+* **Melee Attack (Phase 1):** Stomping Fist
+
+* **Melee Attack (Phase 2):** Stomping Fist, Swiping Fist
+
+* **Weakness:** [TBD]
+
+* **Resistance:** [TBD]
+
+* **Descriptions:** The 110 year old lover of Jovam, he is a large creature who almost covers the entire screen. If Zagara and his forms are not taken into account, he is the third largest monster in the game after Jumangura and Foki-Umia. In Phase One, he is not under the mind control of Zagara, so his eyes and the slugs over his body are of blue color, but when Jovam dies, he is taken over by the parasite that controlled Jovam in the first phase, and his eyes and slugs turn red.  
+
+
+##### Appearance
+
+###### Size:
+
+* Jonan is 35 ft tall, and hence covers most of the screen. His shape is like that of an orangutan or more accurately, the monkey titan. He even has a similar sitting position as the monkey titan. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3581c3e9-ea72-4cd4-afc4-da9f780a8bb7)
+
+
+* Unlike monkey titan though. He is fat, and not one of abs and shape. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6ec9cddf-0361-44ad-8f31-1008d4068cc5)
+
+
+
+###### Face
+
+* The face, including eyes and mouth, of Jonan resembles strictly like that of a Telescopefish. And yes, this is a real f*cking sea creature. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/783ca965-7edf-4614-a050-40e4e04d0f81)
+
+
+
+###### Body
+
+* All over his body there are slug like hair popping out of it. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3c965184-5e90-4b0c-899a-df85881c50a8)
+
+
+* They have two colors. In Phase 1 they are of blue color. And in phase 2, they are of red color (as seen in the image above). 
+
+* Now here's the fun part. Technically, they are not his hair. You see...in case you were wondering how a 4ft 5 inch Jovam and 35 ft Jonan reproduced with each other....well, you have your answer on what she puts between her legs. It's that. It's the slug all over his body. They are not hair. :)
+
+
+
+* Jonan's man boobs are bigger than Jovam's women boobs.
+
+###### Hands and Legs
+
+* He has the orangutan hands, but with the slugs instead of hair. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/501df307-2709-4f66-b551-d0c3c791f5c2)
+
+* His legs are big and fat. You are free to choose your type. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3d4fb3a3-05cc-41f2-a1e4-45001c2106d3)
+
+* While we never see his feet, just for curiosity and lore sake, his feet are a mixture of an orangutan leg and a frog hand. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7024cde8-a654-426c-8551-38d000ac2394)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ec7adbae-72d6-4ae3-bcaa-47bb793a9c5c)
+
+
+###### Behind 
+
+* Again, we never see his behind, but his back is covered in slugs. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/20b3ca89-91e4-4a84-8375-993764db8ffc)
+
+* If shaved, his skin is completely blue. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7baf06ae-8950-461a-8807-d5fbd45c0215)
+
+
+##### Lore 
+
+[TBA]
+
+
+##### Biological Implications 
+
+* **Breathing:** Jonan is capable of breathing both underwater and outside the water despite possessing no gills. His breathing works similar to a whale, with him possessing lungs and his slug-d**ks all over his body secreting the water out of it, like a whale's hole does. However, he is incapable of going to underwater, and just like whale, he has to surface to get air from time to time if he is swimming in water. Though unlike whale, he is capable of producing oxygen on land as well, and while water is necessary for his oxygen supply, it is akin to a human or a camel, as he can store it for long and can traverse far in the land. This is part of the reason why Jumangura and his army dubbed him the "enemy who talks to whales", as while he does not share even a single ounce of DNA with whales, his breathing processing in water is starkly similar.  
+
+* **Feeding:** Jonan is strictly carnivores, and eats meat of anything and everything. In his hunger, he have eaten even his own children and army men.
+
+* **Hydration:**  Water
+
+* **Digestion:** Jonan has two forms of secretion, one for liquid (from his slug pee-pee) and one for poop (similar to an orangutan or any primal mammal, his butt). Though a thing of note, is that Jonan's pees are longer than any human or mammal, as one peeing session can last till 10 minutes, and it always ends with a yellow pee turning transparent.  
+
+* **Reproduction:** Jonan as a creature is a fascinating anomaly. He is capable of reproducing with 10,000 different species of mammals, sea creatures, insects, and even plants. While not all yield kids, especially most reproduction with plants (until any specific DNA observed from a Homo Sapien descendant) does not yield any fruit. It's slug-d**ks are tractable, and can change shape or size depending on the need of the creature. Before meeting Jovam, he is said to have once had sex with 78 creatures at once. The fascinating slug-d**ks of the creatures that Jonan belongs to (Uyaru), have been called a turnip-penis by many scientist. As Jonan's slug-d**ks are out, inside his body, there are plenty of "endo-testicles" that are regularly provided blood from his blood vessels. However, unlike a human testicle, they have only have one ball, but it is big enough to be size of a human palm, and secrets more "stuff" to atleast ten-to-twenty slug-d**ks per ball, that cases of testicular cancers have been the most common death cases in Uyarus. Their reproduction with female Uyarus (who possess v-gina tubes over their bodies instead of slug-d**cks) can last upto 78 minutes per session, as it is the most violent, dangerous, and even life threatening sexual activity they can take part in and it always results in a pregnancy.      
+
+* **Toxic Waste Disposal:** Poop is dropped from behind, and the creatures of Jonan are usually smart enough to make pit for it, and cover it later. Same thing with peeing, as they Uyaru capable of telling when an impure pee is about to come from their body, 
+
+* **Thought Processes:** Jonan, and the creatures he belong to (Uyaru), may seem simpletons from outside, but are in fact, one of the smartest creatures in the Epilogue universe, as they are capable of forming their own politics, literature, and scientific analysis onto things. They are also capable of giving into similar superstitions like humans do (like ghosts, bad lucks, and demons) and also capable of debating against such superstitions. They, alongside Jonan, have also been observed forming their army, including war strategies. Jonan, however, do seem to have a lover's sickness towards Jovam, as he is mostly positive to all her commands, and though perceptive in many cases, he failed to see the change in behavior she had when her mind was taken over by parasite, and simply equated her change in religion from Aqua to Rumaki Karana, as a simple change in religion, not knowing that bond to Aqua in Jovam's world is considered a bond of life, and that every species of Jovam's creatures, are given a branding between their breasts, that is molecularly designed to hurt them if Aqua's name is not spoken once in a span of 24 hours. He is a very supportive husband, if rather a little dumb for the wiser reputation of his species.  
+
+
+
+ 
 
 
