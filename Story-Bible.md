@@ -2869,6 +2869,234 @@ I am just going to tell the lore reason for this, these plants have homo sapiens
 * **Thought Processes:** Jonan, and the creatures he belong to (Uyaru), may seem simpletons from outside, but are in fact, one of the smartest creatures in the Epilogue universe, as they are capable of forming their own politics, literature, and scientific analysis onto things. They are also capable of giving into similar superstitions like humans do (like ghosts, bad lucks, and demons) and also capable of debating against such superstitions. They, alongside Jonan, have also been observed forming their army, including war strategies. Jonan, however, do seem to have a lover's sickness towards Jovam, as he is mostly positive to all her commands, and though perceptive in many cases, he failed to see the change in behavior she had when her mind was taken over by parasite, and simply equated her change in religion from Aqua to Rumaki Karana, as a simple change in religion, not knowing that bond to Aqua in Jovam's world is considered a bond of life, and that if some of Jovam's species (Irfakah) wants to leave the religion, they must cut the skin of their palm off, so that they could no longer create the ice weapons. 
 
 
+ #### Jovam, Of The Ice And Flowers 
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5d7f794c-8abc-4c22-ad9f-7ef6b4185f27)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/74daa6f5-a242-43f7-87e8-666c4ca37958)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a25bc697-03cf-4dff-b9a0-df2bc03c3b73)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/70e0f6c8-842b-4330-9cbb-7f1ab4965014)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ab9e5317-32a6-4542-9467-85521e890c13)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c2bb64d7-e87c-4838-a256-953ed1b45007)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0fc178d4-6f40-4622-a4f0-81e461a605b7)
+
+
+* **Name:** Jovam, Of Ice And Flower (also known as Itera mai Jonan utuya (Jonan's wife of a different species) by New Priest Testament, Kieyuru Mineea (birth name into the cult of Aqua), Yurwashiq Teyuru (Sacrificer of her own children) by Jumangura) 
+
+* **Biological Name:** Semi- Tyto alba, 14-9 (Group classification debated to 13-7), 22-O Polyommatinae (Content and Phylogeny still in need of revision), 55-6 Exocoetus volitans, Tripta Homo Spaien 
+  
+
+* **Possibly Mutated From:** Butteflies, Barn Owls, Flying Fish, Human Being   
+
+* **Gender:** Female	
+
+* **Age:** 90 years  
+
+* **DOB:** August 8, 2060
+
+* **Height:** 4 ft 7 inches (139.9 cm)
+
+* **Weight:**  38 kilograms (83.7 pounds)
+
+* **Creature Type:** Small Boss, Fluttering And Speedy Type
+
+* **Enemy Type:** Boss Of Stage 3, Co-Parternring with Jonan
+
+* **Voice Type:** Vengeful cute little female type
+
+* **Stats (as stated in excel sheet) -** [TO BE DETERMINED]
+
+* **HP (Phase 1):** [TO BE DETERMINED] 	
+
+* **HP (Phase 2):** [TO BE DETERMINED]
+
+* **Stun (Phase 1):** [TO BE DETERMINED] 	
+
+* **Stun (Phase 2):** [TO BE DETERMINED]
+
+* **Speed (Phase 1):** [TO BE DETERMINED]
+
+* **Speed (Phase 2):** [TO BE DETERMINED]
+
+* **Dmg (Phase 1):** [TO BE DETERMINED]
+
+* **Dmg (Phase 2):** [TO BE DETERMINED]
+
+* **After Effects (Phase 1):**  [TO BE DETERMINED]
+
+* **After Effects (Phase 2):**  [TO BE DETERMINED]
+
+* **Projectile Attack (Phase 1):** Throwing Spears
+
+* **Projectile Attack (Phase 2):** Honing Spear
+
+* **Melee Attack (Phase 1):** NONE
+
+* **Melee Attack (Phase 2):** Swipe Of The Spear
+
+* **Weakness:** Fire Gun (Flamethrower)
+
+* **Resistance:** Water Gun 
+
+* **Descriptions:** The small but dangerous lover of Jonan, she is the smallest non-environmental enemy in the entire game and also the smallest boss. She also has thick thighs. Her species'(Irfakah) ability to bend water and make spears out of them is still something that baffles the remaining few scientist of the earth, and the group is highly intelligent and quick enough to avoid any testing captures. The group works on a complete religion-to-religion verbatem, and every decision in the group should first spiritually be taken permission from their goddess Aqua.
+
+##### Appearance 
+
+###### Size
+
+* Jovam is small in size, but has a slender shape and body. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2dc02662-aaf4-4da9-9d2b-67952facc775)
+
+* Her breast size is 28 - G. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/158dd796-b0e0-46d0-b2e3-a4516fff3533)
+
+
+###### Dress
+
+* With Bluish Nets, the dress almost resembles this one. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/984dc506-de96-44b5-b811-4d5be5035e63)
+
+* From torso to legs, she is very similar to the image above, the only difference being, she is bluish in color. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4e28fa5a-800e-4cd5-9fbf-1daa1c6aaf8f)
+
+
+* The bluish net/dress has a glitter shine to them. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ef8c052b-719d-43fa-aaea-d66947bb0c3b)
+
+
+* The dress DOES NOT hide her thighs though. :v 
+
+###### Face
+
+(Note: **Her EYES ARE RED IN PHASE 1, because she is overtaken by the parasite. In phase 2, when she lets go of the parasite, her eyes turn back blue. THIS DETAIL IS NOT TO BE MISSED.)
+
+* Her face resembles very closely to that of a barn owl but it has human features to it as well. I don't know how to put what is in my mind, but imagine a human face shaped like a barn owl if that explains anything? 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/10af8e65-0537-47b6-b020-a9987409ab7f)
+
+Yeah, try making that sexy and beautiful. :v 
+
+* Her hair is straight up tied like Audrey Hepburn. Though dark bluish in color to match her form.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/32daf143-1285-41c2-9b0c-5d6e741620ae)
+
+INCLUDING THE DIAMOND ON HER HEAD. Jovam too would shiny sea pearls embeded on her head like Audrey Hepburn has at the above image. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1471e302-42ee-4464-9043-ab0fe692ba9c)
+
+* Though her face is shaped like an owl, and mostly resembles that of a human in other features like lips, nose, ears, and eyebrows (copy Audrey Hepburn's eyebrows please), her eyes are like that of a butterfly. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/027f4045-787a-4886-a9e3-f793891f3c83)
  
+
+###### Mouth 
+
+* When she SCREAMS, her mouth literally opens like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a3da109d-f3b6-44fd-b162-95de55765376)
+
+
+###### Arms and legs 
+
+* Thigs are thick. 
+
+* Arms slender. 
+
+* Both resembling a human woman. 
+
+* Fingers have no nails though. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2e2697f9-55b1-4d5d-89d0-274a55ccc0d2)
+
+* Additional thing. While it may not be seen in sprite, lore wise, she has gills like scars on both her palms, through which cold air exhales from her. These are what she use to not only bend water to a particular shape, but also make spears. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b7babf30-9c09-4b84-b4e5-a3920118439b)
+
+So at points, there would be an animation of cold white exhumes coming from her palms. 
+
+
+###### wings 
+
+* So the wings mostly resembles that of a blue butterfly. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1a4cdd28-d262-4022-8e40-4a6369a03ab9)
+
+But they also have an element in either shape or semi transparency where they may resemble a little like flying fish as well. (Optional) 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9936ad05-6d8f-4eed-9143-c962b17ce797)
+
+* The edges of her wings are embedded with the same pearls that lies on her head. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/659ef2bb-0dec-48d6-89a6-f5ddb620e2be)
+
+
+###### Spear 
+
+* She makes Ice Spears out of water and the cold exhumes from her hand. 
+
+* There are two ice spears. One that she makes in phase one, that looks more jaggedy and quickly made. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c7cd7ccc-f01a-478c-9b1e-5b15ac47253a)
+
+* Another one is the one she makes from her tears upon Jonan's death. And it has a more well defined shape. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8dd6e3ff-1582-4298-9f71-48afe30e714a)
+
+
+###### Lore 
+
+[TBA]
+
+
+##### Enemy Behavior 
+* In Phase 1: 
+
+* She will for half of the boss fight would comfortably sit at Jonan's head. And throw ice spears from there. 
+
+* Occasionally, she will leave his head and flutter or even teleport on either side of the screen to throw quick ice spears at the player. The fluttering/teleportation part is where she could be damaged by the player in Phase 1, in case they wish to avoid a phase 2 fight with her, and wishing to fight Jonan in Phase 2. 
+
+* In phase 2: 
+* In phase 2, after Jonan dies, she goes down on her knees over her body and starts crying. Cutscene plays. Her tears flow out, and she coughs out the parasite. The parasite wiggles near the round and dies. Then as her boss theme plays, she makes a well defined spear of her own tears. 
+* In terms of melee, she will teleport and get really close to Hestmor at occasions, and attempt to stab her. The only way to avoid her would be either to slide away or shoot/melee her at the moment. Though, melee is not advised, since she is damn faster. 
+* In terms of projectile, she will throw her spear at Hestmor, but before it could break by hitting the wall, she will inhale through her mouth, and the resulting air with pull the spear in her direction, and bring Hestmor a little closer to her with all the inhaling force she makes. 
+* If Hestmor is stabbed by it, the above inhalation animation still plays.
+* When she is down to her last 25% of health, she will block all paths for other enemies to come in, resulting in Hestmor being weaponless. She will then straight up go one-to-one with Hestmor, swinging her spear violently at her, and the player will have to time their melee right in order to not be hit. 
+* When parried during a spear attack, she staggers a little backwards, as the spear points to the air. 
+* When she hits 0 HP, she does not surrender like other bosses and instead she fights as a sequence of quick time events will play. As she would again try to hit Hestmor with spear while blinking all red in kamikaze mode (open to glory kill), and through qtes, Hestmor will push her through her melee, and then getting closer to her will kick her in the stomach, and then grabbing her own spear from her hand, Hestmor will stab Jovam with her own spears and raise her in the air as a sign of victory, as Jovam's blood would trickle down from her spear and onto Hestmor's face. Then she will throw Jovam to the ground like trash, and move on. 
+
+##### Biological Implications 
+
+* **Breathing:** Jovam breaths normally through her nose, but exhales differ. Due to the structure of her endo skeleton, and the cold blood that runs in her veins, she produces a lot of cold air, including Dry Ice (Solid C02). So, while the normal and warmer C02 exhales from her nose, the more condenser and solid form of CO2 escapes from the gills from her palm gills in form of dry ice vapors.   
+
+* **Feeding:** The species of Jovam (Irfakah) are strictly vegetarian, and are skilled farmers in growing water based plants. 
+
+* **Hydration:**  Water
+
+* **Digestion:** Stomach acid, stored separately in warm skin chamber (that is far away from the lower part of the lungs where the cooler Co2 is formed), are secreted whenever digestion is to take place.   
+
+* **Reproduction:** The Irfakah on the female end are extreme believers of Aqua, and all life is devoted to her. The Irfakahs are encouraged to bear female children, and to reproduce with creatures of other species. The reason being that male Irfakah are only able to provide stunted children, due to their mutation being incomplete because of 99% of the time their sperms are hollow. So, just like Uyaru they have evolved to mate with atleast a 1,000 species, and what they are able to excrete from them, to make the sperm to completion and connect ovaries with them. This is partially the reason that traits of other creatures often appear in a new borns shape. By origin definition, Irfakahs are butterfly-human hybrid, but you would often see traits of other species, like in case of Jovam, a head that is shaped like an owl (while her mother's hand resembled that of a seal) or wings (optionally) having traits of a flying fish. The female Irfakahs have evolved to a point, that they don't even need the initial burst of hollow sperms from a male irfakah. That is why, if a male Irfakah is born, usually the followers of Aqua abandon them or straight up kill them as a sacrifice to aqua. And to satisfy their high sex drive and seek for reproduction, they are often encouraged to seduce other creatures, which also includes humans (with whom they have the highest probabilities of birthing an almost pure origin-based Irfakah), and so they have been observed seducing sailors a lot. Engaging with them in sexul activities before killing them. Though while vicious and sexually uncontrollable in nature, they have been observed to show romantic feels towards the creatures they ultimately mate with. And some have even started entire kingdoms or life with creatures they eventually decided to not kill after mating. While a male-male Irfakah sexual activity have not been observed as of yet by Human scientist, female-female sexual activities have been observed. Both romantic and needy kind. Romantic kind in that female Irfakahs have been seen forming relationships and even engage in sexual activities that seemingly does not stem from their high sex drive, and also the needy kind. As many sub sections of followers of Aqua, usually on the warrior end of the side, are encouraged to sleep with each other at night, to keep the bodies warm and to avoid dying from hypothermia. Pure sexual urges towards other females have also been observed, including a female Irfakah only orgy of 15 that was observed back in 2134 at the Irfakah hideout at amazon jungles in Brazil. Female Irfakahs that are sick from hypothermia, or are recovering from broken bone tunnels, are also seen engaging in female to female sexual activies to avoid said hypothermia, as a fracture of bone tunnels after being fixed by keeping their arms straight and typing it with any form of rope whether it be the guts of other creatures and threads form from the same fabric they use for their dresses can still take upto three days to hear with often chances of opening cracks letting the dry vapors out in case of adult females. While children females often have malleable bones that are soft enough to heal under one hour, upon maturation, these bones become strudy and less likely to heal. That is why, adult Irfakahs are engaged sexual activities during this period and longer one at that (some lasting even 40 hours; though never with a single partner as they go on a rotary basis). Though soups are usually also very effective during said cases, especially the soup made from red spices, but because not every place has said red spices, the sexual activities with female irfakah upon injury to bone tunnels continue in a lot of places.    
+
+* **Toxic Waste Disposal:** While the Irfakah secrets liquid and solid wastes very similar to humans , they also have to secrete their dry ice or otherwise they could become victims to hypothermia. For this to happen, their lungs have two different chambers. The trachea bone has four pathways instead of one, two for the upper chamber and two for the lower chamber. The upper chamber is where the oxygen processed naturally and C02 is exhumed naturally. As this division of wind pipe is connected to their nose. While, the lower chamber of their lungs are attached to an entirely different form of bone (or bone tunnel) for exhalation of the carbon di oxide. The bone tunnels are a long bone that run from their lungs to the palm of their hands, and are the thickest bone in their body, as the inner part of the bone tunnel provides insulation to the cold air from escaping onto the blood stream. 
+The bone tunnels opens at the gills of their hands, by which time the dry ice has already been reduced to cold vapors.
+
+* **Thought Processes:** Jovam's species, Irfakahs are highly intelligent creatures, capable of forming complex economy system, literature of their own, and even fabrics and clothes for themselves. They are advance enough to feel shame upon complete nakedness, and often when first engaging with more vicious creatures of the wild for reproduction, they enchant and seduce their mind with their phermon so they will mate slowly and gently with them. Doctors and nurses have also been observed in this species, as they are shown very capably healing an injured one of their kind. Though progress towards intelligence is highly stunted by their strictly religious believes that have resulted in mass genocide. Though, improvements have been seen with some rebelling against the religion of Aqua, though they are to cut their hands when that happens. Due to their phermons, they are also able to communicate long distances, and are able to be notified of another's thoughts and/or lack of faith in Aqua. 
+
+
+
+ 
+
+
+
 
 
