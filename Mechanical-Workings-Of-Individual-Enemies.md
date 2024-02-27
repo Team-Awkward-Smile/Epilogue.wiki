@@ -105,8 +105,6 @@
 
   - [ ] Slow Glory Kill
 
-- [ ] When Hestmor fails to kill them in the glory kill animation, they will get up, run towards Hestmor, and try to bite her head off. 
-
 - [ ] Growl Mechanics In Relation To Vafa' Keleth (timing subjective to change in relation to the testing):
   - [ ] The Growl at full health or 3 HP or higher, the lower growl, Vafa' Keleth stops its attack for 0.6 seconds.
   - [ ] The Growl at 2 HP, the medium growl, Vafa' Keleth walks backward while huffing in anger. Said walking backward may last for 1 second. 
@@ -139,7 +137,7 @@
 
 - [ ] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
         
-      - [ ] Attempt to shoot a large gust of fire at Hestmor on all 8 directions, that is double or triple the fire intensity of its current projectile attack. 
+  - [ ] Attempt to shoot a large gust of fire at Hestmor on all 8 directions, that is double or triple the fire intensity of its current projectile attack. 
        
       
 
