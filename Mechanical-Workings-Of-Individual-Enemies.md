@@ -83,9 +83,9 @@
 
 ### Vafa' Keleth 
 
-- [ ] When Vafa' Keleth doesn't notice Hestmor, they just roam around left and right in search of her. 
+- [x] When Vafa' Keleth doesn't notice Hestmor, they just roam around left and right in search of her. 
 
-- [ ] When they notice Hestmor, whether on higher or lower plane, they will first attempt a flame attack. Depending on the either, the flame could go straight from their mouth, or go down like a fountain. 
+- [x] When they notice Hestmor, whether on higher or lower plane, they will first attempt a flame attack. Depending on the either, the flame could go straight from their mouth, or go down like a fountain. 
 
 - [ ] When they are damaged, they will attempt to run and get close to Hestmor. 
 
