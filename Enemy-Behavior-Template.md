@@ -48,3 +48,5 @@ After taking damage, the Icarasia will be pushed back a little bit while blinkin
 
 ### Desperation
 After recovering, the Icarasia will charge at Hestmor like the fly enemy from Rayman (1995)
+
+> Since the other sections (Execution, Player Taking Damage, Dying, etc.) were not included, the regular logic will be used when necessary
