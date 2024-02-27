@@ -1,4 +1,4 @@
-## Name (optionally, Phase Number or things like that)
+## Name [required]
 ### Idle [required]
 Behaviors in this category will be used while the enemy is present in the world but hasn't detected Hestmor yet. The condition used to "detect" can be unique to each enemy (distance from Hestmor, triggered events, etc.).
 
