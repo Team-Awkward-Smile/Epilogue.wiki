@@ -88,17 +88,17 @@
 
 - [x] When they notice Hestmor, whether on higher or lower plane, they will first attempt a flame attack. Depending on the either, the flame could go straight from their mouth, or go down like a fountain. 
 
-- [ ] When they are damaged, they will attempt to run and get close to Hestmor. 
+- [x] When they are damaged, they will attempt to run and get close to Hestmor. 
 
 - [ ] If Hestmor shoots at them while they are running, sometimes they may slide. 
 
-- [ ] When they are in close proximity, and I mean very close proximity, that is when they will attempt their melee, i.e., a punch to Hestmor's jaw. 
+- [x] When they are in close proximity, and I mean very close proximity, that is when they will attempt their melee, i.e., a punch to Hestmor's jaw. 
 
-- [ ] Their getting hurt damage is actually opposite to Icarasia. For since they are of more muscular variety: 
+- [x] Their getting hurt damage is actually opposite to Icarasia. For since they are of more muscular variety: 
 
-  - [ ] When shot they will slide back a little. 
+  - [x] When shot they will slide back a little. 
 
-  - [ ] When melee they won't budge an inch, though the i-frame will still blink and damage will still be done. 
+  - [x] When melee they won't budge an inch, though the i-frame will still blink and damage will still be done. 
 
 - [ ] The two glory kill animation. 
  
