@@ -26,6 +26,9 @@ If required, this section can be used for behaviors triggered when the player di
 ### Execution [optional]
 If a specific behavior is meant to be triggered when the enemy is executed, it can be defined in this section. If this section is omitted, executing the enemy will trigger the default logic (spawning the specific gun and equipping it to Hestmor, setting the ammo count depending on the Execution type, playing the death animation, etc.)
 
+### When Shot (optional)
+When a gun is fired, the first enemy in it's path (if any) will be notified of the incoming projectile. If a specific behavior should be triggered when the player shoots an enemy, but before the enemy is actually hit, they should be defined here. If this section is omitted, the default behavior will be used, and nothing will happen while the projectile travels towards the NPC.
+
 ### Specific Behaviors [optional]
 If the enemy has a behavior triggered by something else not listed here, this section can bu used to define them. For example, the Yo-yo Terra Bischem cackles if it manages to hit Hestmor, but since there's no "After Damaging Player" section, that behavior can be defined here (or in the Combat section, if you prefer). If this section is omitted, only the previous triggers will be used to control the behaviors.
 
