@@ -3093,6 +3093,92 @@ The bone tunnels opens at the gills of their hands, by which time the dry ice ha
 * **Thought Processes:** Jovam's species, Irfakahs are highly intelligent creatures, capable of forming complex economy system, literature of their own, and even fabrics and clothes for themselves. They are advance enough to feel shame upon complete nakedness, and often when first engaging with more vicious creatures of the wild for reproduction, they enchant and seduce their mind with their phermon so they will mate slowly and gently with them. Doctors and nurses have also been observed in this species, as they are shown very capably healing an injured one of their kind. Though progress towards intelligence is highly stunted by their strictly religious believes that have resulted in mass genocide. Though, improvements have been seen with some rebelling against the religion of Aqua, though they are to cut their hands when that happens. Due to their phermons, they are also able to communicate long distances, and are able to be notified of another's thoughts and/or lack of faith in Aqua. 
 
 
+### Enemies Appearing In Stage 4
+#### Korgo-ahan 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a0f8ffa3-ff20-4f20-a569-d47cb3614b03)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a2085ca3-449e-4964-8e69-26ea5b08fe33)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b1a1c058-169e-4171-ae44-9be4c11be772)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/02f3cbf4-cf73-4661-9534-bc7de734f03a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/06830ace-005e-49bd-ae94-d012ef365c6e)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3a37d69d-2cd2-450e-b34e-348e8ec49dd7)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4ed18018-f3ff-4ad0-99d9-7073c86d9cc1)
+
+* **Name: **
+
+* **Biological Name:** 	
+
+* **Possibly Mutated From:** Pacific salmon, Humans,  
+
+* **Lifespan:** 
+
+* **Height:** 
+
+* **Weight:** 
+
+* **Creature Type:** 
+
+* **Enemy Type:** 
+
+* **Voice Type:** 
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** 	
+
+* **Stun:** 	
+
+* **Speed:**
+
+* **Dmg (Normal):** 
+
+* **Status (After Effects):** 
+
+* **Weakness:** 
+
+* **Resistance:** 
+
+* **Descriptions:**
+
+#### Appearance
+
+##### Size:
+
+##### Skin:
+
+##### Face:
+ 
+##### Torso:
+
+##### Behind:
+
+##### Legs:
+ 
+#### Enemy Behavior
+
+#### Lore and Stuff
+
+#### Biological Implications	
+
+* **Breathing:**
+
+* **Feeding:**
+
+* **Hydration:** 
+
+* **Digestion:** 
+
+* **Reproduction:** 
+
+* **Toxic Waste Disposal:** 
+
+* **Thought Processes:** 
 
  
 
