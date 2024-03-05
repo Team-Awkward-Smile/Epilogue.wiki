@@ -26,8 +26,7 @@ The base class shared by all Actors of the game (i.e. Hestmor and NPCs).
 Base class shared by all NPCs.
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| Vulnerability Threshold | `float` | The HP value this NPC needs to be reduced to before becoming Vulnerable. For example, a value of 2 means that an NPC needs to be reduced to 2 HP or less to become Vulnerable. If the NPC takes enough damage to be reduced directly to 0 HP, it will die instead |
-| Vulnerability Timer | `float` | The amount of time (in seconds) this NPC will stay Vulnerable. When the time is over, the NPC will recover and be able to act again |
+| Vulnerability Duration | `float` | The amount of time (in seconds) this NPC will stay Vulnerable. When the time is over, the NPC will recover and be able to act again |
 
 ## Icarasia
 | Property | Type | Description |
@@ -35,3 +34,9 @@ Base class shared by all NPCs.
 | Preferred Attack | `enum` | The preferred way this Icarasia will attack Hestmor. THIS VALUE CAN BE EDITED AUTOMATICALLY DURING THE GAME. Setting this value manually will alter how this Icarasia will act one Hestmor is detected |
 | Detection Distance | `float` | The distance used to check whether Hestmor was detected or not. While Hestmor is farther than this distance, the Icarasia will remain Idle. One Hestmor gets close enough to be detected, the Icarasia will start acting and Hestmor cannot become undetected again |
 | Near Terra Bichem | `bool` | If this property is `true`, this Icarasia will fly in small circles without getting too far away from it's original position. If `false`, it will wander around horizontally. This is meant to simulate the behavior of an Icarasia searching for Terra Bischem (`false`), or staying near it after one is found (`true`). Please note that there's no AI involved in the search, so if an Icarasia is placed next to a Terra Bichem while this property is `false`, the Icarasia will act as if no Terra Bischem is nearby |
+
+## Vafa'Keleth
+| Property | Type | Description |
+| -------- | ---- | ----------- |
+| Slide When Shot | `bool` | Determines if this Vafa'Keleth will attempt to slide when shot by the player. If `true`, the property below will be checked before attempting a slide. If `false`, a slide will never be attempted. |
+| Slide Percentage Chance | `float` | If `Slide When Shot` is `true`, this property will determine how likely a slide will be performed when this Vafa'Keleth is shot. This value can range from 0 (0% chance) to 1 (100% chance). Default value = 0.3 (30% chance) |
