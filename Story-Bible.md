@@ -3158,15 +3158,56 @@ So they are huge in their weight, and have some similar side effects like stretc
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bf5830cc-0ce9-4b37-abb7-52b6606c88a1)
 
+* Their default pose is also, like the bone skeleton in the middle: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a266a6f9-a191-4029-a706-bd197dac2ca7)
+
 
 
 ##### Skin:
 
+* Their skin is almost zombie like and rotten in a way. As pieces of flesh dangle from their skin. 
+
+In fact, just try to replicate this skin texture if possible. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/359c8d4a-e342-4f65-b6e9-35cd15de4711)
+
+But also add falling skin like this: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1edc6d70-11bb-4fca-8530-b4ea7137c9e7)
+
+
 ##### Face:
+
+* Think of a mixture of this.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ba8dfa7a-c65e-433b-a3bb-cf9ab4c229b4)
+
+And this...
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e9a2b275-d8f8-4fb9-8eb1-7b4457a8f913)
+
  
 ##### Torso:
 
+* So, the torso inside, is of the same skin texture, and is kind of stretched out. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7a92e199-927d-4d66-89d8-a7242df9b8be)
+
+* The meat armor they wear is also shaped to encompass their belly, and may/may not have maggots all over them because of how rotten they are. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c9421429-f445-444d-b185-8ee2f0c8e757)
+
+
 ##### Behind:
+
+* While not seen in game, their behind is basically bent and their spine is also kind of broken. While they have swelling due to heavy weight. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/28973f01-6472-42a3-8798-8a6424b041e9)
+
+* The meat armor on their behind is much more flat to prevent their spine from bending even more. 
+
+
 
 ##### Legs:
  
