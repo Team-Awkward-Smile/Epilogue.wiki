@@ -3110,45 +3110,55 @@ The bone tunnels opens at the gills of their hands, by which time the dry ice ha
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4ed18018-f3ff-4ad0-99d9-7073c86d9cc1)
 
-* **Name: **
+* **Name:** Korgo-ahan
 
-* **Biological Name:** 	
+* **Biological Name:** El-Sema 12 Crotalus, Ire-Itra 23-Semi Chloro Oncorhynchus, 15-A Tendon (Class A; but debated B) Homo Sapien  	
 
-* **Possibly Mutated From:** Pacific salmon, Humans,  
+* **Possibly Mutated From:** Pacific salmon, Humans, Rattle Snake  
 
-* **Lifespan:** 
+* **Lifespan:** 160-180 years
 
-* **Height:** 
+* **Height:** 7 ft 11 inch
 
-* **Weight:** 
+* **Weight:** 408 kilograms (900 lbs) 
 
-* **Creature Type:** 
+* **Creature Type:** Spread Attack Type, Scythe Swinger 
 
-* **Enemy Type:** 
+* **Enemy Type:** Regular
 
-* **Voice Type:** 
+* **Voice Type:** A mixture of a rattle snake hissing and running water
 
 * **Stats (as stated in excel sheet) -**
 
-* **HP:** 	
+* **HP:** TBA	
 
-* **Stun:** 	
+* **Stun:** TBA	
 
-* **Speed:**
+* **Speed:** TBA
 
-* **Dmg (Normal):** 
+* **Dmg (Normal):** TBA 
 
-* **Status (After Effects):** 
+* **Status (After Effects):** Poison
 
-* **Weakness:** 
+* **Weakness:** Bomb Gun
 
-* **Resistance:** 
+* **Resistance:** Machine Gun
 
-* **Descriptions:**
+* **Descriptions:** A fat but armored foe, who wears ORGANIC ARMOR whose color resembles that of rotten flesh, but also kind of like rusted metal. They are usually ranged happy enemies, since they are bulkier by weight, and they throw spread attack, which can be used to turn into spread gun. In spread attack, they will throw their spread attack by opening their mouth and hissing like a rattle snack, which would result in five spread shots from their mouth. They are also capable of turning their head 180 degrees, so if the player gets behind them, instead of turning their whole body around, they will just twist their head 180 degree and continue their attack. They move at a slow pace, have a giant beard, and when they twist their neck 180 degree, they eyes buldge out. They were the OUTER BATTALION of Jumangura (he had two battalions, one an inner batallion of creatures consisting of giants like him and swifter-faster enemies (which we will see later) and outer enemies like Korgo-ahans). They also carry a scythe with them, which is made of complete flesh (because no weapon in this game should look normal) and their swinging of this weapon is pretty slow, and they always struggle to swing them because of their own weight. 
 
 #### Appearance
 
 ##### Size:
+
+* In size, they are massive and huge and overweight to a point. That is because they were artificially fatened for Jumangura's military, as a shield of sorts. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8e754b69-2c35-4032-af00-ff489f6f632d)
+
+So they are huge in their weight, and have some similar side effects like stretch marks and swollen breast that Sumo Wrestlers have. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bf5830cc-0ce9-4b37-abb7-52b6606c88a1)
+
+
 
 ##### Skin:
 
