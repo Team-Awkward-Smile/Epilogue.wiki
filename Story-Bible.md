@@ -3264,7 +3264,117 @@ However unlike humans, where the snapping of the femur bones is due to heavy wei
 
 * **Thought Processes:** While not as intelligent as Irfakahs, Rutgoits, or the priest, they are still very observant of their surroundings and are capable of learning tricks and judge a situation. They are also of planning varieties, and as stated in the reproduction section, are capable of making norms and ideas and giving orders and follow orders. However, their still animalistic instincts towards food and sex have made their domestication much easier by the Rutgoits and Irfakahs. And at this point in the story, they are kind of near extinction because of all the domestication, military use, and basic hunting. A normal, not fattened version of Korgo-ahans are now basically believed to be extinct, since the last one was observed all the way back in 2046.   
 
+#### Vicious Ribiscus 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bc5eaefc-2073-4cbb-a0c3-fa30519867d7)
  
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f6d1ff62-9737-43d9-a321-30ea31ebc1d6)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3225fd72-d3fd-4c26-846c-024265f662a0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5f6faf98-877b-473e-9815-ef7745e4a623)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c7c72a8d-b57e-4d80-9916-3edfd998bf91)
+
+* **Name:** Vicious Ribiscus
+
+* **Biological Name:** 55-Petra Euphorbia lactea, 70-Nina Hydnora africana, forta-fah Iso-9 Polychaete	
+
+* **Possibly Mutated From:** Polychaete, Hydnora Africana, Crested Euphorbia  
+
+* **Lifespan:** 20 years 
+
+* **Height:** 46 cm (18 inches) long, 30 cm (11 inch) wide
+
+* **Weight:** 20 kilograms (48 lbs)
+
+* **Creature Type:** Bear Trap 
+
+* **Enemy Type:** Environmental 
+
+* **Voice Type:** Jaw Snap
+
+* **Stats (as stated in excel sheet):**
+
+* **HP:** TBA	
+
+* **Stun:** TBA	
+
+* **Speed:** TBA
+
+* **Dmg (Normal):** TBA 
+
+* **Status (After Effects):** Stun at place 
+
+* **Weakness:** Water Gun 
+
+* **Resistance:** Mud Gun
+
+* **Descriptions:** A organic worm like bear trap, with plant like structure and jaws that act as the said bear trap. 
+
+#### Appearance
+
+##### Size:
+
+* They are small but in terms of their body to mouth ratio, their jaws and mouth takes the majority of their body. 
+
+So it's a similar ratio as venus fly trap. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/82338397-d965-4950-89b3-43a91893c1df)
+
+##### Skin:
+
+* Their skin is like Crusted Euphorbia, so kind of wavey pattern. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3e512be5-d158-4ded-b0b3-6374db4f9220)
+
+
+##### Face:
+
+* The face and jaw is very similar like Polychaeta. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8ac71b5c-60e7-434a-91a7-015e86190ea4)
+
+BUT WIDER.   
+
+##### Torso:
+
+* They lie on the ground like a normal bear trap, with their skin bag being visible. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/80289480-b730-4aa1-ad74-e5cb49229958)
+
+* Whenever they catch, their mouth jump upwards to bite, stretching their skin above them. 
+
+So think of a tent as the rest of the body, and the pole as the mouth. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2c5b9bfb-df49-446d-be82-b6abd29944a7)
+
+
+#### Enemy Behavior
+
+* When Hestmor walks over them, the mouth jumps out to bite her. That's it. 
+
+#### Lore and Stuff
+
+[TBA]
+
+#### Biological Implications	
+
+* **Breathing:** They have smalls roots down the ground, which don't go deep, but do their job of getting water. They also able to create flesh and blood and extract oxygen from there. 
+
+* **Feeding:** They drink water from roots, but again, kills both smaller and eats flesh from larger enemies. 
+
+* **Hydration:** Water, Blood
+
+* **Digestion:** They spit chewed out flesh (from which they have extracted all the blood) near them, and sometimes the rotting of said flesh is used by them for advantage to lure in smaller flies and animals to digest.  
+
+* **Reproduction:** They are asexual beings, despite having heavy flesh based skin. Their seeds are unique for the fact alone, that a single line of smaller fleshy organic heart can be seen dangling from them, and beating. Scientist find this plant the most unique of them all, especially the seeds. As the rest of the plants usually produce flesh after the initial grounding of seeds through nutrition and EMA-genetic burst that happens after a period of maturation, where the inherent mutation from nuclear waste finally takes it affect. But these, seem to be naturally a flesh-plant hybrid. Leading to some random speculations, that perhaps they are not a resultant of the war, and could possibly have existed before it, but were genuinely either endangered or near extinct, and only manage to spread widely after the mutation of war gave them new life. Of course, their pre-war species would have looked some different, as the current version is still a mutated form, but it is of note, on the speculative diagrams of their original forms made, many believe, that their feeding property are natural to them, and were in utilization even before war and even before war, they too took oxygen for living instead of carbon di oxide. 
+
+* **Toxic Waste Disposal:** Spitting out chewed out flesh, creation of carbon di oxide, creation of seeds from oxygen gathered
+
+* **Thought Processes:** They are very one-minded creature, whose only natural reaction seems to be eating anything that steps on them. No other processes have been noticed. 
+
+
 
 
 
