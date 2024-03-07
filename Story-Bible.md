@@ -3210,26 +3210,59 @@ And this...
 
 
 ##### Legs:
+
+* Their legs, again, are all bent because of the weight they have. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a266a6f9-a191-4029-a706-bd197dac2ca7)
+
+* Their feet have a single toe. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a363d544-2cad-45db-99a6-42926c1bbbb0)
+
+* While not seen (but can still be helpful), their femur bones are actually broken in three-parts to accomadate for their weight. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/611c77a1-9b38-492c-ba15-f96fc87ee61f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/75e0947f-c43b-4038-a316-232bf1758d82)
+
+However unlike humans, where the snapping of the femur bones is due to heavy weight, here the femur bones were surgically made into three perfect slices by the operationists of Jumangura (also just a side lore here: while they would not admit it, the operational tactics and surgeon tricks that the old priest and new priest of zagara used were derived from Jumangura's army. Jumangura's species, Hir-fakhan-guwar-ti-amorei-oositwa-walekh-timam-chunibah-ito-tita-rekhmashmallaw-farkhwataqi (or alternatively Rutgoits) were one of the first of the new species after the nuclear war to adapt to surgical enhancements to their soldiers). 
  
 #### Enemy Behavior
 
+* They are very less likely to come near Hestmor. And usually only attacks Hestmor with melee when Hestmor herself is nearby. 
+
+* They spit spread bullets from their mouth, and do a gagging motion before throwing that. 
+
+* Whenever they swing their scythe, they have trouble pulling its weight and almost falls down sideways in trying to swing it. 
+
+* If they are in Kamikaze mode, they will roll towards Hestmor. Like, they will roll their entire body towards Hestmor, and the crush of it can kill her. 
+
+* The working of them also works on a chain AI observation. Basically if there are two enemies in the room, and you kill first one by shooting it in the stomach, then the second one would lay down everytime you try to shoot it at the stomach. So you would either have to shoot at head or legs. This might or might not work. So, we can abandon this if possible. But it is not a complete learning process. Basically information given to enemies of one room, won't carry over to enemy of another room. It is basically on the fact, if there are two Korgo-ahans in 100 unit distance from each other, then one can observe how the player kills the first one, and try to avoid the same mistakes. Base word: Try. I do have a flowchart in mind on how that works. But yeah, out of all the things, this idea might get the axe easily if it does work out in the first few rounds of testing, since...it already sounds like a nightmare, even if I think it is pullable since I do have the behaviors in mind. ;o
+
+* When killed in slow glory kill, hestmor will make a slash on their guts, making said guts fall out, and then ripping upwards would take out their entire head for weapon. 
+
+* When killed in fast glory kill, Hestmor will just round-house kick the head out of the skull (upwards) and then will quickly catch the head. 
+
+
 #### Lore and Stuff
+
+[TBA]
 
 #### Biological Implications	
 
-* **Breathing:**
+* **Breathing:** They breathe normal oxygen, and are capable of breathing both in water and land. Despite having DNA for fishes like Pacific Salmon and reptiles like Rattle Snake, they still are mostly humans and count as mammals.
 
-* **Feeding:**
+* **Feeding:** Their diet is strictly carnivores, and the surgically military enhanced Korgo-ahans require fives times more food than normal Korgo-ahan. 
 
-* **Hydration:** 
+* **Hydration:** Water.
 
-* **Digestion:** 
+* **Digestion:** Their digestion system is scarily close to humans, with their stomach also producing HCL and the shape of the stomach being 95% similar in structure to humans, with the only distinguishing factor being the addition connection of the stomach to poison patch (which takes the impure blood in them and store them as poison) and a wind pipe. This is partly responsible for the production of poison and the air that allows them to throw the poison at their enemies. 
 
-* **Reproduction:** 
+* **Reproduction:** Pee-pee goes into V-v and babies come out. Homosexual relations have also been observed in the creatures btw, though mostly of male-male variety, and female-female variety are rarely observed, but do exist. It is also noted, that just like Irfakahs, Korgo ahan soldiers are encouraged to sleep with each other for both morality and warmth reasons. Especially if they are deported to colder climates, they are more observant of orgies and individual sleeping, and one common observation among these rituals, is that they would always smear themselves with blood before participating in orgies. However, the scientist have been unable to find any core societal or another valued reasons for it, but theories obviously exist. The major one and most widely accepted being that it is to increase friction during penetration, and the warm blood on their body also increases warmth. 
 
-* **Toxic Waste Disposal:** 
+* **Toxic Waste Disposal:** Poop. Just Poop. Though the ones fattened up for the armies, are usually seen vomiting their food instead of pooping them. And the ones that do poop, are often in risk of severe heart attack. 
 
-* **Thought Processes:** 
+* **Thought Processes:** While not as intelligent as Irfakahs, Rutgoits, or the priest, they are still very observant of their surroundings and are capable of learning tricks and judge a situation. They are also of planning varieties, and as stated in the reproduction section, are capable of making norms and ideas and giving orders and follow orders. However, their still animalistic instincts towards food and sex have made their domestication much easier by the Rutgoits and Irfakahs. And at this point in the story, they are kind of near extinction because of all the domestication, military use, and basic hunting. A normal, not fattened version of Korgo-ahans are now basically believed to be extinct, since the last one was observed all the way back in 2046.   
 
  
 
