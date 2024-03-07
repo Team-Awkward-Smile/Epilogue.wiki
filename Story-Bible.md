@@ -3146,9 +3146,9 @@ The bone tunnels opens at the gills of their hands, by which time the dry ice ha
 
 * **Descriptions:** A fat but armored foe, who wears ORGANIC ARMOR whose color resembles that of rotten flesh, but also kind of like rusted metal. They are usually ranged happy enemies, since they are bulkier by weight, and they throw spread attack, which can be used to turn into spread gun. In spread attack, they will throw their spread attack by opening their mouth and hissing like a rattle snack, which would result in five spread shots from their mouth. They are also capable of turning their head 180 degrees, so if the player gets behind them, instead of turning their whole body around, they will just twist their head 180 degree and continue their attack. They move at a slow pace, have a giant beard, and when they twist their neck 180 degree, they eyes buldge out. They were the OUTER BATTALION of Jumangura (he had two battalions, one an inner batallion of creatures consisting of giants like him and swifter-faster enemies (which we will see later) and outer enemies like Korgo-ahans). They also carry a scythe with them, which is made of complete flesh (because no weapon in this game should look normal) and their swinging of this weapon is pretty slow, and they always struggle to swing them because of their own weight. 
 
-#### Appearance
+##### Appearance
 
-##### Size:
+###### Size:
 
 * In size, they are massive and huge and overweight to a point. That is because they were artificially fatened for Jumangura's military, as a shield of sorts. 
 
@@ -3164,7 +3164,7 @@ So they are huge in their weight, and have some similar side effects like stretc
 
 
 
-##### Skin:
+###### Skin:
 
 * Their skin is almost zombie like and rotten in a way. As pieces of flesh dangle from their skin. 
 
@@ -3177,7 +3177,7 @@ But also add falling skin like this:
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1edc6d70-11bb-4fca-8530-b4ea7137c9e7)
 
 
-##### Face:
+###### Face:
 
 * Think of a mixture of this.
 
@@ -3188,7 +3188,7 @@ And this...
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e9a2b275-d8f8-4fb9-8eb1-7b4457a8f913)
 
  
-##### Torso:
+###### Torso:
 
 * So, the torso inside, is of the same skin texture, and is kind of stretched out. 
 
@@ -3199,7 +3199,7 @@ And this...
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c9421429-f445-444d-b185-8ee2f0c8e757)
 
 
-##### Behind:
+###### Behind:
 
 * While not seen in game, their behind is basically bent and their spine is also kind of broken. While they have swelling due to heavy weight. 
 
@@ -3209,7 +3209,7 @@ And this...
 
 
 
-##### Legs:
+###### Legs:
 
 * Their legs, again, are all bent because of the weight they have. 
 
@@ -3227,7 +3227,7 @@ And this...
 
 However unlike humans, where the snapping of the femur bones is due to heavy weight, here the femur bones were surgically made into three perfect slices by the operationists of Jumangura (also just a side lore here: while they would not admit it, the operational tactics and surgeon tricks that the old priest and new priest of zagara used were derived from Jumangura's army. Jumangura's species, Hir-fakhan-guwar-ti-amorei-oositwa-walekh-timam-chunibah-ito-tita-rekhmashmallaw-farkhwataqi (or alternatively Rutgoits) were one of the first of the new species after the nuclear war to adapt to surgical enhancements to their soldiers). 
  
-#### Enemy Behavior
+##### Enemy Behavior
 
 * They are very less likely to come near Hestmor. And usually only attacks Hestmor with melee when Hestmor herself is nearby. 
 
@@ -3244,11 +3244,11 @@ However unlike humans, where the snapping of the femur bones is due to heavy wei
 * When killed in fast glory kill, Hestmor will just round-house kick the head out of the skull (upwards) and then will quickly catch the head. 
 
 
-#### Lore and Stuff
+##### Lore and Stuff
 
 [TBA]
 
-#### Biological Implications	
+##### Biological Implications	
 
 * **Breathing:** They breathe normal oxygen, and are capable of breathing both in water and land. Despite having DNA for fishes like Pacific Salmon and reptiles like Rattle Snake, they still are mostly humans and count as mammals.
 
