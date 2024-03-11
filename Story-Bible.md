@@ -3375,6 +3375,272 @@ So think of a tent as the rest of the body, and the pole as the mouth.
 * **Thought Processes:** They are very one-minded creature, whose only natural reaction seems to be eating anything that steps on them. No other processes have been noticed. 
 
 
+### Boss Of Stage 4 
+#### Kokisho, The Gravekeeper
+
+Phase 1: 
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9b34284a-cce3-4d1a-bb69-d6f683d9f33c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/44bdee3f-5144-4ede-bcf0-1d4fb7e40e8a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e9d03185-0441-4c94-a9ae-c30d5cfbb575)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/dff8beb6-a3dd-46b8-a6ff-6806accfacd7)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b3cc22b6-378c-4b6c-b719-8cc45fb8da6a)
+
+
+
+Phase 2: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/82c0caec-54ce-4377-9376-a167ccc74f20)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/46bb7e60-91e9-48d0-8ed6-5990cfe106c5)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a56362e1-119e-4899-90bb-f6b6a47d7ee5)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c3e850d2-b1b4-4483-a784-cb249b713a98)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5293b534-0283-459b-a680-ff5097075642)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1ee79010-4043-4bd3-b306-b498373b0889)
+
+* **Name: ** Kokisho, The Gravekeeper (Or Tamura ni jikon [the one who awaits outside] by Old Priest, Tamira ni jikon [the one who gatekeeps outside] by New Priest, Halla-Firkhaph [the one with the monster inside his belly] by Zagara)
+
+* **Biological Name:** Tepya-Tepta Homo-Sapien (Variety 8), Gulo gulo Pseudo-98 (Type B), Panama Desmodontinae   
+
+* **Gender: **	Male
+
+* **Age:** 35 Years, 306 Days 
+
+* **DOB:** October 7th, 2116
+
+* **Height (Phase One):** 5 ft 10 inches (177 cm) 
+
+* **Weight (Phase One):** 56 kilogram (123.459 pounds)
+
+* **Height (Phase Two):** 18 ft 2 inches (553 cm) 
+
+* **Height (Phase Two):** 320 kilograms (705 pounds)
+
+* **Creature Type:** Goblin Type, Grave Keeper, Crawling Bat 
+
+* **Enemy Type:** Boss Of Stage 4
+
+* **Voice Type:** Goblin almost feminine voice (Phase One), I don't know how to describe it but remember the noise cacodemon makes in DOOM kind of like that (Phase Two)
+
+* **Stats (as stated in excel sheet) -** 
+
+* **HP:** [TBA]	
+
+* **Stun:** [TBA]	
+
+* **Speed:** [TBA]
+
+* **Dmg (Normal):** [TBA] 
+
+* **Status (After Effects):** None 
+
+* **Weakness:** Spear Gun
+
+* **Resistance:** Mud Gun
+
+* **Descriptions:** Jumangura's most trusted time bomb, he is a gravekeeper of the army left on the outskirts of the island, and protects the watch tower that was hastily made in honor of Jumangura's conquer of the outer skirts of the island, but little does he know that Jumangura and his best soldiers that ventured inside are already fodder to the Priest's schemes. He carries a shovel with him on the first phase, and in second phase he transforms into a giant beast and chases Hestmor in a parallax scrolling chase. 
+
+#### Appearance
+
+##### Phase 1
+
+###### Size:
+
+* He is almost a feet smaller than Hestmor but at the height of 5 ft 10, he would be of respectable height for a human male. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c2401d6e-a1b0-45c8-bdca-2e140a3f8e05)
+
+* However, in phase 1, he is thin and pale. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/630f2462-2e67-478d-8f3b-c40b1b535e7b)
+
+* His head also is a little bigger than his body may suggest. Think of the head to body ratio of Sonic the hedgehog. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/72ef9b6d-dc59-48c9-a4f9-4f2171741763)
+
+
+
+###### Skin:
+
+* In phase 1, he is mostly covered in bat like hair. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/542dbe0e-e0d6-41ba-bb91-18a04064d817)
+
+More accurately, vampire bat. 
+
+
+###### Face:
+
+* His face mostly resembles a mutilated goblin. 
+
+So imagine this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/219b843a-43fd-4eff-ad7b-2170fd19c8fd)
+
+with a mixture of this: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/eb465498-b906-429a-bbf3-f99ec33e2cd7)
+
+
+ 
+###### Torso:
+
+* His torso is basically like a thin vampire covered in bat hair. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7b09a0ee-cee0-416d-a804-0981321f62bd)
+
+* But again, he is pretty thin. So maybe this is more accurate. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/285c3674-22be-4724-a9a0-b228f1bb43b7)
+
+
+
+###### Behind:
+
+* His spine on his back protrudes out like a stegosaurus. 
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/553893e8-606a-4c46-94c7-e5bb39b7281b)
+
+
+
+and they are colored red, to signal his color upon transformation.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d4530448-9313-4a90-afa3-db0d06d3c14c)
+
+
+###### Legs:
+
+* Both his hands and legs looks like a mixture of human arts and vampire bat hands. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b1c088e6-54f5-4ac4-9408-81a5452486cf)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/749b8de3-55c7-405b-9188-c6e95802c40e)
+
+###### Shovel 
+
+He carries with himself a shovel, whose shafts are made out of two femur bones tied together with blood arteries. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fc138310-c953-402f-9824-05eeac426a06)
+
+And the blade looks like a normal shovel blade, but a little rusted.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9d85034f-6d0d-4852-8955-070f221bda0b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/94d3721f-aec2-4798-8917-ba344d7de7e1)
+
+##### Phase 2
+
+###### Size 
+
+At almost 18 ft, Kokisho is almost 4 times his regular size, resulting in swollen muscles, and loss of outer skin. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ff321e29-a9e6-494e-bf2b-3e4520876094)
+
+
+###### Face
+
+Kokisho faces a loss of eyes due to his skin swelling, however, his rest of the body remains the shape of a bat, and his inner organs are NOT exposed. So don't just make a licker clone and call it a day. :v 
+
+So we are talking about something like this: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/47c46e01-3919-413c-9b6e-9e20d6fa2949)
+
+But mixed with this: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a02c3ea3-a3b0-470c-9a21-349557106a44)
+
+
+###### Torso 
+
+His torso is now completely exposed for all its muscles, we can see large veins beating on his skin. 
+
+So imagine this: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d128c355-a19f-4ab7-8fab-05321f391c8a)
+
+
+But something like this is beating outside the body, instead of inside: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/12d094b3-5791-475a-82d7-0cb2662e9743)
+
+   
+###### Legs and Hands: 
+
+Mixture of this: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/05a5e768-19d6-41d4-a51a-508f8e482934)
+
+
+And this: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d7968b92-1047-4b0e-a4ec-f4a26c18529a)
+
+
+ 
+#### Enemy Behavior
+Phase 1: 
+* He hits the clock hand of the tower, which will make the clock hand rotate, making it a distant range attack of sorts. 
+* He uses his shovel for melee, but only swings it in two directions, left and right. 
+* When he is first seen, he is burying the body of the old priests at top of the tower. 
+
+
+Transformation:
+
+I am thinking of mixture of this transformation scene: 
+
+https://youtu.be/_tb0HZrobUE?si=4SkTBJeKm8QBQEqd
+
+and this: 
+
+https://youtu.be/3PR2xt7AX-8?si=NHdRnGOY2wXrWcmw
+
+and this: 
+
+https://youtu.be/_C9JbK7slrk?si=UYMRX3M1mpV0PbN5
+
+
+Phase Two: 
+
+* His sticks to the wall like this: 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/017764f9-39f5-4471-9ec6-23affbba104d)
+
+and just chases to eat you. He doesn't have any projectile in this phase, just a long chase. 
+
+* He can eat you, and cut you in half. 
+
+* When defeated, he falls to the ground, creating a hole. 
+
+
+
+#### Lore and Stuff
+[TBA]
+
+#### Biological Implications	
+
+* **Breathing:** The respiratory system is similar to any mammal, including human and bat. 
+
+* **Feeding:** Omnivore, capable of eating both plants and animals. Prefers carnivores meal though.
+
+* **Hydration:** Water
+
+* **Digestion:** Similar to mammals. 
+ 
+* **Reproduction:** Similar to mammals.
+ 
+* **Toxic Waste Disposal:** Similar to mammals. 
+
+* **Thought Processes:** While having the DNA of both human and bats, unforunately doesn't make them smarter than them. If put to human IQ test, they barely register at an IQ of 45, but there survival skills are commendable, as they do possess an ability to improvise like squirrels or cats, however, not as smart as those creatures. They are incapable of multi-tasking, and always focus on one task at a time very religiously, and that is why most of Kokisho's species (Yharnamaitana) are enlisted as grave diggers, since their usual habit of collection food includes hiding them. They have shown capabilities of using tools, if a little awkwardly. They take words not for their meaning, but for their commands and rewards. In short, their intelligence is equivalent to a normal dog.  
 
 
 
