@@ -857,7 +857,7 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
 * **Top Weakness:** Flashlight Gun (Draft Name; Real Name To Be Determined)
 
-* **Top Resistance:** Water Gun (Draft Name; Real Name To Be Determined)
+* **Top Resistance:** Machine Gun (Draft Name; Real Name To Be Determined)
 
 * **Descriptions:** A fly-crow hybrid monster, inspired by the myths of Icarus and the bloodborne monster Undead Amalgam. It is a fast moving enemy, though it has less damage and can die easily. The gun that is extracted from the corpse is a pistol, whose top is the Proboscis of the fly and the muzzle is the cut mouth (more could be added to alter Hestmor's appearance, and the weapon page would be elaborated). It flies, but not too high. It flies on the lower end, and barely manages to get itself up from the ground because its body weight is too much for its short wings. Its has small wings of a crow, but are clipped in half. The edges of the wings feel like they were burned off.   
 
@@ -1387,7 +1387,7 @@ This spit is solidified into a ball, and resembles almost a diamond. For example
 
 * **Status (After Effects):** None. 
 
-* **Weakness:** Water Gun (Draft Name)
+* **Weakness:** Machine Gun (Draft Name)
 
 * **Resistance:** Spread Gun (Draft Name)
 
@@ -1470,7 +1470,7 @@ This is in an isolated condition, so they don't burn, but whenever they wish to 
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/77c48835-c9b4-42b5-a9cc-1394d388ea49)
 
-This is another reason why they are not resistant against the fire gun, which is extracted from their own body. While the fire gun is not their biggest weakness, water gun is, still The thing is, if you fire with the fire gun, it will increase the body temperature, which may have an effect of that inner protective wall of the endoskeleton veins bridge that prevents hydroquinones from entering the isolated Jerosenum veins melts, resulting in the Jerosenum mixing with the hydroquinones and hydrogen peroxide, killing them from inner burning.
+This is another reason why they are not resistant against the fire gun, which is extracted from their own body. While the fire gun is not their biggest weakness, water gun/Machine Gun is, still The thing is, if you fire with the fire gun, it will increase the body temperature, which may have an effect of that inner protective wall of the endoskeleton veins bridge that prevents hydroquinones from entering the isolated Jerosenum veins melts, resulting in the Jerosenum mixing with the hydroquinones and hydrogen peroxide, killing them from inner burning.
 
 However, to provide explanation for why the water gun extracted from an later enemy is the most lethal to them: the reason is that that water gun is extremely cold, and Vafa' Keleth has a really feeble freezing temperature, especially when it comes to their exoskeleton veins. So when a water gun is used, it freezes their exoskeleton veins and the liquid inside them, resulting in a sensation of what, many knows as, INNER DROWNING.      
 
@@ -1643,9 +1643,9 @@ And for a creature whose body temperature requirements are high, inner drowning 
 
 * **Melee Attack (Phase 2):** His Own Cut Head, Stomping Feet 
 
-* **Weakness:** Fire Gun (Draft Name)
+* **Weakness:** Fire Gun
 
-* **Resistance:** Fly Pistol (Draft Name)
+* **Resistance:** Dung Gun
 
 * **Descriptions:** A giant 10ft boss with a fleshy club weapon that it uses in its first phase. In its second phase, it uses its own cut head like a swinging mace all around the place. It is a rideable mount by the Priests Of Zagara, and so, when it appears, a small rideable seat can be seen on its back. It is sized like a troll/giant orc, but is mainly a mixture of Giant Whale, Silver Snake, and Lion Mane's Mushroom (A white kind of mushroom).
 
@@ -1926,9 +1926,9 @@ Though more seriously, its nail types maybe like ivory white, since nails are ou
 
 * **Status (After Effects):** Poison 
 
-* **Weakness:** Fire 
+* **Weakness:** Flamethrower 
 
-* **Resistance:** Water
+* **Resistance:** Machine Gun 
 
 * **Descriptions:** These high jumping human legged fishes can pop out of water with a really high jump (like those castlevania fishes), or roam on the ground. In the water, they are more formidable, because they are faster there, on land, they are slower and tankier (easier to kill). In water or more acurately sewer, you can see their bubbles before they themselves pop out, kind of like the splatterhouse monsters. And then they jump. They have two attacks -- a spear from their mouth that they send flying towards Hestmor (projectile) or taking out spears from their mouth and using them as melee towards hestmor (melee). In glory kill state, if they manage to grab hestmor, they are a ONE HIT KILLERS. If they grab Hestmor, and the player doesn't mash button faster to get out of their grab, then they will split their head open and chomp Hestmor's head off. They yield the spear-crossbow weapon.   
 
@@ -2122,9 +2122,9 @@ and fish gills near the chest area where the lungs should be.
 
 * **Status (After Effects):** If the player gets trapped by Tongue at 3 hearts or more, they lose a heart, same thing with 2 hearts; if the player is at 1 heart and gets carried up the screen cuts to black and we hear gulping noises and game over 
 
-* **Weakness:** [TBD]
+* **Weakness:** Spread Gun
 
-* **Resistance:** [TBD] 
+* **Resistance:** Armored Dung Gun
 
 ##### Appearance 
 
@@ -2286,9 +2286,9 @@ However, though it's just rumors among storytellers and overtly imaginative, but
 
 * **Melee Attack (Quarter 3):** Head and Chain 
 
-* **Weakness:** [TO BE DETERMINED]
+* **Weakness:** Spear Gun
 
-* **Resistance:** [TO BE DETERMINED]
+* **Resistance:** Dung Gun
 
 * **Descriptions:** An evolution of the stage 2 enemy Tadaki Ei' Tsko, which is like bloated to almost 20 feet. Chained and in pain, she lives near a river of blood, with tubes to extract blood from her, and chains to keep her at place. As the pain of constant birth and control of her birth takes over her mind, she is slowly being driven insane. 
 
@@ -2774,9 +2774,9 @@ I am just going to tell the lore reason for this, these plants have homo sapiens
 
 * **Melee Attack (Phase 2):** Stomping Fist, Swiping Fist
 
-* **Weakness:** [TBD]
+* **Weakness:** Spear Gun
 
-* **Resistance:** [TBD]
+* **Resistance:** Fire Gun
 
 * **Descriptions:** The 110 year old lover of Jovam, he is a large creature who almost covers the entire screen. If Zagara and his forms are not taken into account, he is the third largest monster in the game after Jumangura and Foki-Umia. In Phase One, he is not under the mind control of Zagara, so his eyes and the slugs over his body are of blue color, but when Jovam dies, he is taken over by the parasite that controlled Jovam in the first phase, and his eyes and slugs turn red.  
 
@@ -3443,9 +3443,9 @@ Phase 2:
 
 * **Status (After Effects):** None 
 
-* **Weakness:** Spear Gun
+* **Weakness:**  Spread Gun
 
-* **Resistance:** Mud Gun
+* **Resistance:** Spear Gun
 
 * **Descriptions:** Jumangura's most trusted time bomb, he is a gravekeeper of the army left on the outskirts of the island, and protects the watch tower that was hastily made in honor of Jumangura's conquer of the outer skirts of the island, but little does he know that Jumangura and his best soldiers that ventured inside are already fodder to the Priest's schemes. He carries a shovel with him on the first phase, and in second phase he transforms into a giant beast and chases Hestmor in a parallax scrolling chase. 
 
@@ -3641,6 +3641,160 @@ and just chases to eat you. He doesn't have any projectile in this phase, just a
 * **Toxic Waste Disposal:** Similar to mammals. 
 
 * **Thought Processes:** While having the DNA of both human and bats, unforunately doesn't make them smarter than them. If put to human IQ test, they barely register at an IQ of 45, but there survival skills are commendable, as they do possess an ability to improvise like squirrels or cats, however, not as smart as those creatures. They are incapable of multi-tasking, and always focus on one task at a time very religiously, and that is why most of Kokisho's species (Yharnamaitana) are enlisted as grave diggers, since their usual habit of collection food includes hiding them. They have shown capabilities of using tools, if a little awkwardly. They take words not for their meaning, but for their commands and rewards. In short, their intelligence is equivalent to a normal dog.  
+
+
+### Enemies Appearing In Stage 5
+
+#### Chi-Chairpo 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b208904a-b12e-48b2-a4ff-19093612a114)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e4690168-f268-431c-9a20-f7a5d2bf5ab2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f5dd799f-4d20-4cca-898a-73e1db1d0f2c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f7bc3ca7-e134-4481-984c-5526224e1274)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e9ac132f-cdd9-4c50-9822-b45eefc78638)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9bc7328c-2ee2-418c-941d-0154b4e8ee94)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/77d1c530-2bf9-4b87-b9c1-b2bbb4b0c55a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7abd2602-6947-4721-9501-c4459302d01e)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bb687834-f705-433b-a742-06e9b5878018)
+
+
+
+* **Name:** Chi-Chairpo 
+
+* **Biological Name:**  Septa-Iso 44,51 Species B Homo Sapien (Type A-2), Ira-22,90 Mitsukurina owstoni, 14-J Penta-Teuthida
+
+* **Possibly Mutated From:** Goblin Shark, Squid, Human Beings (Eyes only)	
+
+* **Lifespan:** 43-48 years
+
+* **Height:** 9 ft 4 inches (284.48 cm)
+
+* **Weight:** 120 kilograms (264.555 pounds)
+
+* **Creature Type:** Squid Type, Wall Crawler, Spit Thrower
+
+* **Enemy Type:** Sticky Thrower, Acidic Type, Regular Enemy  
+
+* **Voice Type:** I dunno how to describe it but imagine a malignant toilet flush if you will
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** TBA	
+
+* **Stun:** TBA	
+
+* **Speed:** TBA
+
+* **Dmg (Normal):** TBA 
+
+* **Projectile Attack:** Acidic Stun Spit 
+
+* **Melee Attack:** Tentacles
+
+* **Status (After Effects):** Stun At Place For A while 
+
+* **Weakness:** Spear Gun
+
+* **Resistance:** Flamethrower 
+
+* **Descriptions:** A sticky regular enemy that sticks to the wall with its four tentacles, and have a giant eye in the middle of its body, enclosed within its own teeth. An off-shoot of the same speicies that Foki-Umia evolved from, if a little primitive, they are capable of throwing spit from their mouth, but whenever that happens their eyes go red, and they are unable to attack projectile wise for a while until the eye goes back normal white color again. 
+
+#### Appearance
+
+##### Size:
+
+* With their tentacles levitating them downwards, they are quite big for their size even without it. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/57140b9d-7ee6-46e6-8df2-b7ae96858f0b)
+
+
+* Canonically, they are almost three feet taller than Hestmor. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4ecc4b4f-8336-418e-a259-1140101f96ea)
+
+
+
+##### Skin:
+
+* Their skin is bluish purple in color, and have sharp shark like canine teeth protruding out of the skin from every tentacle. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/38c425fe-3874-4286-8fa7-9a8b6a3eb2e7)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d994cb04-b49f-4542-8476-fb1acc792171)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/241935af-8912-4acc-9b77-5f8d722b6e7f)
+
+
+##### Face and Torso:
+
+* So, they have a giant eye smack dab in the middle of their entire body.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ffaf7257-20e3-4274-a03c-17121203017b)
+
+* The eye on the edges is surrounded by its mouth. So basically...THE EYE IS INSIDE THE MOUTH. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3a2cdb10-9aba-477c-b589-1fed48d1b048)
+ 
+* This eye is a CRUCIAL part of the enemy, as when it does a spit attack, it with close its mouth, and then spit it out of it. When the spit happens, it eyes become red, and that red only slowly fades away as a timer of its cool down. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c5f8012a-38c5-46c9-ae85-90fbf5c3f272)
+
+##### Tentacles: 
+
+* Its tentacles are long and squid like, but also thick. They help it stand and hang from the ceilings and walls like Doctor Octopus from Spiderman. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d65bced9-a491-41c3-b322-3b37cd1081ca)
+
+
+ 
+#### Enemy Behavior
+
+* Whenever they spot Hestmor nearby, their first line of attack is the spit attack. 
+
+* If Hestmor is not stuck in their acidic spit, then they will remain away from her. 
+
+* If Hestmor gets stuck on the acidic spit, they will come close to her. 
+
+* They dodge attacks. Yes. If Hestmor shoots at them Horizontally with a gun that is anything but a flamethrower or spread gun, they will jump upward or downwards. In order to defeat them, Hestmor will have to shoot at them diagonally or vertically. 
+
+* For melee, they will use their tentacles. 
+
+* When in Kamikaze mode, their entire eye will go red, and they will attempt to grab hestmor. 
+
+* If grabbed, they will lift Hestmor by their tentacles, and then do an acid spill on her over and over again, until she is dead. 
+
+
+#### Lore and Stuff
+
+TBA
+
+#### Biological Implications	
+
+* **Breathing:** They have pours between their eyes and mouth (basically behind their skin) that is intrinsically connected to the back of their eye, where the lung and stomach pouches lie. They have two tubes, and they are all arranged in one circular pattern (at the bottom are two reproductive tubes, that are attached to egg maker pouches). Which alternate between the air tubes and food tubes. When food is taken, the air tubes on one side is closed temporarily, so they only eat from one side of their body. All tubes usually remain inside the skin, and aren't visible from the outside until in usage. 
+
+* **Feeding:** Strictly Carnivores 
+
+* **Hydration:** Water
+
+* **Digestion:** Their stomach pouch behind their eye, is also attached to their air tubes. So the oxygen from the food is attracted, and the remaining food turns into the acid.  
+
+* **Reproduction:** It is somewhat believes by scientist that Tupois and these creatures might be connected to same parental species because of their similar reproductive activities. In the bottom of their eye, lies two tubes (yellow in case of female, and red in case of male), which are used to do the little in-and-out to form babies. Unlike Tupois, homosexual reproduction is not possible in this species, even if homosexual sexual activities have been observed. The tubes of the female runs towards their egg making pouch, where the ovaries and sperms are allowed to hatch into an egg, and when that egg has matured 5 weeks, it is popped out of the same tube, and cared for until maturation (which depending on some genetics of the eggs, could be either 7 months or over an year.)
+
+* **Toxic Waste Disposal:** The spit that collects in their stomach are thrown out of the same food pipe where they are taken in from. Whenever that happens, a layer of the creature's eyes is burst, resulting in red eye. However, they have quick regenerative eye layers, which means that tissues reconnect quickly, and so they are able to do it again after a short burst of wait. However, they cannot spit out all the acid produce from the food in one go, so they have to wait for a while before doing it again, or they put themselves at risk of dying or permanently going blind. Since the wind pipes and the stomach are so intrinsically linked, the most common case of death among Chi-chairpo is acid getting into their wind pipes and causing major choking hazards.  
+
+* **Thought Processes:** Their intelligence have been compared to a Yharnamaitana.  It is believed that they are slightly less intelligent than a crockaham; however, they have been shown to display social and emotion patterns, making scientist believe that their intelligence could be atleast on par with a Yharnamaitana, or maybe even slightly more intelligent than them. 
+
+
+
+
 
 
 
