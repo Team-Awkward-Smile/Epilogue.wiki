@@ -3801,6 +3801,12 @@ TBA
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8d7b6b81-b105-4dc0-9aa3-42426dac5d42)
 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3a8de8e0-1bbf-4278-9efa-e30b02ac899f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bdb3a02e-2020-42a6-9b3d-e46d8aa948dd)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/927ee105-c414-465e-b9d9-f5c11f776da4)
+
 
 
 * **Name:** Laqua Biramba 
@@ -3819,7 +3825,7 @@ TBA
 
 * **Enemy Type:** See-saw trap, Environmental 
 
-* **Voice Type:** Squishing of its both ends 
+* **Voice Type:** Human baby cries (but modified and altered to look demonic and other worldly), Squishing of its both ends 
 
 * **Stats (as stated in excel sheet) -**
 
@@ -3841,40 +3847,94 @@ TBA
 
 #### Appearance
 
-###### Size:
+###### Size
+
+So to understand the size, you need to understand the balance of the creature, and how it kind of works. 
+
+* So think of a round clay pot. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bc037572-eec2-4747-8831-956144bb1e0c)
+
+Imagine this clay pot and its real life wiggly physics as the physics of the head attached on the ground. 
+
+* And then imagine a wooden plank on top of that clay pot. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fd21185b-0fd3-4453-84df-f5bc5b7dbe3b)
+
+When the plank is pressured on one side, the clay pot also moves, that is the core way of how to See-saw mechanic works in terms of physics. Imagine the clay pot tilting itself on the right or left and tilting the wooden plank with it. 
 
 
-###### Skin:
+
+Now replace the head for the clay and the its infected branches for the plank, and you somewhat get how this creature works. The head, is actually basically the same size as the human head, and the branches coming out of its head like devil horns are the majority of its size. 
+
+So basically imagine just a human head covered in maggots, and this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d0371daf-c886-4ff5-a664-b9034492cabe)
 
 
-###### Face:
+
+###### Skin and Face
+
+* It's skin is greyish in color and looks like a beaten human face with maggots crawling all over it. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e9a48c8-1863-4473-8976-fdc41632b5fb)
+
+It's face is very similar (but covered in more maggots) like the photo used above. 
+
+* The tree branches are like blood vessels intertwined. One red and another blue. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a01b1df9-768e-4a1a-8a5a-5488301fa1c1)
+
+And they are as thickly intertwined as a Banyan tree branch. 
+
+* From the tree branches, hangs its thorns. The thorns that looked like a mixture of the sturdiness of a sword fish nose but the color and shape of a sundrew tentacles. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fa648fdb-4a22-4c77-9563-c0f9ea74f5ef)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7c4eb2da-53a4-427a-a38a-50200d740bb5)
+
  
-###### Torso:
-
-###### Behind:
-
 ###### Legs:
+
+* So the head does have feet. Note: Not legs, just feet. On both of its side. 
+
+So imagine kirby. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/df18e82d-f308-49e6-a419-d375950bdf7c)
+
+And imagine his boots. Now, outside of kirby's feet, replace his entire body with a human face covered in maggots. Those feets, PROTRUDING FROM EITHER SIDE OF HIS CHEEKS, are what allows the creature to tilt left and right. These feet however, are attached to the ground, so moving from the place is impossible...possibly for the good. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9aa23fa8-12fc-44cd-a8e7-8053316bbeaa)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/03ead496-ddd6-45b4-9e9a-9cbd6a6a8827)
+
 
  
 ##### Enemy Behavior
+
+* It tilts left and right, hoping to crush Hestmor with his thorns. 
+
+* Whenever it is tilting heavily on one side, maggots pour out of its mouth. 
+
+* At one point, the player will encounter a Laqua Biramba that is tired and visible ill (more maggots pore out of its eye socket and mouth). The player can make an enemy fall on one of its plank and climb up on the other side of the plank. When the enemy falls, the creature leans heavily on one side, propogating Hestmor up in the air. 
+
 
 ##### Lore and Stuff
 TBA
 ##### Biological Implications	
 
-* **Breathing:**
+* **Breathing:** Scientist unfortunately have never been able to uproot a Laqua Biramba, but it is heavily believed that the legs inside the ground may heavily have either pores or roots that collect water and other oxygen supplies from the ground, as the nose observed on its human face, are completely blocked by maggots. 
 
-* **Feeding:**
+* **Feeding:** It feeds blood through its swordfish pores, however, cutting of internal digestion system has not been observed yet.
 
-* **Hydration:** 
+* **Hydration:** Mainly believed to be water from under ground. 
 
-* **Digestion:** 
+* **Digestion:** Since it has never been dissected due to it always existing in hard to reach or even mortally dangerous places, little is known about how it digests. 
 
-* **Reproduction:** 
+* **Reproduction:** Same thing as digestion, never dissected or observed any mating activities. 
 
-* **Toxic Waste Disposal:** 
+* **Toxic Waste Disposal:** No toxic waste disposal activities have been observed, however, it is fairly believed that they might throw toxic waste through their legs/roots on the soil. A theory widely debated but never discredited because of the lack of creature dissection.
 
-* **Thought Processes:** 
+* **Thought Processes:** Here is the thing that may summarize the points of uncertainty about the Digestion, Reproduction, Toxic Waste Disposal and all other of its activities. It is widely believed, these creatures are incapable of reproduction, as they are finite in number, and from their inception have been like this. Meaning, these are not creatures mutated from different genetic splicing and evolving to environments over the years. They are believed, to be the original mutation upon the time of the war in 2051. So, if this conspiracy theory is to be believed, these are not just a species that is descendant of humans, swordfish, and sundrews, they are the original humans, swordfish, and sundrews who conciousness was spliced after the release of helios cells. Meaning, somewhere down there, there is a human and a sword fish battling for sanity for a hundred years now. They are in a way dead, but not so quite dead. They can hear everything. Feel everything. But they have no sight to see, a sound to make, or any movement to perform. Even the see-saw movement is believed to be a constant desperation to get the feet outside of the mud. And with the desperate, almost horrific faces they are in permanently, it is believed, that as they might not have mouths, they very well must want to scream.  
 
 
 
