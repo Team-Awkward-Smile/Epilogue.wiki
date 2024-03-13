@@ -3794,6 +3794,88 @@ TBA
 
 
 
+#### Laqua Biramba 
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/849d5959-40f3-4523-b26d-57347d451506)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8d7b6b81-b105-4dc0-9aa3-42426dac5d42)
+
+
+
+* **Name:** Laqua Biramba 
+
+* **Biological Name:** Lucilia cuprina -El - Homo Spaien Iso-2, Tolfrek-Xiphias gladius, Liqua-Drosera  
+
+* **Possibly Mutated From:** Sword Fish, Humans, Maggots, Fly Paper Plant (Sundews) 	
+
+* **Lifespan:** Unknown (Believed to be eternal until killed) 
+
+* **Width:** 5ft 1 inch (154 cm)  
+
+* **Weight:** 90 kilograms average (but some larger sizes have been observed with a weight of 200 kilograms)
+
+* **Creature Type:** Sword fish and human mixed with Sundew like properties
+
+* **Enemy Type:** See-saw trap, Environmental 
+
+* **Voice Type:** Squishing of its both ends 
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** TBA	
+
+* **Stun:** TBA	
+
+* **Speed:** TBA	
+
+* **Dmg (Normal):** TBA
+
+* **Status (After Effects):** Crushed (OHK) 
+
+* **Weakness:** Spear Gun
+
+* **Resistance:** Fire Gun 
+
+* **Descriptions:** A see-saw like trap, this creature has spikes (that look like the mixture of the tentacle of a sundrew and the nose of a sword fish) on both ends, and it see-saws to and fro, and if crushed by either of its side of the see-saw, hestmor will be crushed in a One Hit Kill regardless of the health. 
+
+#### Appearance
+
+###### Size:
+
+
+###### Skin:
+
+
+###### Face:
+ 
+###### Torso:
+
+###### Behind:
+
+###### Legs:
+
+ 
+##### Enemy Behavior
+
+##### Lore and Stuff
+TBA
+##### Biological Implications	
+
+* **Breathing:**
+
+* **Feeding:**
+
+* **Hydration:** 
+
+* **Digestion:** 
+
+* **Reproduction:** 
+
+* **Toxic Waste Disposal:** 
+
+* **Thought Processes:** 
+
 
 
 
