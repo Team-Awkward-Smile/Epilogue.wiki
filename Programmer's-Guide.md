@@ -42,25 +42,25 @@ To decouple the project even more, Signals that will be listened to by other Nod
 Also remember that it is more performant to use the cached Signal names instead of strings. For example:
 
 ``` C#
-await ToSignal(AnimationPlayer, "animation_finished");
+await ToSignal(AnimationPlayer, "animation_finished"); // Correct, albeit slower, code. More prone to errors
 ```
 
 The above line works correctly, halting the execution until the signal `animation_finished` is emitted by the Node `AnimationPlayer`. However, performance will be slightly better if we write:
 
 ``` C#
-await ToSignal(AnimationPlayer, AnimationMixer.SignalName.AnimationFinished);
+await ToSignal(AnimationPlayer, AnimationMixer.SignalName.AnimationFinished); // Correct code. It's also faster and safer
 ```
 
 Because the Signal name was cached when the game started, and so no conversions from strings must be done. As a bonus, this also guarantees the Signal name is correct, helping reduce typos and time wasted debugging the code. For example:
 
 ``` C#
-await ToSignal(AnimationPlayer, "animaiton_finished");
+await ToSignal(AnimationPlayer, "animaiton_finished"); // Incorrect code that allows the project to compile
 ```
 
-At first glance this seems correct, but at a closer inspection we see that the Signal name is incorrect. Since Godot needs to convert this string into the proper Signal, an error will occur only when this line is executed (since the compiler has no way of knowing if the string corresponds to a Signal or not). By using the cached name, this issue will never occur:
+At first glance this seems correct, but at a closer inspection we see that the Signal name is incorrect. Since Godot needs to convert this string into the proper Signal, the project will compile successfully and an error will only occur when this line is executed (since the compiler has no way of knowing if the string corresponds to a Signal or not). By using the cached name, this issue will never occur:
 
 ``` C#
-await ToSignal(AnimationPlayer, AnimationMixer.SignalName.AnimaitonFinished);
+await ToSignal(AnimationPlayer, AnimationMixer.SignalName.AnimaitonFinished); // Incorrect code that prevents compilation
 ```
 
 The code will not even compile with this error, because there's no property named `AnimaitonFinished`, and so no time will be wasted trying to understand why Godot is complaining about a connection to a Signal that doesn't exist.
