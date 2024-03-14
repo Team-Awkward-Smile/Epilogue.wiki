@@ -25,3 +25,42 @@ OnStateMachineActivation() | _Ready() | This method is called by the State Machi
 | PhysicsUpdate() | _PhysicsProcess() | This method is called once every physics frame (60 times per seconds, by default, regardless of the actual framerate) |
 | OnInput() | _UnhandledInput() | This method is called whenever an Unhandled Input reaches the State Machine. Whenever an input is detected, a few cases are checked first (if the input is interacting with the UI, if the input corresponds to a special action that can be performed, etc.) and is handled if necessary. If the input does not match any cases, it is considered Unhandled and is sent forwards to other Nodes in the Scene Tree. By default, States should only intercept Unhandled Inputs that were not intercepted by anything else |
 | OnLeave() | --- | This method is called whenever a State is replaced by another one by the State Machine. Since this method runs every time a State is replaced, it can be used to clean up variables or signals if necessary. This method can also be implemented as an `async` method, allowing you to wait for condition to be met before deactivating the State (for example, waiting for an animation to finish before a new State becomes active) |
+
+# Signals
+To avoid creating a tightly coupled system, Signals should be used whenever one Node needs to interact with another one. The way Godot handles Signals in C# is frankly janky, but we should follow the [latest recommendation](https://docs.godotengine.org/en/latest/tutorials/scripting/c_sharp/c_sharp_signals.html) from the developers. This means using the `+=` and `-=` operators instead of the methods `Connect()` and `Disconnect()`. The main disadvantage of doing this is the inability to use [ConnectFlags](https://docs.godotengine.org/en/latest/classes/class_object.html#enum-object-connectflags) and reacting to a Signal only once. Every Signal connected with `+=` must be disconnected with `-=`, and attempting to connect to a signal more than once will result in an error.
+
+To decouple the project even more, Signals that will be listened to by other Nodes should be declared in a special, global, Node. These Nodes are singletons, and are saved at `res://global/singletons/` and end with the suffix `Events` (for example, `GunEvents`, `PlayerEvents`, etc.). Instead of manually triggering a Signal, a Node must call the `EmitSignal` method from the singleton. An example to make things clearer:
+
+> There's a UI Node that displays how many hearts Hestmor currently has. To avoid coupling this Node to Hestmor, we use a Signal that is emitted by Hestmor whenever her HP changes. With this, Hestmor is free to emit this Signal without the need to know if the UI is properly loaded or not.
+>
+> However, this does not properly fix the coupling issue. Since the Signal is coming from Hestmor, the UI still needs to know how and where to find Hestmor before making the connection. If the UI is loaded before Hestmor, or if there's a situation where the UI is present and Hestmor is not (for instance, during a cutscene), then an error will occur and the connection will not be made. The same thing will also happen if we move the UI or Hestmor to another position in the Scene Tree and forget to update the paths (resulting in the UI trying to find Hestmor in a place she is not).
+>
+> To fully fix this, the Signal is not emitted by Hestmor herself, but by a special Node called `PlayerEvents`. Every Signal related to the player is emitted by this Node, which is configured to be loaded automatically by Godot as soon as the game starts. If a new scene is loaded, this Node will not be deleted. Now, instead of making a connection between the UI and Hestmor, we make one between the UI and this Node, and this Node and Hestmor, because we always know where this Node will be in the Scene Tree, and also that it will always be loaded first and will never be deleted. Whenever Hestmor's HP changes, she will tell the `PlayerEvents` Node to emit the appropriate Signal, and the UI will be able to react accordingly.
+>
+> Since now the Nodes are not so coupled, we can load Hestmor without the UI (resulting in a Signal being emitted but not triggering anything), or the UI without Hestmor (resulting in a Signal that will never be emitted), without the risk of errors that break the execution flow and creates weird side effects.
+
+Also remember that it is more performant to use the cached Signal names instead of strings. For example:
+
+``` C#
+await ToSignal(AnimationPlayer, "animation_finished");
+```
+
+The above line works correctly, halting the execution until the signal `animation_finished` is emitted by the Node `AnimationPlayer`. However, performance will be slightly better if we write:
+
+``` C#
+await ToSignal(AnimationPlayer, AnimationMixer.SignalName.AnimationFinished);
+```
+
+Because the Signal name was cached when the game started, and so no conversions from strings must be done. As a bonus, this also guarantees the Signal name is correct, helping reduce typos and time wasted debugging the code. For example:
+
+``` C#
+await ToSignal(AnimationPlayer, "animaiton_finished");
+```
+
+At first glance this seems correct, but at a closer inspection we see that the Signal name is incorrect. Since Godot needs to convert this string into the proper Signal, an error will occur only when this line is executed (since the compiler has no way of knowing if the string corresponds to a Signal or not). By using the cached name, this issue will never occur:
+
+``` C#
+await ToSignal(AnimationPlayer, AnimationMixer.SignalName.AnimaitonFinished);
+```
+
+The code will not even compile with this error, because there's no property named `AnimaitonFinished`, and so no time will be wasted trying to understand why Godot is complaining about a connection to a Signal that doesn't exist.
