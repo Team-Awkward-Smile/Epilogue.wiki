@@ -226,3 +226,103 @@ Below for size
 * Their legs are also similar to Old Testament Priest.
 
 
+# Used Reference Image For Terra Bischem 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0fb0c1ca-34fc-461f-8ea4-dd8f24e92326)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e3b1728c-1cb6-48f1-8887-f684b6663909)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/381d9c43-7487-477c-a299-0473fc317035)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/54dddbf9-498e-4b84-af07-3ac30c59afe0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/088f1386-0ea7-4bdb-9f66-bb500ed84ed5)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8197cecc-a140-4ab7-8ed1-238c82a74296)
+
+
+## Appearance Description For Terra Bischem 
+
+### Appearance
+#### Size:
+* it is quite large in size horizontally is capable of either blocking pathways or at the very least creating a large enough distraction. Well not as big as this monster in reference, but they will still take quite a portion of the screen when they appear. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/64c24483-8bac-4e8a-9cab-f9bec8a4988d)
+ 
+#### Skin:
+
+* Their skin texture, while yellowish in colour and more plant based, has a texture similar to this red stuff. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ba3ab4c5-7290-497a-a49b-b1b73add83d3)
+
+* There are dots all over their skin. Now these dots can be red or something more plant like like greenish or orangish, that is something I am comfortable with being a little flexible. So, I am attaching referencing to all of those, to give some idea to the pattern. You might have already seen one of them above. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a3053d46-2003-47c7-a605-b397bcfd0912)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3a114b07-e3ee-4e5b-9ac6-6d2478372e8b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2ecbfc53-e241-4888-941b-63ff87953064)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/85d038e5-43fd-4e23-8d12-c50cd7ea730e)
+
+* There is a little wobbliness to its being. Not completely jelly like, but whenever it throws its eyes at someone like a yoyo, its entire body expands in size a little, and when it retracts its eye, it contracts. 
+
+#### Face:
+
+* Terra Bischem has one giant eye and a socket, and plenty of dots lying around on its wobbly skin. Its face is everywhere, and nowhere, kind of like you see in photos of these microorganism.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7be80cf9-f0e4-4709-9313-3cb54a3c4e02)
+
+* It has a one giant eye that is capable of detaching, and it is very yellow mongoose-like. Though it also has some red veins/lines in it that resemble that of a human. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e222591d-90c0-447c-ba18-b600afc3f723)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5c264b4f-337f-4149-96a3-bfd548d2357f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9be60c1b-9150-463c-8472-19f1f8ec1b95)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d5d23b64-e5d1-41f7-8aef-7d161d87500c)
+
+
+* It has a GIANT mouth that is not at the edge of its body, not at the centre. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ad2f7a9e-b7cf-41ce-a21d-fd8cb050b55c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/47f5ee24-3eec-4fa4-834b-6f6e6487f56b)
+
+* When its eye pop out, the string socket is tied to the edge of the eye. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/97f93691-f79b-4ac3-933a-3eca5c04b212)
+
+* The glimpses we may see inside of its mouth, looks like thorns or nails popping out inside of a human mouth.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a729962f-6455-4b81-a4fb-fba5d6f93d4c)
+
+Basically think of bed of nails, growing inside someone's mouth like pennywise. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1ed39631-dd3d-4432-a366-154dd664df2f)
+
+Though since Terra Bischem is a plant, they look more like thorns than anything.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2216aa98-2dfe-450b-9097-f864cf66cdcf)
+
+
+
+#### Torso:
+
+* Since its entire body is in a way its face, then it has the same structure, texture, and elements as described in face.
+
+#### Behind:
+
+* Same as described in face.
+
+#### Legs:
+
+* No legs but he has a few roots dangling about. Considering this enemy is mostly on the ceiling, these roots also seep into the ceiling cracks or what not from time to time. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/77de163d-dcf9-499f-b1ee-e98a6a38e81a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d9cd6013-05f3-4fbd-972b-8fcc89837cb2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cc331c28-b1df-474e-ba0c-2ddcb5cc267b)
+
+
