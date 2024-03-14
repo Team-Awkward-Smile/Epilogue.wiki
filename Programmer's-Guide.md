@@ -11,7 +11,7 @@ Each Actor has its own State Machine script and a few State scripts belonging ex
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/49737868/40d00fcd-a65d-43f5-b56c-af8be717ef06)
 > Hestmor's State Machine, defining which States can be used by the player
 
-A "State" is a script that controls what an Actor can currently do and to which States it can transition to. For example, Heatmor is able to Crouch while Idle, but not while Jumping. This is because the Idle State allows a transition to the Crouch State, but the Jump State does not.
+A "State" is a script that controls what an Actor can currently do and to which States it can transition to. For example, Hestmor is able to Crouch while Idle, but not while Jumping. This is because the Idle State allows a transition to the Crouch State, but the Jump State does not.
 
 The State Machine class is configured to use a few methods from Godot's API and "forwards" them to the currently active State. For example, when the State Machine executes it's `_Process()` or `_PhysicsProcess()` methods, it will call, respectively, the `Update()` and `PhysicsUpdate()` methods from the active State. In practice this creates a system that treats the current State as a regular Node that can be swapped at any moment.
 
@@ -42,25 +42,29 @@ To decouple the project even more, Signals that will be listened to by other Nod
 Also remember that it is more performant to use the cached Signal names instead of strings. For example:
 
 ``` C#
-await ToSignal(AnimationPlayer, "animation_finished"); // Correct, albeit slower, code. More prone to errors
+// Correct, albeit slower, code. More prone to errors
+await ToSignal(AnimationPlayer, "animation_finished");
 ```
 
 The above line works correctly, halting the execution until the signal `animation_finished` is emitted by the Node `AnimationPlayer`. However, performance will be slightly better if we write:
 
 ``` C#
-await ToSignal(AnimationPlayer, AnimationMixer.SignalName.AnimationFinished); // Correct code. It's also faster and safer
+// Correct code. It's also faster and safer
+await ToSignal(AnimationPlayer, AnimationMixer.SignalName.AnimationFinished);
 ```
 
 Because the Signal name was cached when the game started, and so no conversions from strings must be done. As a bonus, this also guarantees the Signal name is correct, helping reduce typos and time wasted debugging the code. For example:
 
 ``` C#
-await ToSignal(AnimationPlayer, "animaiton_finished"); // Incorrect code that allows the project to compile
+// Incorrect code that allows the project to compile
+await ToSignal(AnimationPlayer, "animaiton_finished");
 ```
 
 At first glance this seems correct, but at a closer inspection we see that the Signal name is incorrect. Since Godot needs to convert this string into the proper Signal, the project will compile successfully and an error will only occur when this line is executed (since the compiler has no way of knowing if the string corresponds to a Signal or not). By using the cached name, this issue will never occur:
 
 ``` C#
-await ToSignal(AnimationPlayer, AnimationMixer.SignalName.AnimaitonFinished); // Incorrect code that prevents compilation
+// Incorrect code that prevents compilation
+await ToSignal(AnimationPlayer, AnimationMixer.SignalName.AnimaitonFinished);
 ```
 
 The code will not even compile with this error, because there's no property named `AnimaitonFinished`, and so no time will be wasted trying to understand why Godot is complaining about a connection to a Signal that doesn't exist.
