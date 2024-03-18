@@ -3849,6 +3849,221 @@ TBA
 * **Thought Processes:** Here is the thing that may summarize the points of uncertainty about the Digestion, Reproduction, Toxic Waste Disposal and all other of its activities. It is widely believed, these creatures are incapable of reproduction, as they are finite in number, and from their inception have been like this. Meaning, these are not creatures mutated from different genetic splicing and evolving to environments over the years. They are believed, to be the original mutation upon the time of the war in 2051. So, if this conspiracy theory is to be believed, these are not just a species that is descendant of humans, swordfish, and sundrews, they are the original humans, swordfish, and sundrews who conciousness was spliced after the release of helios cells. Meaning, somewhere down there, there is a human and a sword fish battling for sanity for a hundred years now. They are in a way dead, but not so quite dead. They can hear everything. Feel everything. But they have no sight to see, a sound to make, or any movement to perform. Even the see-saw movement is believed to be a constant desperation to get the feet outside of the mud. And with the desperate, almost horrific faces they are in permanently, it is believed, that as they might not have mouths, they very well must want to scream.  
 
 
+### Boss Of Stage 5
+#### Foki-Umia (In the body of Maratama)
+
+**Foki-Umia solo eye form references:**
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f5881e82-3260-4971-9638-3c22605accb9)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/30567657-07c5-40a7-9d5d-a25beae1df40)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b7e98a2c-6cc1-4f0d-9343-87a5ec11c310)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e0d3755d-5be2-4663-860b-78e63563cee0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b41c55c5-5cf3-471b-a0d9-204e0ad6eb45)
+
+
+**Maratama body/throne room reference:**
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/787d1443-05d3-4d6e-900d-0701d2f7174a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a83d2a0b-235a-4f8d-9b92-e25ad9afb99a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/29682600-0871-4f5c-b310-400f0536e2bb)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1d8465d0-76ef-4e4a-8500-dabb7236e840)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2ca4259d-6e6d-4a6e-a4e0-bf6c1ff48d24)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ed2291f5-ea60-409e-b64b-0d2d10198522)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c8b692b6-98d9-4f20-84dd-a340f8219065)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1336930b-ea9e-4ce0-855d-2ee35faaed45)
+
+
+* **Name:** Foki-Umia (or "Tulyaman-na" according to both Old Priest and New Priest linguistic, or Yutawamana according to Jumangura) 
+
+* **Biological Name:** Ira-51,11 Mitsukurina owstoni, Semi P-20003.5 genus Aconitum, 11-T posidonia australis, Twelta-14, Forra-Cordecyps   
+
+* **Possibly Mutated From:** Wolfsbane, Ribbon Weed, Cordecyps, Goblin Sharp 	
+
+* **Lifespan:** 280 years
+
+* **Note:** Belonging to same family of species as Terra Bischem and Chi-chairpo
+
+* **Height (without Maratama's body):** 23 ft 3 inches (708 cm)
+
+* **Weight (without Maratama's body):** 6,800 kilograms (15,000 pounds)
+
+* **Height (with Maratama's body):** 70ft 5 inches (2146.5 cm)
+
+* **Weight (with Maratama's body):** 500,000 (500 tonnes)
+
+* **Creature Type:** Parasitic, Slithery
+
+* **Enemy Type:** Chaser (Chases player throughout Stage 5), Giant Boss (when merged with Zagara)
+
+* **Voice Type:** Screechy (when just foki umia), lovecraftian growl (when merged with Maratama)
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** TBA	
+
+* **Stun:** TBA	
+
+* **Speed:** TBA	
+
+* **Dmg (Normal):** TBA 
+
+* **Projectile attack:** Disassembled Body parts
+
+* **Melee attacks:** Eye-Ping Pong (as noticed in Terra Bischem)
+
+* **Status (After Effects):** TBA 
+
+* **Weakness:** Fire Gun(New Game)/Rubilcaex (New Game+) 
+
+* **Resistance:** Water Gun
+
+* **Descriptions:** A chaser type boss, The eye only version of Foki-Umia chases you throughout the stage, and if he catches you it will attempt to eat you and the player will have to get away from it by mashing buttons. When finally merged with Maratama's body in the boss room, it will be a towering giant. 
+
+##### Appearance
+
+###### Size:
+
+* The normal form of Foki-Umia, aka the JUST eye version that chases Hestmor is around 24 feet in height, so you can basically imagine it to be four times the height of Hestmor. So if Hestmor is **2.6 tiles** high, then the eye-form is **10.6 tiles** high. 
+
+* The form merged with Maratama is 70 ft in height, so that form will need to be **28 tiles** high. 
+
+* When the creature dies, its giant body leans against the broken pathway. 
+ 
+
+###### Skin:
+
+**SKIN OF FOKI-UMIA**
+
+* Foki Umia belongs to the same species of family as Terra Bischem and Chi-Chairpo. However, unlike those two, its skin is more like a rotten flesh color/texture. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/559da166-ba43-46ca-8dd6-bcd8f00b3d34)
+
+
+* Its tentacles are sturdy enough to help it make walk. So basically imagine this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/07019752-8373-495b-8cdf-e3826c0ff59b)
+
+
+**SKIN OF MARATAMA**
+
+* The dead body of Maratama was burned down by nuclear, only leaving its arteries (which are also technically the roots on the ground) behind. 
+
+First of all the entire boss room is infected by these roots. And in fact, when the Maratama form walks, the roots on the ground also wobble and shift, as if it the roots on the ground are also part of its body. And are helping it walk-on rail.
+
+But yeah, what left of Maratama is one giant artery system. And just artery system. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6f579e08-c2bc-488c-82bf-0a3652d53ea8)
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/66ba5ee3-5691-41ff-88f9-566d1b381371)
+
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/88d3b203-be6d-4b01-8d89-3a9f4b57123a)
+
+ 
+###### Face and torso:
+
+**FOKI-UMIA**
+
+* The Foki-umia version is one giant eye that looks like rotten flesh. It has a eye-mouth system very similar to Chi-chairpo. However, while chi-chairpo is **VERTICAL**, FOKI-UMIA IS **HORIZONTAL**. 
+(Lorenzo if you got the above point, send a cookie on #artchannel in the discord.) 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b801d43e-53bb-4cb5-b346-3bf8ff0ff7f0)
+
+Also, if Foki-Umia blinks, it can literally switch between having an eyeball inside its eyes, and having a teeth inside its eyes. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/153d06cc-2a36-48f4-87bf-ffea21899ce5)
+
+
+
+**MARATAMA'S BODY**
+
+* Maratama's body doesn't have a face. So basically imagine this power ranger mech's chest. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e75ab935-4c52-4401-9008-8b4a203c0f1c)
+
+That part is hollowed out by the nervous system, and that is the part where FOKI-UMIA attaches itself to control Maratama's body.
+
+
+###### Legs
+
+**FOKI-UMIA**
+
+* Again in case of Foki-Umia, the legs are just its eye-arteries also serve as its legs. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/32d54795-896f-459e-a3b0-a1337ef1d3ab)
+
+**MARATAMA**
+
+* In case of Maratama, it has two legs, which are again, just arteries. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f3c1956d-9e9e-473f-a3bf-0bae696581f1)
+
+However, these legs have NO feet. He got no feet. Because the roots on the ground, in a way, help it walking on-rails. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3898da51-e73a-4529-887f-0c160bbb69f1)
+
+
+So while it walks like a human (albeit slow because of its height), everytime it does, the root on the ground swing/sway like ropes. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/77f49fcc-86e0-4a5f-8eb0-3c791e999ba5)
+
+The parts where its feet should be, also wobble and move when it walks. 
+
+ 
+##### Enemy Behavior
+
+**FOKI-UMIA CHASER MODE**
+
+* The creature chases Hestmor throughout the stage at a speed of (hypothetical right now) 0.5 tile set per second. 
+
+* If it catches up with Hestmor it will lunge at her and try to pin her down to eat her. At that point, it will blink and its eye parts will disappear to reveal its teeth inside in its eye socket. Said teeth will moveforward towards hestmor and it will be game over as screen goes blank. 
+
+* If the player manages to mash button, then Hestmor will slice at one of its tentacles, giving it a 4 second stun to Foki Umia as she would be able to escape. 
+
+* At certain points, for jumpscare's sake, we may put scripted attacks anyway, even if the player is doing good. 
+
+**MARATAMA-MERGED BOSS FIGHT**
+
+* Maratama walks slowly,and even if the body is facing backwards to hestmor, The FOKI UMIA eye will always be staring at her. 
+
+* The roots/arteries on the ground are thick as hell. To give a demonstration, if Hestmor shoots at them, then the projectile will bounce back. Same goes for any part of Maratama-FOKi-UMIA MERGE COMBO that is not the eye of the Foki-Umia. 
+
+* It will detach its body parts briefly like the sand-enemy (Yellow Devil) from Megaman. That would be its projectile attack.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f510e8f5-f1a9-4954-bf3d-513c4f9703ff)
+
+
+* If the player is too close, then the Foki Umia eye will attempt a Terra Bischem ping pong thing, and try to hit Hestmor with its eyes. 
+
+**THERE ARE TWO WAYS TO KILL FOKI-UMIA**
+
+* WAY 1 (NEW GAME): In the normal NEW GAME, you just have to fight him, until the eye punctures and the entire Maratama body goes on its knees, with the foki-umia part blinking. Just carry out the glory kill, and Hestmor will jump and slash the entire Foki-Umia eye in half (horizontally). The eye will start bleeding as the entire body will stagger, and fall backwards to break the walls and reveal the path to next area. 
+
+* WAY 2 (NEW GAME+): With Rubilcaex, it dies in one hit. As just one swing of it makes the entire creature catch fire. The dying staggering animation is the same, and so is the final body falling position, but this time, it burns throughout it. And in doing so, the roots beneath the ground also burns (since they were part of his body), to reveal a secret pathway that leads to the Spider-Mother Bonus level. 
+
+##### Lore and Stuff
+##### Biological Implications	
+* **Breathing:**
+* **Feeding:**
+* **Hydration:** 
+* **Digestion:** 
+* **Reproduction:** 
+* **Toxic Waste Disposal:** 
+* **Thought Processes:** 
+
+
 
 
 
