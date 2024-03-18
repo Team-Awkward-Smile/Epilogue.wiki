@@ -4055,13 +4055,20 @@ The parts where its feet should be, also wobble and move when it walks.
 
 ##### Lore and Stuff
 ##### Biological Implications	
-* **Breathing:**
-* **Feeding:**
-* **Hydration:** 
-* **Digestion:** 
-* **Reproduction:** 
-* **Toxic Waste Disposal:** 
-* **Thought Processes:** 
+
+* **Breathing:** Same as Chi-chairpo. 
+
+* **Feeding:** Strictly Carnivores.
+
+* **Hydration:** Water, Blood
+
+* **Digestion:** Same as Chi-Chairpo. 
+
+* **Reproduction:** Same as Chi-chairpo.
+
+* **Toxic Waste Disposal:** Unlike, Chi-chairpo the parasitic species that Foki-Umia belongs to (Kokkar-ishi-Sarotha) doesn't produce any toxic acid as a waste. Instead, at the end of its tentacles, it let's go of said acid through their holes, by dugging them under the ground. 
+
+* **Thought Processes:** Kokkar-ishi-Sarotha's are not very smart when it comes to any basic logical or societal reasoning behaviors. Even hunting wise, they are not very smart hunters. They are purely driven by smell of food, and can even harm their own self preservation if it means they can eat said smell. Which has result in many cases of infanticide during child birth and murders during sexual reproduction, due to either a Kokkar-ishi-Sarotha's smell being so tasty to the other, that they completely eat it. The genetic memory of this entire species have been determined by either eating or not eating. That is why, despite honing as a descendant of a parasitic species such as Cordecyps, they are only able to take over dead bodies, and not any living intelligent one. 
 
 
 
