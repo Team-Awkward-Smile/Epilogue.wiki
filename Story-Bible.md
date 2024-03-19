@@ -4072,7 +4072,9 @@ The parts where its feet should be, also wobble and move when it walks.
 
 
 
+### BIG NOTE: **SPIDER-MOTHER** AND HER **SPIDER-BABIES** FROM THE STAGE 5 BONUS STAGE WILL BE ADDED AFTER AN INTERNAL TEAM POLL AND DISCUSSION REGARDING HER DESIGN. MOSTLY THE BOOBS TO BE HONEST. 
 
+### ANOTHER BIG NOTE: STAGE 6 ENEMIES THE **LURKERS**, **BLOOD POOL LURKERS**, AND **SWARN OF LURKERS** will be also have a very different way of making concept. As the stage is horror in nature, the stage and its enemy sprites are not to be made public, unlike all the other enemies. Neither will they have any wiki page or a bio data or a Captain's Log. If the game ever gets completely made, then the stage would be omitted from any trailers or promotional images. Creation of concepts will take similarly to how it was done with Spider-Mother, with internal discussion, poll, and...maybe a watch party of *The Descent*.   
 
 
 
