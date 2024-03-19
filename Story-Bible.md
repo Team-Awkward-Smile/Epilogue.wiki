@@ -4072,9 +4072,177 @@ The parts where its feet should be, also wobble and move when it walks.
 
 
 
-### BIG NOTE: **SPIDER-MOTHER** AND HER **SPIDER-BABIES** FROM THE STAGE 5 BONUS STAGE WILL BE ADDED AFTER AN INTERNAL TEAM POLL AND DISCUSSION REGARDING HER DESIGN. MOSTLY THE BOOBS TO BE HONEST. 
+###### BIG NOTE: **SPIDER-MOTHER** AND HER **SPIDER-BABIES** FROM THE STAGE 5 BONUS STAGE WILL BE ADDED AFTER AN INTERNAL TEAM POLL AND DISCUSSION REGARDING HER DESIGN. MOSTLY THE BOOBS TO BE HONEST. 
 
-### ANOTHER BIG NOTE: STAGE 6 ENEMIES THE **LURKERS**, **BLOOD POOL LURKERS**, AND **SWARN OF LURKERS** will be also have a very different way of making concept. As the stage is horror in nature, the stage and its enemy sprites are not to be made public, unlike all the other enemies. Neither will they have any wiki page or a bio data or a Captain's Log. If the game ever gets completely made, then the stage would be omitted from any trailers or promotional images. Creation of concepts will take similarly to how it was done with Spider-Mother, with internal discussion, poll, and...maybe a watch party of *The Descent*.   
+###### ANOTHER BIG NOTE: STAGE 6 ENEMIES THE **LURKERS**, **BLOOD POOL LURKERS**, AND **SWARN OF LURKERS** will be also have a very different way of making concept. As the stage is horror in nature, the stage and its enemy sprites are not to be made public, unlike all the other enemies. Neither will they have any wiki page or a bio data or a Captain's Log. If the game ever gets completely made, then the stage would be omitted from any trailers or promotional images. Creation of concepts will take similarly to how it was done with Spider-Mother, with internal discussion, poll, and...maybe a watch party of *The Descent*.   
+
+(Note: There is no new enemy in Stage 7. There is the parasites of Zagara everywhere in the incubation chamber, but they don't harm you, and they are lik two pixels long. They will eventually have their own bio data entry, because everything gets an eventual bio data entry. But considering its sprite appearance is not an issue right, will skip that one for maybe later.) 
+
+### BOSS OF STAGE 7
+
+#### Mutated Mifa Fish 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/91a11875-36b3-4c29-9c5e-aa173fb7a014)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9b13d55c-e7a4-466b-a31f-d7b553b92866)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/99b34829-d2d9-4771-9b69-747dab6cba13)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0fb2da51-1f6e-4125-bc90-f6ada6ab061c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9e95c210-3cf1-427f-8e4a-123f4df54b24)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/866663f9-7a9e-47ec-b3b9-cc76e59effab)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cc2b58dc-519f-44b1-a475-f24d0932f46d)
+
+
+* **Name:** Mutated Mifa Fish (or Mifa Fish no Unku-un, Mifa Firashtakha)
+
+* **Biological Name:** Post-Porra Ira-12 Idiacanthus atlanticus, Twelta Cyprinus rubrofuscus
+
+* **Possibly Mutated From:** Black Dragon Fish, Koi, Wandering Albatross (Plus factor in that this a mutated form of an a species that is the descendants of a species that was already mutated from something else)
+
+* **Lifespan:** 45-50 years
+
+* **Height:** 60 feet 4 inches (1828 cm) 
+
+* **Weight:** 890 kilograms (1962 lbs) 
+
+* **Creature Type:** Flying Dragon Fish
+
+* **Enemy Type:** Boss Of Stage 7, Chaser
+
+* **Projectile Type:** NONE
+
+* **Melee Type:** NONE
+
+(Note: This boss is similar to Kokisho Phase Two, where it is basically chasing you, and if it catches up, then its game over)
+
+* **Voice Type:** TBD
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** TBA	
+
+* **Stun:** TBA	
+
+* **Speed:** TBA	
+
+* **Dmg (Normal):** TBA 
+
+* **Status (After Effects):** 
+
+* **Weakness:** Spear Gun
+
+* **Resistance:** Water Gun
+
+* **Descriptions:** A large flying fish dragon, it has the wings of a wandering Albatross on both of sides like a centipede. It chases you throughout the boss fight, and initially, some old priest of Zagara are sitting on it, to throw down bombs at you. When the action shifts to lift though, it is only the mifa fish chasing you vertically, and it is a race against time to keep it back before it catches up. 
+
+##### Appearance
+
+###### Size
+
+* Mifa fish is 60 feet in height, think of the size of a whale shark. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/fdd07d23-93dd-472c-99ab-177127265986)
+
+* However, they are lighter in weight, so they appear more like a chinese dragon puppet. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c9540b7d-2b51-4955-b5df-a15722d8589e)
+
+
+###### Skin
+* A normal Mifa Fish's body is yellowish in color. But considering this is a Mutated version, its skin is kind of melting apart. So imagine a yellow majestic koi fish,
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5f3f3848-4a14-4459-bb7d-89870b140840)
+
+Corrupted and melted to look like a psycopathic Dragon Fish,
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/614877af-afbc-4d05-8326-c9a4bcae941a)
+
+
+###### Face
+
+* Face is kind of like someone two-faced a dragon fish and a koi fish. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5f3f3848-4a14-4459-bb7d-89870b140840)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/614877af-afbc-4d05-8326-c9a4bcae941a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c0deba06-1ddf-4af8-8b4c-cc438be60d76)
+
+* The Mouth....WELL HAVE FUN. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/59641dd6-0e94-4bfa-84ba-76a6cfb04596)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/26d1a1bc-50b3-439e-ab7c-c14f23d919fc)
+
+
+###### Torso
+
+* THIS IS VERY YOU NEED TO PAY ATTENTION. 
+
+* So imagine a centipede right. 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/727cdc80-dc0a-49b0-99d2-38c79b991962)
+
+* But instead of its creepy crawly legs, you have fin-sized albatross wings. 
+
+So you have this
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a8bbffa0-7b8d-471a-a545-217d9ad79ca5)
+
+at the size of this
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d49dd684-30e7-4c47-859e-23885d2221e8)
+
+Remember to keep the fin size in relevant to the Mutated Mifa fish size of 60 ft with a slender long dragon like body. 
+
+###### Tail 
+
+Its tail is similar to that of a dragon fish. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/63ef7604-4d28-4abb-a9ca-e16846656fab)
+
+ 
+##### Enemy Behavior
+
+* Note: The mutated mifa fish boss fight in the script is a little outdated, and will be revised later.
+
+* In the beginning, when the chase is happening horizontally, with Hestmor riding the Euyor, some priest can be seen sitting on its back. In this part of the boss fight, the mutated mifa fish is just a vehicle. 
+
+* After Hestmor managed to shoot down the two priests, the mutated mifa fish dives and stays very close to the ground. Hestmor jumps onto a moving lift, and the action goes vertical. 
+
+* On the vertical side of the parallax scrolling, Hestmor has to shoot the creature to keep it back. Melee is not an option. 
+
+* Once the creature is almost down to 10 percent of its health, the lift will start becoming faster, and the Mifa fish will start blinking. Here the player will have to quick press the melee button to perform the finisher, as Hestmor will dug her claws onto its skin and slide down from the lift. The lift will slam onto the roof, the mutated mifa fish's head will crush between it. Spray blood all over the place. Hestmor dangling from its lower carcass, will jump onto the side.  
+
+
+##### Lore and Stuff
+TBA
+##### Biological Implications	
+
+* **Breathing:** With gills, similar to a normal fish.
+
+* **Feeding:** Omnivore, but its appetite is as big as a whale shark.
+
+* **Hydration:** Water
+
+* **Digestion:** Same as a koi fish.
+
+* **Reproduction:** Same as a koi fish. 
+
+* **Toxic Waste Disposal:** This...
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/427695d1-0f7c-4b0d-9026-025b01fd823a)
+
+
+* **Thought Processes:** It's intelligence has been currently measure to be similar to a goldfish, which is not a lot. But just like a Foki-Umia, their sense of eating makes them disregard any attempts at self-preservation, making them one of the fearsome predators on Siwang Zhe Men. 
+
+
+
+
+
 
 
 
