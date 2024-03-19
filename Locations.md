@@ -112,9 +112,9 @@ Since Hestmor, lives in a mostly darkened cave, the background here is really da
   
 
 
-## Stage 2 - Room 2
+## Stage 1 - Room 2
 
-### Stage 2 - Room 2: Lighting 
+### Stage 1 - Room 2: Lighting 
 
 Most of the Room 2 uses similar sprites and all. Though the one difference being the background is more visible, as the light that falls from the cracks about ceiling is more normal, albeit faint. Like light on a rainy day. 
 
@@ -122,7 +122,7 @@ Most of the Room 2 uses similar sprites and all. Though the one difference being
 
 Hestmor's sprite is now completely visible to the eyes. Including the background, where we can make out the Castlevania symphony of the night type cave walls in the background in much clarity. 
 
-### Stage 2 - Room 2: Objects 
+### Stage 1 - Room 2: Objects 
 
 #### Object 1: The Fleshy Door/wall 
 
