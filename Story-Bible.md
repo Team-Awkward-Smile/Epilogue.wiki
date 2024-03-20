@@ -4240,7 +4240,179 @@ TBA
 * **Thought Processes:** It's intelligence has been currently measure to be similar to a goldfish, which is not a lot. But just like a Foki-Umia, their sense of eating makes them disregard any attempts at self-preservation, making them one of the fearsome predators on Siwang Zhe Men. 
 
 
+### Enemies Appearing On Stage 8
 
+#### Blight Mantee
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/133dd7b8-e58b-4837-acc1-0bf5137f8216)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/871c5927-6f30-4513-9095-8bed673107bc)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/859457ff-040b-4a72-aeeb-55541c7420fd)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/07df8988-c57b-467f-9d5d-444e95ee379c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/30a6fd80-c662-49f3-92f6-e7d9c9e8185f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/abf0cce6-b1a5-4607-9c04-b3fe50492bf5)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8b40e1b9-5764-4d4f-b35b-060f934ba8ac)
+
+
+
+* **Name:** Blight Mantee (also known as Saber Fish, Twenta-kitbokum, and Horkoi-Sauraph)
+
+* **Biological Name:** Isa-23 Human-Isopod, 77-A Therra-Lophiiformes, Terofph-25 Loxodonta   
+
+* **Possibly Mutated From:** Angler Fish, African Elephants, Human Beings	
+
+* **Lifespan:** 17-20 years
+
+* **Height:** 9ft 9 inches (297.18 cm)
+
+* **Weight:** 229 kilograms (502 pounds)
+
+* **Creature Type:** Walking angler fish, Light Type 
+
+* **Enemy Type:** Regular Enemy, Medium Weight
+
+* **Voice Type:** TBD
+
+* **Projectile Attack:** Flesh Shots From Their Noses
+
+* **Melee Attack:** Jaw
+
+* **Stats (as stated in excel sheet)**
+
+* **HP:** TBA	
+
+* **Stun:** TBA	
+
+* **Speed:** TBA	
+
+* **Dmg (Normal):** TBA 
+
+* **Status (After Effects):** 
+
+* **Weakness:** Spread Gun
+
+* **Resistance:** Stun Gun
+
+* **Descriptions:** A angler fish inspired walking yellow creature, whose can adjust their ray of lights coming from their lamps. They walk on two, and has two large teeth coming out that makes them slightly resemble a saber, leading to some scientist dub them as "Saber Fishes". Even though the genetic pass down of those tusk like teeth comes to courtesy of african elephants.  
+
+#### Appearance
+
+##### Size:
+
+* The Blight Mantee are 9-10 ft long, much closer to 10 ft than 9 ft. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c10a65ef-2799-49f6-b69b-d750416b359f)
+
+* Due to the nature of their size and DNA structure, all Blight-mantees are born with some form of Blount's Disease. Meaning they lack some bones in their legs which were never developed from their birth, and hence the bent leg thing. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3554991a-527a-41e5-80af-bbe17f736bab)
+
+##### Skin:
+
+* They have heavy angler fish dna in them, but here I am leaving the choice at the artist, on what angler fish color they wish to have. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/05e404e7-c392-4424-87bf-6810fd291831)
+
+**JUST MAKE SURE TO REMEMBER, BLIGHT-MANTEE's HAVE SOMEWHAT OILY SKIN, WHICH IS PARTIALLY THE REASON THE STICKY GUNS DON'T WORK AT THEM SO GOOD.**
+
+
+##### Face:
+
+* They have a huge lantern on their head (similar to angler fish) that shines light at a much bigger range than a normal one. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d970f949-bd01-4284-bce2-ac0e33c8c7e3)
+ 
+
+* While the mouth is mostly similar to the angler fish mouth. 
+   
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/40cb1c4d-0c53-4e35-8912-3a64c30166de)
+
+There are two main exceptions here that pop out of their jaws. That being, the saber teeth/tusk. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/578a53f7-4219-481a-ac52-5afe95669fa4)
+
+* The rest of the face, it has features that resemble human more than a fish. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/10692408-dff3-4422-ad2e-b3d0c968ce54)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f8803cff-6d11-490e-89ba-6adea55fb768)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/07609c4c-5aa3-40c9-9e78-e9a8441fbb6e)
+
+* **IMPORTANT NOTE: THOSE NOSE IS THE MUZZLE OF THE SHOTGUN**
+
+Yeah, basically when Hestmor rips apart its face, it will use its nose as a shotgun. SO CREATE THAT IN MIND.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9064deaf-c19d-445e-a226-14f866f03de7)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ceed3580-faf2-4265-9609-8a8729d92198)
+
+
+
+##### Torso:
+
+* The torso resembles a very thin and long human.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/db7fd68c-d18b-4896-9c7f-a0b61c89edce)
+
+
+##### Behind:
+
+* The back is filled with strings like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/15bd9a34-1a53-4c46-a2ec-38abd7d9b632)
+
+
+##### Legs:
+
+* As mentioned in the size part, the creature suffers from Blount's Disease. 
+
+* Their feet are basically one giant flippers. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/07fe0c2b-0b09-40ed-ae78-dfea39ca7cb8)
+
+
+ 
+#### Enemy Behavior
+
+* When they notice Hestmor, they will get in a medium distance from her (100 units for test value), and will try to shoot her with their projectile. When they are hurt for the first, they will only gradually move by 20 units and try to continue projectile. It is at second hurt, that they will actually get closer for melee. 
+
+* While the sticky gun damage them a little because of the acid, they do not remain stuck at place unlike other enemies, because the nature of the sticky skin they have, they easily wither out of it. 
+
+* When they notice Hestmor, the lantern on their head blinks in "your enemy" in morse code. However, unlike other blinks, this blinking happens in red color to signify that the Zagara parasite is inside them. 
+
+* Whenever they get hurt, in morse code, their headlight blinks, "pain". 
+
+* When Hestmor fails to kill them and they turn into kamikaze mode, their headlight will blink in yellow, "Death doesn't feel scary anymore."  
+
+* In kamikaze mode, they will remove two of their longer teeth, and holding them in their hand, they will attempt to slash at Hestmor. 
+
+#### Lore and Stuff
+
+TBA
+
+
+#### Biological Implications	
+
+
+* **Breathing:** They are mammals in nature, so breathing pattern is similar to humans.
+
+* **Feeding:** Strictly Carnivores
+
+* **Hydration:** Water
+
+* **Digestion:** The digestive system resembles closely that of a human. 
+
+* **Reproduction:** Dick goes in, baby comes out. 
+
+* **Toxic Waste Disposal:** Poop. 
+
+* **Thought Processes:** They are considered smart predators. While they obviously are not in par with something like a lion, they are capable of forming packs and judging dangers regarding their surrounding. They are tactical predators, and often communicate through their lamps whenever they feel like another predator may lay nearby. 
 
 
 
