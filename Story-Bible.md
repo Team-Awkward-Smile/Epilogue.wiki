@@ -4415,6 +4415,178 @@ TBA
 * **Thought Processes:** They are considered smart predators. While they obviously are not in par with something like a lion, they are capable of forming packs and judging dangers regarding their surrounding. They are tactical predators, and often communicate through their lamps whenever they feel like another predator may lay nearby. 
 
 
+#### Mwandora 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f49ba08d-ff81-4090-8dcc-e2365d0b1299)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6d4f5154-8dc2-428a-aaf1-76aa352ea9cf)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8b54f55b-4746-49bd-8942-11827bef995c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ea152e6f-00f3-4951-bcc9-a0a08c026ffd)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/044fedff-c90a-4547-b3c3-a0c6adce129f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/28bfd957-32af-43c8-ac0e-dcc36cd0770a)
+
+
+* **Name:** Mwandora 
+
+* **Biological Name:** Terra-Hippocampus, Iso-256 Liocheles australasiae, miuyar-Iso-24 Homo Sapein  
+
+* **Possibly Mutated From:** dwarf wood scorpion, Sea horses, Humans	
+
+* **Lifespan:** 10-15 years
+
+* **Height:** 4 ft 11 inches (149.8 cm) [with tail], 2ft 8 inches (83.8 inches) [without tail]
+
+* **Width:** 2ft 4 inches (71.1 cm)
+
+* **Weight:** 5.5 kilograms (12.12 pounds)
+
+* **Creature Type:** Baby, Floating Baby, Poisonous Scorpion
+
+* **Enemy Type:** Environmental 
+
+* **Voice Type:** Subtle Snarl
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** TBA	
+
+* **Stun:** TBA	
+
+* **Speed:** TBA	
+
+* **Dmg (Normal):** TBA 
+
+* **Status (After Effects):** Poison  
+
+* **Weakness:** Sticky Gun 
+
+* **Resistance:** Spear Gun 
+
+* **Descriptions:** Inspired by the bubble enemy from Splatterhouse, these are enemies enclosed within their eggs, that are thin enough to float above like balloon. They are at first small like little balloon, but as soon as they feel Hestmor coming close, they swell up, until the bubble burst, revealing the baby inside who then lunges to sting Hestmor. Once stung, they die, because using their stung at this young an age without any backup nutrition to feel on, results in their organs melting from exhaustion. This is the only environmental enemy to not have any plant origins but an animal one. 
+
+##### Appearance
+
+###### Size:
+
+* In terms of size of the baby, the height and width is the exact same height and width that the face hugger had in the alien movies. 
+
+https://www.dimensions.com/element/facehuggers
+
+* This baby has a human-baby shaped head, and just like any other baby, that is its biggest part. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3488d0a2-fa1d-42b5-b8a9-8cb67213b6a9)
+
+
+###### Skin:
+
+* Their color and the thinness of their skin resembles this one:
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/da80a90f-cb86-4a26-8f33-6919d957b792)
+
+
+###### Face:
+
+* So their face has elements of both a human baby and a sea horse. 
+
+So for starters we have a human baby head at the same width as a facehuggers width. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8c3f362a-cd94-4de4-9c46-c427fcf11b5d)
+
+https://www.dimensions.com/element/facehuggers
+
+* Then behind his head, lies a little resemblance to a sea horse. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2960001f-5b1c-4baa-81e1-8260b4a6d7e7)
+
+Basically that back part of the sea horse you may see above, that part is what pokes out of the baby. But in a more painful looking way. Like, parts of his skin can be seen stretching to adjust for this DNA difference, and you can tell it is not supposed to be natural just by looking at it. 
+
+ 
+###### Torso:
+
+* It has a very small belly. Like very small and thin, to the point of looking comical in comparison to its head. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d2257822-4d4e-49a3-89a7-444cddafe89e)
+
+* The body is very thin and malnourished. You can see rib cages popping out, and the arms being the thin length of a stick. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9390cba4-c0a7-451d-8d86-047067e1461e)
+
+
+###### Behind:
+
+* Their behind is filled with the sea-horse fins, but they are arched in a manner of a human spine if that makes any sense. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3708cdf9-25b8-4781-87dd-6a8acbe1fcc4)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/55df4676-7106-40d9-b45d-e8ff200c08e3)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7075c632-da07-4593-ab05-e55fd2fc3bdf)
+
+###### Tail:
+
+* They don't have any legs, instead, they have a tail that comes out like a mermaid. But instead of it being a fish tale, it is a scorpion tale. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/55c037e3-6241-4044-a0eb-141584ea5959)
+
+###### Egg: 
+
+* When Hestmor is far away, there is a small deflated balloon looking seed on the ground. (grey color) 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3f989ac0-bfe0-4be5-aae6-759c489a5f6c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9d38d128-d050-47db-92fb-36f44d3d2882)
+
+The tip of the balloon is placed in the ground.
+
+* When Hestmor is very near them the balloons swell up to reveal a baby inside a transparent egg. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/43e26a9d-c167-4608-8e9b-bca8986d71d3)
+
+
+ 
+##### Enemy Behavior
+
+* When the eggs notice Hestmor in 50 unit distance from themselves, then they swell open and start floating in the air. 
+
+* Upon approx 3 seconds after floating, the bubbles burst and the baby falls to the ground. It's sting legs behind it, and it balancing itself on its two legs. 
+
+* If this egg is shot down before the baby develops, then the egg goes red, falls to ground, and deflates all the blood out of it. 
+
+* The baby cries, but with a monster like filter over it. 
+
+* The baby then lunges for Hestmor.
+
+* If the baby is able to sting Hestmor, then its body melts and it dies. 
+
+* If the baby is killed by Hestmor before it can sting, then the same animation of the body melting and dying plays. 
+
+* Basically this creature has two death animations -- One inside the egg, and one outside.   
+
+##### Lore and Stuff
+TBA
+
+##### Biological Implications	
+
+* **Breathing:** Outside the egg, these babies have noses that allow them to carry reproduction as necessary. However, inside the egg, they are only an embryo who is fed oxygen till the egg's hole until something passes by, which results in a rapid growth and the egg bursting. Due to this rapid growth, they many times develop uneven or even no lungs, and death to respiratory problems is a common death among even adult Mwandaras. 
+
+* **Feeding:** In the embryo form, they are fed oxygen through breathing and water from where they are planted. But do not mistake them for plants, for at the end of the day, they are still mammals whose egg has similar properties to a plant. Once grown, these creatures are able to feed on the dead carcass that is thrown towards them to trigger their birth. However, if something alives walk past, in the panic of their new birth they may attempt to attack said creature, resulting in them overloading the venom in their body, and killing them as a result. 
+
+* **Hydration:** Water
+
+* **Digestion & Toxic Waste Disposal:** They have a similar digestive system to a snake. They take something in their mouth and crushes and rolls around till the nutrients are all soaked in, after which, they spit out the dead body from the mouth with which they took their prey in. Despite sharing such characteristics with snake, scientist have found no correlation between them. Only believing that said form of digestion is more of an evolutionary result from not having a toxic waste body part, and having to rely on similar tactics as a snake. 
+
+* **Reproduction:** Reproduction between adult Mwandaras remain a mystery, as it is theorized to be taking place at the deepest depth of the seas, where humans lack resources or volunteers to venture. What makes this even more confusion is by the fact that during dissection, no reproductive organ that humans are familiar with have been noticed, making their existence even more confusing. All is known that at some point, the male human carries the deflated egg that apparently the female grants him, and he is in charge of finding places to plant. Most planting places are usually at the bottom of the sea, but if the male feels like they are unsafe there, they may plant them on ground as well, where they can find any water resource for nurture. It is theorize that at once, a female can give birth to atleast 25 eggs but some are even theorized to go as far as 150 eggs. All of which the male carries one by one for plantation until the baby hatches. 
+
+* **Thought Processes:** These are considerably simple minded creatures, but they do possess a high sense of danger, including being able to tell when or where they are in threat. They are also skilled hunters and are capable of distinguishing friends from foes. They rank also high in EQ, being capable of showing mourning for their passby and even affection to already living. However, they are incapable of forming a structural society and even more incapable of improvising, and often relies on previously taught knowledge to a T, and in situations where improvisation is needed, they would still go out of their way to use old and disproven tactics. 
+
+
+
+
+
 
 
 
