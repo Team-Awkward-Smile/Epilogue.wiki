@@ -4300,9 +4300,9 @@ TBA
 
 * **Descriptions:** A angler fish inspired walking yellow creature, whose can adjust their ray of lights coming from their lamps. They walk on two, and has two large teeth coming out that makes them slightly resemble a saber, leading to some scientist dub them as "Saber Fishes". Even though the genetic pass down of those tusk like teeth comes to courtesy of african elephants.  
 
-#### Appearance
+##### Appearance
 
-##### Size:
+###### Size:
 
 * The Blight Mantee are 9-10 ft long, much closer to 10 ft than 9 ft. 
 
@@ -4312,7 +4312,7 @@ TBA
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3554991a-527a-41e5-80af-bbe17f736bab)
 
-##### Skin:
+###### Skin:
 
 * They have heavy angler fish dna in them, but here I am leaving the choice at the artist, on what angler fish color they wish to have. 
 
@@ -4321,7 +4321,7 @@ TBA
 **JUST MAKE SURE TO REMEMBER, BLIGHT-MANTEE's HAVE SOMEWHAT OILY SKIN, WHICH IS PARTIALLY THE REASON THE STICKY GUNS DON'T WORK AT THEM SO GOOD.**
 
 
-##### Face:
+###### Face:
 
 * They have a huge lantern on their head (similar to angler fish) that shines light at a much bigger range than a normal one. 
 
@@ -4354,21 +4354,21 @@ Yeah, basically when Hestmor rips apart its face, it will use its nose as a shot
 
 
 
-##### Torso:
+###### Torso:
 
 * The torso resembles a very thin and long human.
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/db7fd68c-d18b-4896-9c7f-a0b61c89edce)
 
 
-##### Behind:
+###### Behind:
 
 * The back is filled with strings like this. 
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/15bd9a34-1a53-4c46-a2ec-38abd7d9b632)
 
 
-##### Legs:
+###### Legs:
 
 * As mentioned in the size part, the creature suffers from Blount's Disease. 
 
@@ -4378,7 +4378,7 @@ Yeah, basically when Hestmor rips apart its face, it will use its nose as a shot
 
 
  
-#### Enemy Behavior
+##### Enemy Behavior
 
 * When they notice Hestmor, they will get in a medium distance from her (100 units for test value), and will try to shoot her with their projectile. When they are hurt for the first, they will only gradually move by 20 units and try to continue projectile. It is at second hurt, that they will actually get closer for melee. 
 
@@ -4392,12 +4392,12 @@ Yeah, basically when Hestmor rips apart its face, it will use its nose as a shot
 
 * In kamikaze mode, they will remove two of their longer teeth, and holding them in their hand, they will attempt to slash at Hestmor. 
 
-#### Lore and Stuff
+##### Lore and Stuff
 
 TBA
 
 
-#### Biological Implications	
+##### Biological Implications	
 
 
 * **Breathing:** They are mammals in nature, so breathing pattern is similar to humans.
