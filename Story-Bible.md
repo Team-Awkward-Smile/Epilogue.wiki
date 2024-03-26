@@ -3892,6 +3892,10 @@ TBA
 
 * **Lifespan:** 280 years
 
+* **Age:** 24 years 2 months 12 days 
+
+* **DOB:** 27 May 2137
+
 * **Note:** Belonging to same family of species as Terra Bischem and Chi-chairpo
 
 * **Height (without Maratama's body):** 23 ft 3 inches (708 cm)
@@ -4103,7 +4107,9 @@ The parts where its feet should be, also wobble and move when it walks.
 
 * **Possibly Mutated From:** Black Dragon Fish, Koi, Wandering Albatross (Plus factor in that this a mutated form of an a species that is the descendants of a species that was already mutated from something else)
 
-* **Lifespan:** 45-50 years
+* **Age:** 45 years 2 days 
+
+* **DOB:** August 6 2106
 
 * **Height:** 60 feet 4 inches (1828 cm) 
 
@@ -4582,6 +4588,193 @@ TBA
 * **Reproduction:** Reproduction between adult Mwandaras remain a mystery, as it is theorized to be taking place at the deepest depth of the seas, where humans lack resources or volunteers to venture. What makes this even more confusion is by the fact that during dissection, no reproductive organ that humans are familiar with have been noticed, making their existence even more confusing. All is known that at some point, the male human carries the deflated egg that apparently the female grants him, and he is in charge of finding places to plant. Most planting places are usually at the bottom of the sea, but if the male feels like they are unsafe there, they may plant them on ground as well, where they can find any water resource for nurture. It is theorize that at once, a female can give birth to atleast 25 eggs but some are even theorized to go as far as 150 eggs. All of which the male carries one by one for plantation until the baby hatches. 
 
 * **Thought Processes:** These are considerably simple minded creatures, but they do possess a high sense of danger, including being able to tell when or where they are in threat. They are also skilled hunters and are capable of distinguishing friends from foes. They rank also high in EQ, being capable of showing mourning for their passby and even affection to already living. However, they are incapable of forming a structural society and even more incapable of improvising, and often relies on previously taught knowledge to a T, and in situations where improvisation is needed, they would still go out of their way to use old and disproven tactics. 
+
+### Boss Of Stage 8 
+
+#### Yugona, The Hero Of Ghistabhara (Or The Coward Of Siwang Zhe Men) 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4b72c830-82f2-4a0e-b243-21d7d69ad1de)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5a88d81f-c084-4108-ab26-9037137c47cc)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d5a71f6f-2363-48ed-b8bb-8556f3018f89)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/92111009-e10b-4a88-b6f5-657e92c155ba)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3c4cb8f2-4cc6-4d4f-befc-e19b4d5d8a1a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6e8a00cd-ed17-4796-9422-e204453a4acd)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/30b38493-5945-4a5a-8914-ab366b94f1e1)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7776e201-3ad8-44b0-838f-633871a2d5e0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c96d7722-7c2a-4616-baea-9724f921778a)
+
+
+
+* **Name:** Yugona, The Hero Of Ghistabhara (or The Coward Of Siwang Zhe Men (by Spider-mother), Tuyakh ghohiya warukh by New Priest) 
+
+* **Biological Name:** Exo-Zepta Homo Sapein Form 23, Zerra-Clade Cetancodontamorpha Form 22
+
+* **Possibly Mutated From:** Humans, Andrewsarchus (crassum) 	
+
+* **Lifespan:** 88-92 years 
+
+* **Height:** 22 feet 11 inches (698 cm) 
+
+* **Weight:** 997 kilograms (2200 lbs) 
+
+* **Age:** 44 years 7 months 22 days 
+
+* **DOB:** December 16 2106
+
+* **Creature Type:** Long Heighted, Both Four Legged and Two legged
+
+* **Enemy Type:** Boss of Stage 
+
+* **Voice Type:** Like the raptors from Jurassic Park but at the same depth as a lion but cackling to himself, Hyper-ventilating (when in shock) 
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** TBA	
+
+* **Stun:** TBA	
+
+* **Speed:** TBA	
+
+* **Dmg (Normal):** TBA 
+
+* **Projectile Attack:** Throwing Rocks 
+
+* **Melee Attack:** Charge & Bite, Smashing hands and legs on ground, Smashing head on ground
+
+* **Status (After Effects):** Bleeding (if bitten) 
+
+* **Weakness:** Sticky Gun; Flashlight Gun (if paired with the Spider-mother shadow) 
+
+* **Resistance:** Spread Gun 
+
+* **Descriptions:** The right hand man of Jumangura, after his defeat with the forces of the priest, him and his soldiers alike were trapped in a test-tube to be experimented on. He in particular is haunted by the visions of Spider-mother, whom he encountered during the war after accidentally falling into her chambers. There she showed him her true form, which drove him to madness. 
+
+##### Appearance
+
+###### Size:
+
+* Yugona is well built, and is of 22 feet in height. His body resembles that of an androgynous human being, with muscles to prove his worth in combat. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0baa162f-5610-4c70-b678-88ace3344ce2)
+
+He is literally the size of a truck btw. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2e44a359-e519-40a7-9bce-54326a776992)
+
+
+###### Skin & Torso:
+
+* Yugona's head is bald, with lines of dent over them. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c66f0000-dd4c-48d4-a77f-7c15d730670c)
+
+* Its skin below its head is completely chipped off to reveal his inner burned muscles/flesh, suggesting he had been long experimented upon. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3998ba51-2b62-4191-b432-de8a5eed00b2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5fc5a257-05f9-497b-99b4-ccd73ecebbbc)
+
+
+###### Face:
+
+* Yugona has a nose and a mouth that protrude out like andrewsarchus. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/05d53ed6-3510-445e-91bf-ad855d19d724)
+
+* He has the saddest eyes in the game, telling that the trauma from seeing Spider-mother's true form still haunts his every waking hour. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0af239ec-c970-4473-83ff-39ae482e4aad)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b51d88a3-0d46-47e1-b483-bafb92e1bb9a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4f887031-7b1d-45e5-9171-e1232c9cccae)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7d43cc33-8dab-4522-8ab1-23b3842489b7)
+
+###### Hands: 
+
+* He has six large fingers on his left hand, and five on his right. Making it a total of 11 fingers. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/39e38767-68f7-4c0c-92f6-0d5c2f7c1e39)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/93ce9c50-013a-44d8-a051-85391bb19151)
+
+* He used to have nails in his glory days, but they are all removed and pieces of barbed wires were inserted and twisted on them. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/78c453a3-65a6-4d80-aa34-f18ea0255eb0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b27c7a92-2898-4451-bfcb-59b76104b3cf)
+
+
+
+###### Behind:
+
+* In his true form, Yugona used to have a tail on his backside. But after all the torture and experimentation, it has left him with no tail. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/15c3f885-c2fc-4e03-972f-23795562f265)
+
+Obviously, unlike the image above, the tail was cut in a more gruesome manner. 
+
+
+###### Legs:
+
+* He has equi-length toes. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7db5fcc5-6592-43ae-9070-ec02a524b3f9)
+
+* The same fate that happened to his fingers, happened to his toes as well.  
+
+##### Enemy Behavior
+
+* When he first notices Hestmor he is down on the ground, murmuring to himself like a madman. 
+
+* In the cutscene above, on his hand is a charcoal, and on the background wall gibberish is written, with a cave-like drawing of spider-mother made. 
+
+* When he first gets up to attack, he will throw the charcoal on the side, and it will realistically settle with three taps. 
+
+* When Hestmor is at the other edge of the screen, he will get on all fours and charge to bite her. 
+
+* When Hestmor is on a higher plane, then he will pick up the rock to throw at her. 
+
+* When Hestmor is standing just below him, then he will try to smash both his hands on the ground. 
+
+* When his health is wittle down to 50%, he will smash his head on the ground instead of smashing his hands. The head smash is 20% faster than the ground smash. 
+
+* He has two ways to reach dying animations. 
+
+* First, if he is beaten regularly, by chipping of his health, then he would simply back away from Hestmor and lie down on the ground in fear. Shivering. 
+Hestmor will then cut his arm, making it cry, and then picking his on arm, with point it at finger-nail(or barbed wire nail down) and stab him in the throat, making it choke on its own blood. 
+
+* The second way to reach the death animation, is the most easiest of them all. Above on the ceiling lies some dead bodies, if Hestmor shoots them, they will start dangling over it. When all four dead bodies dangle, all Hestmor has to do, is to point the flashlight gun at them at a certain angle and on the wall on right (note: the entire room is more domed shape, so the right and left wall are kind of visible) the four hanging dead bodies would form the shadow of spider-mother, upon that happening a cutscene plays. 
+
+* Special Cutscene: Yugona looks at the Spider-mother shadow and starts hyper-ventilating. Like very realistically hyper-ventilating. Scared and cowering, he lays on the ground defeated, and will not move again. The lying on the ground is the same as the defeated animation stated above. The execution animation is also the same.  
+
+
+##### Lore and Stuff
+TBA
+##### Biological Implications	
+
+* **Breathing:** They have similar respiratory function as humans. 
+
+* **Feeding:** They are strictly carnivores, and dislike anything with plant in it. Their jawline is also filled with more canine teeth than any molar, and the digestion has also evolved to suite more carnivores need. 
+
+* **Hydration:** Water
+
+* **Digestion:** Their stomach acid is incapable of digesting plant based substances, due to a genetic illness or possible evolutionary reasons that scientists are yet to look at. They are only able to break down nutrients if given in meat form, and hence, their highly carnivores diet. The color of their large intestine is yellow instead of the regular brownish-red that humans have, and their small intestine is of white in color. 
+
+* **Reproduction:** The speicies of Yugona (Vitarwa) reproduce in similar manner to human beings, including giving birth. 
+
+* **Toxic Waste Disposal:** Similar to breaking down of food as humans, however, their urine is always red in color for reasons scientist are still investigating. 
+
+* **Thought Processes:** They are highly intelligent species, and after all the species that evolved after the war of 2051, they are the only ones who seem to have developed toilets (made of wooden sticks and twigs) and hygienes (as they have been seen making mixtures that resemble closely of a soap). Not only that, they seem to have developed theories of doctors and healing, however, it is still primitive in nature when compared to Irfakah. Despite such enhancements, they still haven't developed concepts of shelters, and nowadays mostly seem to be domesticated as soldiers by the species of Hir-fakhan-guwar-ti-amorei-oositwa-walekh-timam-chunibah-ito-tita-rekhmashmallaw-farkhwataqi (or alternatively Rutgoits). They have also been noticed on short terms forming societies, but the packs seems to disperse after a few cases of violence. One theory, suggested by scientist, is that they might've existed a few years before 2051, as part of early experimentation, and it is also believed, that Athena's daughter was a witness to such giant beast, whose height is believed to be 2 times the regular size of a Vitarwa. This early version, is still believed to exist somewhere in the world. Some theories claim, he is even capable of speaking human tongues.   
 
 
 
