@@ -4921,6 +4921,237 @@ TBA
 * **Thought Processes:** [No data exist on the scientist end.] 
  
 
+### Boss Of Stage 9 
+
+#### Jumangura, The King Of The Northern Shore 
+
+**Phase One:**
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/af614e16-a5d3-4aab-92c4-a92570c0e9ed)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d410b7ec-ce94-4975-b68e-cd24819a18c9)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/88a6f58c-ee78-43f3-a0d4-b245c24e14df)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f24cb77c-0b04-40eb-9d12-3bbb24b6a48b)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6ee87774-0a63-4d36-82c1-99e56cefe95a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e1b3311f-7bf1-4028-8f02-b62a679313d2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/788dfe0d-674f-41fd-89b7-bfebaec5b796)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/624d293d-5461-4712-8fd0-1de2b33d71e7)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3ad418a7-83f7-4ac5-8ada-b909cb8fc79a)
+
+**Phase Two:**
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0ff3436e-146e-4e3d-b8ec-47b96376dd93)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/caf980ec-0588-4eff-b092-c923d693ae98)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/61e18b55-3bf7-4fa9-8797-c98334a637d7)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f8087163-10bd-4288-b0c3-264b1c91f6f2)
+
+* **Name:** Jumangura, The King Of Northern Shore (Note: Jumangura has 101 aliases depending on who you ask. So I will list all 101 aliases later.) 
+
+* **Biological Name:** Isa-24 Panthera leo, Semi-Di-Petra Homo Sapien, Type-B Septa-Megatherium americanum
+
+* **Possibly Mutated From:** Lions, Humans, Giant Ground Sloth 	
+
+* **Lifespan:** believed to be 1000 years (data insufficient) 
+
+* **Age:** 30 years 2 days
+
+* **DOB:** August 6 2111
+
+* **Height:** 90 ft 9 inches (2766 cm or 27.66 meter) 
+
+* **Weight:** 181436.948 kilograms (400,000 lbs)
+
+* **Creature Type:** Large troll type, Shaved Lion type, Dead Zombie
+
+* **Enemy Type:** Boss Of Stage 9 (optional)
+
+* **Voice Type:** Reversed Screams of a lovecraftian entity in pain
+
+* **Stats (as stated in excel sheet) -**
+
+* **HP:** TBA	
+
+* **Stun:** TBA	
+
+* **Speed:**TBA
+
+* **Dmg (Normal):** TBA 
+
+* **Projectile Attack(Phase One):** Chest Tentacles
+
+* **Projectile Attack (Phase Two):** Pieces Of His Own Skin 
+
+* **Melee (Phase One):** Foot Stomps, Punches, Dash
+
+* **Melee (Phase Two):** His Own Artery (used as whip) 
+
+* **Status (After Effects):** Being Covered in Parasite (which acts as same as sticky projectile, making you immovable)  
+
+* **Weakness:** Flashlight Gun
+
+* **Resistance:** Spear Gun
+
+* **Descriptions:** A thick skinned, large, towering king, hailing from the land of Tuyakh (once Russia) who was once touted to take over the earth and said ego lead him to take out an expedition to conquer the earth. His species Hir-fakhan-guwar-ti-amorei-oositwa-walekh-timam-chunibah-ito-tita-rekhmashmallaw-farkhwataqi (or alternatively Rutgoits), are the largest hunters and reasons for the humans getting eradicated. They like crushing things in their wakes, and sometimes would even kidnap humans as a way of their meal. Jumangura's expedition that spanned five years, came to an abrupt end, when it was Foki-Umia, not even Zagara who defeated his entire force. His and his soldiers dead body was then taken by 
+
+##### Appearance
+
+###### Size:
+
+* Towering over at 90ft, he is the largest non-Zagara enemy we can see. 
+
+ 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0357d3d8-70e2-4cb7-ab9d-bfcd02075e6a)
+
+So by some calculation, the sprite would be **39 tiles** tall. 
+
+###### Skin:
+
+**Phase One:** 
+
+* In phase one Jumangura still has some skin left, which is of a faded purplish color. 
+
+The color code is this, but subject to change. 
+
+**#e3dbe5** 
+
+Link to palettes
+https://icolorpalette.com/color/916e99
+
+**Phase two:**
+
+In Phase Two, Jumangura removes his skin, revealing tentacle-looking **RED** arteries, and a red dripping skin. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/37c16314-dccf-473e-b0dd-95595a16b0c2)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a549f960-c977-47d0-83fd-1a4512f3373d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/73bd8e28-1005-413c-a2e3-53dcdf1cc002)
+
+
+###### Face:
+
+* Jumangura's face is a cross breed between a human/troll and a shaved lion. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/41a8dd5e-a473-4c9c-b9c6-13976ee95892)
+
+
+
+* He is dead when we meet him in the game, so his eye sockets and mouth are frothing with maggots pouring out of them. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/19503f1d-66fe-4458-9507-604e531c12c0)
+ 
+
+###### Torso:
+
+* His torso has arteries hanging around like tentacles, and resemble a banyan tree. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d32d900b-ae1b-49e2-87a2-6a9f235a7536)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/51c9b56c-21fe-46dc-8945-926283991c0f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9b18119b-f9a3-4879-800b-8c03cd26bb0c)
+
+
+* His torso gives of this feeling, that ONCE He was buff, but not has been starved. 
+
+BASICALLY it is **WIDE** but also thin. 
+
+So, using that Elden ring image again, but that's the closest I could get to explaining it. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7aacbfec-364c-47e6-a8cc-8194dee068a8)
+
+
+###### Behind:
+
+* He has a physique of an army man (or used to have) so out of all the monsters, he has the greatest standing posture, and so his spine doesn't protrude out much. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0b4fafb8-013e-41cb-b12e-9ba340603288)
+
+
+###### Legs:
+
+* **His dick was bitten off by Foki-Umia.**
+
+(I AM NOT ATTACHING AN IMAGE TO THAT. JUST DO THE ELDEN RING TROLL THING AGAIN. I GOOGLED IT OKAY. I GOOGLED THINKING I COULD FIND A NON-TRAUMATIZING VERSION OF IT. MAYBE A CONCEPT ART PERHAPS, OR A SCENE FROM GAME OF THRONES. BUT NO. NO. DO NOT EVER GOOGLE "CHOPPED OFF DICK". NEVER. 
+ 
+* His legs are well-built and they resemble that of a Giant ground sloth. Minus the Hair. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5f7acb07-6fe4-421f-b190-5c1b828dd6f7)
+
+* In Phase two, we can see his Gastrocnemius muscle (just above his achellis tendon) beating like a heart. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e968c364-fb9c-48e3-a4ce-a977e8cbd6db)
+
+![whatsaap-hearts](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b2dcd85e-268c-4e85-abc7-186f7a42b909)
+
+
+##### Enemy Behavior
+
+**PHASE ONE:**
+
+* When we first see Jumangura, he is sitting on a throne of caracasses, that was made by Zagara's priest (on Zagara's orders) as a way to mock him. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e3118422-e7ef-43bb-9dd1-9eb57d8f9d5e)
+
+This throne was made with the flesh of his fallen soldiers, and his own dick, that was chopped off, can be subtly seen amongst them (I leave the position to you).
+
+* When Zagara is done doing his dialogue, Jumangura gets up from his throne, and looks above, as if awaiting command from Zagara himself. The camera pans upward to show his maggot-covered eye sockets and mouth looking as if for some divine order. Then he looks down at Hestmor, and screams. 
+
+* In Phase One, if Hestmor is far away, he will rip open his chest briefly, so that his chest tentacles will reach all the way across the screen to hit Hestmor. (Dodging ways described later).
+
+* In Phase One, he usually relies on the tried and tested foot stomps, hand stomps, and even dashes at points for melee attack. 
+
+* When he is defeated in phase one, for a brief period of time, we will make the player think that he is executable. But as they play out the execution animation and Hestmor jumps, he will suddenly smack Hestmor across the screen and Hestmor will hit the wall on the side. 
+
+**Phase Two:** 
+
+* After the failed execution, he will get up, pull a Spider-Man 3, and remove his own outerskin. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/22732d4f-aff2-45a4-a5ea-6c4c77a217d7)
+
+* After removing his skin, he would put his hands together for a prayer, as maggots would keep dripping down from his eye socket and mouth. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c968e76c-c27b-41a4-ba8e-ac59b23322ab)
+
+
+* After which he would scream, and remove one of his own arteries from his chest. 
+
+* He would use this artery as whip for both melee (using it like a whip) and projectile (throwing it). 
+
+* When finally defeated, Hestmor will grab one of his arteries, and then would wrap it around his own throat, choking him until his eyes pop out. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/31ded742-2856-4aee-a6d8-34b64438098f)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ae6b7371-62d9-4176-85c8-872bff91cab9)
+
+
+##### Lore and Stuff
+TBA
+
+##### Biological Implications	
+
+* **Breathing:** Since humans fear these creatures the most, they have never been able to catch one a dissect them. But from their chest movement, it is believed that they possibly breathe in similar manner as humans.
+
+* **Feeding:** Omnivores but prefer meat.
+
+* **Hydration:** Water
+
+* **Digestion:** Insight into their inner digestion is lacking, due to one never being dissected.
+
+* **Reproduction:** FUCKING. FUCKING. ALL NIGHT LONG. THEY FUCK NEAR THE MOUNTAINS. THEY FUCK NEAR THE SEA. THEY FUCK IN THE FOREST. THEY FUCK IN THE DEBRIS. THEY FUCK NEAR THE NUCLEAR TOXIC PLANTS. THEY FUCK NEAR THE MARIANA TRENCH. OH LORD THEY FUCK ALRIGHT. AND HUMANS, WHENEVER THEY SEE THEM, THEY SEE IT IN ALL DETAIL.
+
+* **Toxic Waste Disposal:** POOP. Their poops can go as large as 10 ft long. Though, considering these creatures are actually on a good development cycle of producing a society, with hierarchies already existing, and them domesticating other species, they have shown signs of hiding their defecations in sand pits and other places, but they still mostly leave the 10 ft pile of shit for all the world to see. Thankfully, the degradation of their poop is apparently fast enough to disappear by the next day, but that doesn't mean the place they defecate at doesn't become a breathing hellhole for a few hours.  
+
+* **Thought Processes:** They are highly intelligent creature, so intelligent that it is believed they have not only formed their ideas about religion, sex, and war, but are also able to strategize through planning, and mate through normal social interaction. They have shown signs of forming communities, shame, hierarchy, and even their own ideas behind science and entertainment. Recent activities have also shown sudden interest in preserving their own history by engraving their tales on the rock. And if a rumor is to be believed, somewhere in the Eurasian Mountain, there may lie a Hir-fakhan-guwar-ti-amorei-oositwa-walekh-timam-chunibah-ito-tita-rekhmashmallaw-farkhwataqi (or alternatively Rutgoits), who refuses to eat meat and prefer to live with eating plant based food.   
 
 
 
