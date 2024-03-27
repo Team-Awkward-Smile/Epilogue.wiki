@@ -4777,6 +4777,150 @@ TBA
 * **Thought Processes:** They are highly intelligent species, and after all the species that evolved after the war of 2051, they are the only ones who seem to have developed toilets (made of wooden sticks and twigs) and hygienes (as they have been seen making mixtures that resemble closely of a soap). Not only that, they seem to have developed theories of doctors and healing, however, it is still primitive in nature when compared to Irfakah. Despite such enhancements, they still haven't developed concepts of shelters, and nowadays mostly seem to be domesticated as soldiers by the species of Hir-fakhan-guwar-ti-amorei-oositwa-walekh-timam-chunibah-ito-tita-rekhmashmallaw-farkhwataqi (or alternatively Rutgoits). They have also been noticed on short terms forming societies, but the packs seems to disperse after a few cases of violence. One theory, suggested by scientist, is that they might've existed a few years before 2051, as part of early experimentation, and it is also believed, that Athena's daughter was a witness to such giant beast, whose height is believed to be 2 times the regular size of a Vitarwa. This early version, is still believed to exist somewhere in the world. Some theories claim, he is even capable of speaking human tongues.   
 
 
+### Boss Of Bonus Stage 8.5 (New Game+)
+
+#### Morrikan
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9d0fe1fa-4477-4c69-b844-0e6ce0ecfbce)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a4e2e686-9f89-4726-88f4-3b77ed82a272)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/24d6d966-ba42-41ae-9fff-7a0b9126dea8)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ead8eff3-9d4e-4b15-8050-cfbc15748cbc)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2770fcd4-e899-4cb9-9b59-06f1e12d9150)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3d14eb4a-c04a-4a69-b784-aae4a21a76fa)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7b9aaf27-b45f-49d4-be94-2870af24e2a7)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8695461a-9b1f-4ef6-95dd-86c11ac38622)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/850be013-e2ca-4607-a401-5b812acbc409)
+
+
+
+* **Name:** Morrikan 
+
+* **Biological Name:** None Given (Yet to be discovered by Humans)
+
+* **Species:** Sea Sub-species of Boitata (Presumed) 
+
+* **Lifespan:** 2500-3000 years
+
+* **DOB:** Somewhere believed to be around 500-1000 BC
+
+* **Age:** Unknown
+
+* **Height:** 70 ft 4 inches (2143 cm)
+
+* **Weight:** 2000000 kilograms (2000 tons)
+
+* **Creature Type:** Large water-spitting snake 
+
+* **Enemy Type:** Bonus Boss (also serves as a stage of his own when you go into his stomach) 
+
+* **Voice Type:** Large gnarly snake hiss
+
+* **Stats (as stated in excel sheet)-**
+
+* **HP:** TBA	
+
+* **Stun:** TBA	
+
+* **Speed:** TBA	
+
+* **Dmg (Normal):** TBA 
+
+* **Status (After Effects):** None 
+
+* **Weakness:** None (The boss is melee only)
+
+* **Resistance:** None (The boss is melee only) 
+
+* **Descriptions:** The long fabled species of Boitata had roamed the earth, but for long, even after the war, the tales of them existing continue to roam the earth. While most believe, that Boitata as a legend only breathes fire. A recent fable is to be believed, that a water spitting sea version of Boitata, dubbed Morrikan, may also exist. But does it? 
+
+
+
+#### Appearance
+
+##### Size:
+
+* In size they are 70 ft tall, and almost towers over the entire screen. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b31414d1-0b0d-4366-ae1e-5725c6112661)
+
+
+##### Skin:
+
+* It is covered in white scales with stripes of blue scales running across its edges. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3643fa10-3b35-4812-b8e2-9a37bc942a19)
+
+
+##### Face:
+
+* To be honest, you are free to experiment here. But, here's the face that comes to my mind whenever I think about it. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/021728ed-53eb-4534-817c-c7eb2e832eb6)
+
+But considering we are making it a subspecies of Boitata, this face might be more accurate. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d16d8e22-3a4e-4cf4-b5a8-a21ff42481bd)
+
+ 
+##### Torso:
+
+* Similar to this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/631c20bd-6a5d-442b-a1aa-d6ddb905df0a)
+
+However, since it is a white snake with blue stripes...DON'T FORGET THE BLUE STRIPES. 
+
+
+##### Behind:
+
+* May add a little dilpphosaurus type scales on the behind that colored blue. But that is optional. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5e69295a-75a2-49f4-8d2e-1f464f5da8cd)
+
+or like godzilla, 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9882c747-adfb-4e5d-b241-0676925dffe3)
+
+ 
+#### Enemy Behavior
+
+* When it first emerges out of the water, it eats up Hestmor. Starting the stage inside his stomach. 
+
+* When the stage is complete and Hestmor has reached its stomach, it will spit Hestmor out, starting the boss battle. 
+
+* The boss battle is melee only. So every time Morrikan gets punched, it smacks across the screen and to the other side. 
+
+* When fell, Hestmor will round-house kick Morrikan, and it will fall back into the sea.  
+
+#### Lore and Stuff
+
+TBA
+
+#### Biological Implications	
+
+* **Breathing:** [No data exist on the scientist end.] 
+
+* **Feeding:** [No data exist on the scientist end.] 
+
+* **Hydration:** [No data exist on the scientist end.] 
+
+* **Digestion:** [No data exist on the scientist end.] 
+
+* **Reproduction:** [No data exist on the scientist end.] 
+
+* **Toxic Waste Disposal:** [No data exist on the scientist end.] 
+
+* **Thought Processes:** [No data exist on the scientist end.] 
+ 
+
 
 
 
