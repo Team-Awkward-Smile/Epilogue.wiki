@@ -790,7 +790,7 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
 #### Icarasia
 
-**First Draft Concept Art By Skaers:*
+**First Draft Concept Art By Skaers:**
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/271e3efe-a533-4321-82cf-01885f104056)
 
 
