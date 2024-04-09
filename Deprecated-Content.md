@@ -468,3 +468,81 @@ Some more images, for any alternate explorations of the legs.
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6c9edfd8-511b-40c4-9d65-b17957930173)
 
+
+# Used Reference Images For Moss Plant Of Guwama 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/91882e4b-0ca9-4eaf-958b-c7a4309b7eb1)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9904c2ba-3ba9-4b64-8988-860dea9e8a0d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/64c850f9-b0b6-4d21-9a9f-b97a93046649)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6715bc71-04dd-4d36-862d-867fdd7ba27e)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5c5cc483-2bf6-492b-a803-7952b8b98286)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0b0dcad5-c4cb-4e7c-8aac-a3093728bcb1)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d6bfba8f-af71-4999-8be9-baf8ecb72b0b)
+
+## Appearance Reference For Moss Plant Of Guwama
+##### Appearance
+
+###### Size:
+
+* The plant is medium in size, and is no bigger than two tilesets of a of a background tile. Basically slightly bigger than this....
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/91882e4b-0ca9-4eaf-958b-c7a4309b7eb1)
+
+but still not terribly big. 
+
+###### Skin:
+
+* Its skin texture is kind of a mixture between that of an froghopper and a dracula simia. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/094c6d2a-7166-43af-9511-a0475b69c561)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e7ffa2cc-6a6c-4ecb-b6d3-f3edc383b5be)
+
+
+###### Face:
+
+* The face has giant wide smile, however, contrary to popular horror tropes, including many other enemies shared here, all of its teeth are not incisors or canine teeth. For this one, since this plant is not interested in eating anyone's flesh, and just busy doing photosynthesis and chill, it has all molar teeth. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ad20789e-401e-4c3d-9f5f-812ea3cbb0a0)
+
+And none of them are a perfecet molar teeth, as they are more, like decayed teeth. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7f9f197c-a9c8-4400-bbe1-71cdee78432a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/94c8e420-f8a2-4dcf-8133-979e13178d68)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/206553a9-f69a-4435-b1ed-b45360f63fb2)
+
+These teeth are less there for any sort of biting or eating, and more there for producing and solidifying the Cuckoo spit that Froghoppers produce in the real life world. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0fcf0df0-2324-400d-9453-7136c7463184)
+
+This spit is solidified into a ball, and resembles almost a diamond. For example, here is an image from Recore. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/65c384fd-a196-422d-ad6e-1fcce120c186)
+
+
+* It posses the eyes of a Froghopper.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cc223ce4-abe5-4bb2-9531-a5f72ebafe63)
+ 
+ 
+###### Torso:
+
+[No Torso, the face is the torso.]
+
+###### Behind:
+
+[The face is the behind. So same texture of skin. And it isn't going to be important anyway, since this is a background environment enemy, so it is stationary the entire time.]
+
+###### Legs:
+
+* No legs, but again, some roots would be there at the side of the body. Maybe something like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b6649fe9-e33f-4424-ab00-146d356f96bc)
