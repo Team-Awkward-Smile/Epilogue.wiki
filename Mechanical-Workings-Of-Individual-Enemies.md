@@ -107,8 +107,8 @@
   - [ ] Slow Glory Kill
 
 - [ ] Growl Mechanics In Relation To Vafa' Keleth (timing subjective to change in relation to the testing):
-  - [ ] The Growl at full health or 3 HP or higher, the lower growl, Vafa' Keleth stops its attack for 0.6 seconds.
-  - [ ] The Growl at 2 HP, the medium growl, Vafa' Keleth walks backward while huffing in anger. Said walking backward may last for 1 second. 
+  - [x] The Growl at full health or 3 HP or higher, the lower growl, Vafa' Keleth stops its attack for 0.6 seconds.
+  - [x] The Growl at 2 HP, the medium growl, Vafa' Keleth walks backward while huffing in anger. Said walking backward may last for 1 second. 
   - [ ] The Growl at 1 HP, the high growl, makes Vafa' Keleth walk backwards while huffing in anger for 0.4 or 0.6 second, and then it rushes in anger towards Hestmor to give a similar punch that it attempts to give when Hestmor fails a glory kill animation, but without all the blinking.   
  - [ ] Health Depletion: 
       - [ ] Death by gunshot: Cue normal death animation.
@@ -118,17 +118,17 @@
     - [ ] Death by Melee: Glory state is activated, so three possible cues: 
             
              
-       - [ ] Death by Slow Glory kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue slow glory kill animation. More ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate. 
+       - [x] Death by Slow Glory kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue slow glory kill animation. More ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate. 
              
              
-       - [ ] Death by Fast Glory Kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue fast glory kill animation. Less ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate.  
+       - [x] Death by Fast Glory Kill: If under its stun state, say hypothetical 3-4 seconds, another melee is performed, and slow glory kill is performed, then cue fast glory kill animation. Less ammo is achieved upon gun extraction. Value to be specified, but currently, testing values are allowed. Cue disintegration or depletion animation, sprite cannot be harmed as the dead npc disintegrate.  
             
              
-       - [ ] Death if Glory Kill not performed: 
+       - [x] Death if Glory Kill not performed: 
 
-         - [ ] Cue normal death animation if gun. 
+         - [x] Cue normal death animation if gun. 
 
-         - [ ] Cue execution if melee. 
+         - [x] Cue execution if melee. 
 
 - [ ] Damage Taken (Hypothetical): 
   - [ ] Normal Gun Attack (No Death): Will face knockback and slide back a little for 0.3 seconds. Then attempt to get closer to Hestmor. 
@@ -136,9 +136,9 @@
   - [ ] Normal Melee Attack (No Death): Will be unable to move for 0.2 seconds, but will then continue its attack like normal. No knockback. 
   - [ ] Melee Damage During Growl Periods: They work on multipliers to normal melee attack.  
 
-- [ ] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
+- [x] Glory Kill State: Hypothetically, let's say if health is below 25%. Will blink for 3-4 seconds and be unable to move. Cue stun animation. If either slow or fast glory kill not performed then: 
         
-  - [ ] Attempt to shoot a large gust of fire at Hestmor on all 8 directions, that is double or triple the fire intensity of its current projectile attack. 
+  - [x] Attempt to shoot a large gust of fire at Hestmor on all 8 directions, that is double or triple the fire intensity of its current projectile attack. 
        
 </details> 
 
