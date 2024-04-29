@@ -67,33 +67,6 @@ Set in the far future, where humanity has perished, and now new breed of creatur
 
 **Description:** Hestmor is a creature with a somewhat cat like face, that is skinny to the core and possess not a single strand of hair. She is completely skinny, and spends most of her time in her large blood vein nest eating whatever passes by and gets stuck in them. She appears tall by human standards, and possess sharp claws and strong arms that can pierce the body of its target in one go. It also possess suprisingly athelectic legs, and have a femur bone in the legs that 1.75x times bigger than a normal human being. It is also capable on walking on all four.  
 
-### Appearance
-#### Front End
-* Its skin is falling is soggy and white/grey in color. There are blood spots all over it, as the game begins with it chomping down on a caught prey. 
-* On its chest, faint veins and appearance of her heart could be made out. While the heart is not popping out nor is it part of a skeleton, its chest skin is thing enough to make the entire shape and faint reddish-brown colors of the heart stand out. 
-* Its face almost resembles a cat, but it also resembles the russian sleep experiment dude and the pan's labyrinth monster. (As show in the photos and that shitty sketch of it I drew.)
-* Lungs are also visible, when it exhales. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e816fbff-5cad-40d5-a7df-409484717ce2)
-
-
-* Hestmor have giant claws, and blue & red veins can be seen running all over them. There are also scratch marks on the back of her arms, suggesting years of hunting and being hunted. The claws somewhat resemble the claws of a wolverine, but also the claws of the tyrant. (The image was shown above, but re-sharing the tyrant above, just to save time in scrolling up again.)
-
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b6d671dd-175c-4a67-9f8b-a77035c14f57)
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b9deeef4-e7c1-4275-a6e3-39241a04aa29)
-
-* Outside of the femur fact I mentioned in description, currently I have no special thoughts on how it's feet may look like from the front end. Open to suggestion here. 
- 
-#### Back End
-* The backside is soggy like an old woman. Veins can also be seen popping out from there, though, still not piercing the flesh. There is also a butt. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4ddce1a9-5eec-446c-99da-78a518a9fa17)
-
-* At the back side of the near the Calcaneal Tendon, a wound is open, and whenever Hestmor runs, a bone from inside comes out and goes in from that wound. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d3cef63f-8ee0-4c6b-9651-74d051f6423a)
-
 ### Creature Behavior and Animations
 
 * (Possible animation/sound pitch) If a Tupois is nearby, then it will growl. 
