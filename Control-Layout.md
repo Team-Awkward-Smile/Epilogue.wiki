@@ -24,8 +24,8 @@ Actions | Retro   (PC) | Modern   (PC) | Retro      (Controller) | Modern   (Con
 Melee (Swipe Attack) | Left Ctrl | Mouse Click 1 | Square | R1 | ✔️
 Melee (Slow/Deep Glory Kill) | Left Ctrl (when near an enemy in glory   kill state) | Mouse Click 1 (when near an enemy in   glory kill state) | Square   (when near an enemy in glory kill   state) | L1   (when near an enemy in glory kill   state) | ✔️
 Melee (Fast Glory Kill) | X (Keyboard) (when near an enemy in glory   kill state) | Mouse Click 2 (when near an enemy in  glory kill state) | Circle   (when near an enemy in glory kill   state) | R1   (when near an enemy in glory kill   state) | ✔️
-Pick Up Gun / Drop Gun | X (Keyboard) | Mouse Click 2 | Up (D-pad) | Triangle | 
-Growling | X (Keyboard) | Mouse Click 2 | Up (D-pad) | Triangle | 
+Pick Up Gun / Drop Gun | X (Keyboard) | Mouse Click 2 | Up (D-pad) | Triangle | ✔️
+Growling | X (Keyboard) | Mouse Click 2 | Up (D-pad) | Triangle | ✔️
 Shoot Gun | Left Ctrl | Mouse Click 1 | Square | R1 | ✔️
 Aim Upwards | W | Mouse Aiming Up | L1 | Right Analog Up | ✔️
 Aim Downwards | S | Mouse Aiming Down | R1 | Right Analog Down | ✔️
