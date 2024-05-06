@@ -575,3 +575,111 @@ This spit is solidified into a ball, and resembles almost a diamond. For example
 * No legs, but again, some roots would be there at the side of the body. Maybe something like this. 
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b6649fe9-e33f-4424-ab00-146d356f96bc)
+
+
+# Vafa' Keleth Appearance Description
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d66dd793-4bc9-45db-af5e-fd5dbc378d90)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/624d40c9-a4af-4d94-8b67-6cb290f070c8)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2bcae42b-7eef-4a4a-ad53-ea7e2eb07b7a)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/67cbf2fb-0063-41ba-aa39-0a58b2188351)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/477991e0-6759-4b2d-b682-eba34a944dfd)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ba05eb95-ece3-48a6-8f9e-4de79564c9a1)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cb7ff2ed-af20-47af-8291-eac17988b328)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b2787baa-1b2d-4fe2-b26b-19f8c392ff50)
+
+
+##### Appearance
+###### Size:
+
+* They are 7ft 5 inches in high, and so they have a body builder mass to them. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/751cc89f-832f-49f1-b73b-a2236bc9ffd0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bc772485-f6c1-4257-83eb-be83b1cf6865)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/51df7459-a52f-4e85-a6bf-a438e09c3687)
+
+
+
+###### Skin:
+
+* Their skin is the most peculiar thing ever. First of all the texture of their skin is similar to that of a snail. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a8876f18-3b47-466f-95cc-09ccd5049f01)
+
+
+* Second, comes the veins. Now, when I say fiery veins, you may think of something like magma or lava coming out of its cracks, like Primal Gourdon from Pokemon. But the idea I have is slightly different. So, if you can see above in the snail skin texture, there are obvious cracks in between, so in those cracks, would run exoskeleton network of veins. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d53eeed3-1e56-482e-a9a3-c93562180ac0)
+
+And you know that phenomena, where you pass the the flashlight light on hand.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b6045f08-674f-41a6-9c05-62b938cbd767)
+
+Well, the veins would shine to a similar color of that Neon like thingy. 
+
+* Whenever he is breathing fire, said veins would then light up to resemble an actual lava or something. Basically, when he is not breathing the veins look like the above image, and when he is, it looks like the texture of a bright lava.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/353263a5-7fa1-4dd7-8432-feaec83a8670)
+
+
+###### Face:
+
+* Their face has a goat like structure to them, include possible horns (though I would like to see if there is any rooms for making the horns more unique) but it the mouth area also have elements of the very first image I shared here. Let me reshare.
+ 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d66dd793-4bc9-45db-af5e-fd5dbc378d90)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d7aeb8ce-e302-4574-9ab7-7720723f6429)
+
+
+* This may come in handy for an area that I have in mind, where Vafa' Keleth would be prisoners, and so they would facing forward towards the camera and breathing fire as obstacles, but the inside of the mouth of Vafa' Keleth resembles a lot like the inside of the ass of a Bombardier Beetle mixed with the mouth of a Leatherback Turtle. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/afdda38b-24f4-4e30-b171-9ab00e9269fc)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7164f839-7b53-43de-aa75-2b42b8834be2)
+
+###### Torso:
+
+* As mentioned in the skin section, it has a like an exoskeleton network of shining veins, and the slimey texture, six pack abs, torso will obviously be the same. 
+
+* Though around his abs, the veins shine the brightest in either of stale or breathing fire condition.  
+
+
+###### Behind:
+
+* The behind is also an interconnected veins of network, however, an idea I had was to have a central point, where the veins would go to and then dig themselves inside its skin. Since, surviving on pure exoskeleton veins is impossible, these would the meeting point for the exoskeleton veins and endoskeleton veins, as the veins root themselves like a tree root. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9c055d6b-d1b0-4752-be99-fcb0430db17f)
+
+The idea behind said mechanism, is that the veins in its exoskeleton, are the veins that contain the hydroquinones and hydrogen peroxide that are an evolution from the Bombardier Beetle.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/80e53f36-e282-4fe9-bab4-7aa83c46caaa)
+
+They contain said liquids, while the inside of his skin, there is a central point that contains a unique combustible hydrocarbon liquid called Jerosenum, which have similar properties and somewhat of a similar chemical bond structure as Kerosene. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/92d20b3a-f9ba-431d-95a5-098f83bf3f56)
+
+This is in an isolated condition, so they don't burn, but whenever they wish to breathe fire for self defense mechanism, a value connecting their endoskeleton veins opens up to the exoskeleton veins, while another endoskeleton vein closes up, to prevent hydroquinones and hydrogen peroxide getting inside their endoskeleton veins. So a small amount of Jerosenum escapes and mixes in with the liquid of hydroquinones and hydrogen peroxide and finds a catalyst in exposure, which is then sprayed out, giving an effect like those stunt performers you may seen. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/77c48835-c9b4-42b5-a9cc-1394d388ea49)
+
+This is another reason why they are not resistant against the fire gun, which is extracted from their own body. While the fire gun is not their biggest weakness, water gun/Machine Gun is, still The thing is, if you fire with the fire gun, it will increase the body temperature, which may have an effect of that inner protective wall of the endoskeleton veins bridge that prevents hydroquinones from entering the isolated Jerosenum veins melts, resulting in the Jerosenum mixing with the hydroquinones and hydrogen peroxide, killing them from inner burning.
+
+However, to provide explanation for why the water gun extracted from an later enemy is the most lethal to them: the reason is that that water gun is extremely cold, and Vafa' Keleth has a really feeble freezing temperature, especially when it comes to their exoskeleton veins. So when a water gun is used, it freezes their exoskeleton veins and the liquid inside them, resulting in a sensation of what, many knows as, INNER DROWNING.      
+
+And for a creature whose body temperature requirements are high, inner drowning is the most lethal thing they can get, as it results in mostly immediate deaths. 
+
+###### Legs:
+
+* I am just gonna leave this image here, and not say a single word. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4d341ac7-52eb-44e5-ae98-665f635e928b)
+
+
