@@ -20,7 +20,7 @@ Will add any extra bonus content here for backup and reminding purposes this pag
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5dd8ed11-f60e-4cdb-b4fc-dbca959d404e)
 
-# Tufu-Khamun (Dung Gun) initial concepts 
+# Tufu-Khamun (Dung Gun) initial concepts by Skaers 
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1f93cc63-ec5a-46f5-8613-a4102a5f1694)
 
