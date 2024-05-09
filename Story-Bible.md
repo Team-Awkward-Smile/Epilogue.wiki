@@ -854,7 +854,7 @@ With a three year old Yuna and 23 other crew members, Ahab lead a secret campaig
 
 * **Reproduction:** Pee-pee goes into vee-vee and then mother lays eggs. Typical fly shit. 
 
-* **Toxic Waste Disposal:** Their body is able to metabolise the toxic waste in such a manner, that they escape as perfectly spherical dung balls. 
+* **Toxic Waste Disposal:** Their body is able to metabolise the toxic waste in such a manner, that they escape as perfectly spherical dung balls. However, these dung balls are not solid for long, as upon any impact, they turn gaseous and are released into air. 
 
 * **Thought Processes:** When not in Zagara's control, they are capable of forming societies and even form hunting parties to gather food or water. They also share stuff and the mother-father paring has been seen being present for the offspring till its maturation. However, no hierarchical system has ever been observed in them, as they all seem to wander here and there in flocks or grounds, without anyone ever looking a leader.
 
