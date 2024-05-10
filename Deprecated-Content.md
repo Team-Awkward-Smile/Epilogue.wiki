@@ -683,3 +683,25 @@ And for a creature whose body temperature requirements are high, inner drowning 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4d341ac7-52eb-44e5-ae98-665f635e928b)
 
 
+# VAFA' KELETH WEAPON
+#### Cosmetic Appearance Of Hestmor With This
+
+* Hestmor will wrap the intestines around her chest, as if wearing a baby carrier. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/498d892e-39e8-46b0-8b1b-3b39895b4468)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bdbdc7ce-30a3-4692-ada4-19ec15b4f42a)
+
+
+* The stomach pouch of Vafa Keleth is divided into two segments -- connected by a bridge (more in the body part sections), and acts as a middle part(s) of the gun, is where her large hand will provide support to the gun. Every time the player presses the shoot button, Hestmor will squeeze the pouch behind the bridge. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4358e801-9546-470c-b549-5c0b39e01652)
+
+And the stomach pouch ahead of the bridge will glow neon red. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/45d5267e-d891-46ae-8b2d-fa7856aa17e7)
+
+* From her shorter hand, Hestmor will hold the pipe of the flamethrower like hose. It acts as the muzzle of the gun. The fire comes out with some obviously discussed before droplets. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8d872617-376e-45d0-8646-cedf15dd3c7d)
+
