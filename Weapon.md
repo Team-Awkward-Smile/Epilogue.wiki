@@ -114,13 +114,14 @@ So as stated before, there are two gun extracting animations. Fast Glory Kill an
 
 ### Vafa' Keleth Weapon - Lebly Kischauf (AKA, The Flame Gun/The Fire Gun/The Flamethrower)
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0b366b7d-4ea2-4f3f-84f0-c71c4df6da58)
+**First Draft concepts of Lebly Kischauf before and after firing:**
+BEFORE FIRING:
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d86db2a5-c141-4d8e-b479-9e7968195e78)
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/31b83d58-b83b-4282-9cb6-98b67774b0a3)
+AFTER FIRING: 
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/61abfbee-83bc-4666-9096-c9bde357bf49)
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/82952a2d-a835-40ba-9cd1-67214e7ef89b)
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/01214692-9592-4af2-a5ce-267f11d99c1e)
 
 
 * **Real Life Gun Counterpart:** M1A1 or any flamethrower I guess. Kind of doesn't matter because we literally shooting flames from a creature's stomach. 
@@ -135,26 +136,7 @@ So as stated before, there are two gun extracting animations. Fast Glory Kill an
 
 * **Special Note:** When out of bullets, instead of just being able to be thrown normally, the gun will catch on fire, as we will see the bridge gaps between the two pouches break.
 
-#### Cosmetic Appearance Of Hestmor With This
 
-* Hestmor will wrap the intestines around her chest, as if wearing a baby carrier. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/498d892e-39e8-46b0-8b1b-3b39895b4468)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bdbdc7ce-30a3-4692-ada4-19ec15b4f42a)
-
-
-* The stomach pouch of Vafa Keleth is divided into two segments -- connected by a bridge (more in the body part sections), and acts as a middle part(s) of the gun, is where her large hand will provide support to the gun. Every time the player presses the shoot button, Hestmor will squeeze the pouch behind the bridge. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4358e801-9546-470c-b549-5c0b39e01652)
-
-And the stomach pouch ahead of the bridge will glow neon red. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/45d5267e-d891-46ae-8b2d-fa7856aa17e7)
-
-* From her shorter hand, Hestmor will hold the pipe of the flamethrower like hose. It acts as the muzzle of the gun. The fire comes out with some obviously discussed before droplets. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8d872617-376e-45d0-8646-cedf15dd3c7d)
 
 
 #### Body parts of Vafa' Keleth utilized
