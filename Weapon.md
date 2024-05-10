@@ -115,10 +115,14 @@ So as stated before, there are two gun extracting animations. Fast Glory Kill an
 ### Vafa' Keleth Weapon - Lebly Kischauf (AKA, The Flame Gun/The Fire Gun/The Flamethrower)
 
 **First Draft concepts of Lebly Kischauf before and after firing:**
+
 BEFORE FIRING:
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d86db2a5-c141-4d8e-b479-9e7968195e78)
 
+
 AFTER FIRING: 
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/61abfbee-83bc-4666-9096-c9bde357bf49)
 
 
