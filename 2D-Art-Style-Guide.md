@@ -34,3 +34,10 @@ Backgrounds can be exported as either JPG or PNG. If no transparency is needed, 
 
 ### Object Sprites
 If the object is static, just export it as a PNG. Otherwise, follow the same rules as Character Sprites
+
+
+# In-betweener guideline 
+
+* Main Sprite Artist makes 1st frame, middle frame, and last frame. 
+
+* The inbetweener adds frame in between. 
