@@ -1,12 +1,24 @@
 # Stage 1 - Hestmor's Nest 
 
-## Stage 1 look concept art 
+## Stage 1 Hestmor Nest Concepts by sen
 
-[TO BE ADDED]
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ffb87b01-348e-41b3-b639-47c8e67a79f0)
 
-## Stage 1 - Joint Outline Of All Rooms (Prototype)
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ec8e10f7-d24a-4648-832f-62e46606d23c)
 
-[TO BE ADDED]
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1fa4574e-8a6b-48f8-b779-3a8c847bb247)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6f07b14e-e041-495d-b8a6-5f37c495b1d8)
+
+## Stage 1 Item Summary concept by sen
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6078a9f8-dc71-45fb-98af-7840707d462a)
+
+
+## Stage 1 Ceilings And Walls concept by sen
+
+[TBD]
+
 
 ## Stage 1 - Room 1 
 The first room, just comprises of Hestmor's Nest, as it is. It is mostly a walking and melee room, as Hestmor doesn't get the very first weapon until the second room. The details of the actual "Hestmor's Nest" is provided below. 
