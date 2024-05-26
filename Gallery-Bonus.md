@@ -24,4 +24,7 @@ Will add any extra bonus content here for backup and reminding purposes this pag
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1f93cc63-ec5a-46f5-8613-a4102a5f1694)
 
+# Hestmor And BOB art made by mintbiscuits 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5115f089-9769-4b73-91ea-0d5bee26ea0e)
 
