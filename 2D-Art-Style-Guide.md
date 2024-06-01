@@ -13,7 +13,8 @@ At behest of lead artist mint, for now, we have a 3-5 shade of different color, 
 * Maintain symmetry where possible. 
 * 200ms sprite frame speed. 
 * 3-5 shade limit (not manditory but try to maintain if possible).
-
+* 8 Frames Per Animation (Normal). 
+* For Euyor Boss Fight Of Stage 1 : 10 frames. 
 
 ## Guidelines to Exporting 2D Sprites To Godot 
 Each kind of sprite must follow the rules below, but regardless of type, all sprites must follow a few guidelines:
