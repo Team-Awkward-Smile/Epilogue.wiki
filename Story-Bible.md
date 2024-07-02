@@ -1171,6 +1171,12 @@ The Gun that is extracted from this monster, is without a doubt, the fire gun or
 
 #### Euyor, Of Para Viphketh
 
+**Phase 1 First Draft Concept Art By Skaers:**
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/179fe841-2ba2-4eef-afc6-2821759e99bb)
+
+
+
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/761451e4-7419-4c74-ab85-2eb8e9c67226)
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/06f490a6-f49e-4dc8-992f-0e529c7a84f0)
