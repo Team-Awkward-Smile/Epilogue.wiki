@@ -2478,6 +2478,13 @@ I am just going to tell the lore reason for this, these plants have homo sapiens
 
  #### Jovam, Of The Ice And Flowers 
 
+**First Physical Sketch Concept Draft By mintbiscuits** 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4ab77b25-a958-4717-88cd-5b441ac66695)
+
+
+
+
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5d7f794c-8abc-4c22-ad9f-7ef6b4185f27)
 
