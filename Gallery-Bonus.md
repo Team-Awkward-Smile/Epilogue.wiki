@@ -28,3 +28,11 @@ Will add any extra bonus content here for backup and reminding purposes this pag
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5115f089-9769-4b73-91ea-0d5bee26ea0e)
 
+# Hestmor And Spider-mother Anime Girls First Draft 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/08bd7bc7-e127-49ee-8711-8613dcc2a3f7)
+
+# Jovam Initial Sketch 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ada32281-002b-43f4-8952-e01bd075e6e0)
+
