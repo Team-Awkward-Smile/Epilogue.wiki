@@ -16,7 +16,7 @@ Slide    (Note: If Direction Button are not pressed, then Hestmor will slide wha
 Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up | ✔️
 Crouch (Note: Happens when Hestmor doesn't hold any weapon) | Down Arrow | S | D-Pad Down | Analog Down | 
 Squat (Note: Happen when Hestmor is holding a weapon) | Down Arrow | S | D-Pad Down | Analog Down |
-Crawl (Note: Happens when Hestmor doesn't hold any weapon) | Down Arrow + Directional | S + Directional | D-Pad Down + Directional | Analog Down + Directional |   
+Crawl (Note: Happens when Hestmor doesn't hold any weapon) | Down Arrow + Directional | S + Directional | D-Pad Down + Directional | Analog Down + Leaning on the direction to go |   
 
 
 ## Combat
