@@ -14,7 +14,9 @@ Run Forward    (Left Side) | Shift + Left Arrow | Shift + A | X + D-Pad Left | L
 Jump | F | Space | Triangle | X | ✔️
 Slide    (Note: If Direction Button are not pressed, then Hestmor will slide whatever direction his sprite is facing to) | Space | F | Circle | Circle | ✔️
 Cancel Slide | Up Arrow | W | D-Pad Up | Analog Up | ✔️
-Crouch | Down Arrow | S | D-Pad Down | Analog Down | ✔️
+Crouch (Note: Happens when Hestmor doesn't hold any weapon) | Down Arrow | S | D-Pad Down | Analog Down | 
+Squat (Note: Happen when Hestmor is holding a weapon) | Down Arrow | S | D-Pad Down | Analog Down |
+Crawl (Note: Happens when Hestmor doesn't hold any weapon) | Down Arrow + Directional | S + Directional | D-Pad Down + Directional | Analog Down + Directional |   
 
 
 ## Combat
