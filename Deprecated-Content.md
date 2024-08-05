@@ -77,6 +77,35 @@
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/48120d07-7caa-4238-98a9-8251d70c20e9)
 
+# Appearance Description Of Captain Ahab 
+##### Appearance
+* Captain Ahab is a muscular man in his 50s. He was a military veteran, so he has built body.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1c15e09a-fd94-4b1b-8661-9ecc96b40836)
+
+* He has a giant old scar across his face, courtesy of his encounter with Cremos, 8 years ago from the current timeline. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/89a57143-d423-457d-95ed-df8553f9400e)
+
+* Like this image of Keanu Reeves, his hair are mostly black, but you can make out white strands on them. Same thing goes for his beard.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b234f6da-366f-4c9c-ad39-041f6a31f876)
+
+*  His hand suggests that he had done a lot of manual labor in his life time. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2aa47f9c-d930-47b6-9032-168be279b2f3)
+
+* His uniform suggests a high ranking in military, though it is at this point 20 years old, and is very BADLY maintained. So the patches are all off, there are stands of hair and dandruff on it, some parts of it are torn apart and patched manually with other clothes, and some parts of it are just plain missing. The bottom image is of how a well maintained military uniform may looking like. You have to ruin it! 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f2e55abd-b8f6-48b9-9b2a-9f9711d8dba1)
+ 
+
+
+
+
+
+
+
 
 # Used Reference Images Of Yuna's Pod
 
