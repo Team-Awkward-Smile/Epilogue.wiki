@@ -486,14 +486,12 @@ Now, there is another, rather unique gender to tupois called Killforesta, and th
 * Thought Processes: As observed by humans, Tupois have shown signs of panic and fear, when attacked, and they are attracted to honey a lot. However, "higher emotions" like joy, somber, or existential crisis, have been debated among the few scholars that have survived the apocalypse.     
  
 ### Captain Ahab 
+ **First Draft Concepts By mintbiscuits:**
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/07a8ab9a-ccbc-403f-9533-eb6d113358d9)
+![image](https://github.com/user-attachments/assets/8154e9c7-be08-46d1-9ee8-b34c5498c357)
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/eba2c293-391d-4524-a3b4-734b551e5644)
+![image](https://github.com/user-attachments/assets/17b10406-da81-4ac3-930c-b240700049c9)
 
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bb7b1ef6-2d9d-4d98-bebe-9212516dd3c8)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/decdd1a3-b938-46f3-a6b9-7abf4482215b)
 
 
 **Full Name:** Captain Ahab (real name unknown)
