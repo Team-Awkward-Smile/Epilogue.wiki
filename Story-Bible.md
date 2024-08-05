@@ -540,29 +540,6 @@ Now, there is another, rather unique gender to tupois called Killforesta, and th
 
 * I do have plan of maybe adding a photo CG of him with Yuna as a collectible or unlockable, but even if we go with it, that is something for later stage. Currently, his dead body is the one in the question here, since the entire story of Captain Ahab plays out in reverse. In that, the player finds Captain Ahab's diary entry #12 in the first stage (where he died), and his diary entry #1 in the last stage. So, in order for this play out in reverse (which makes sense for the story parallel, as Hestmor is venturing **out**, while Ahab was venturing **in**), we will need his dead body first and foremost. 
 
-##### Appearance
-* Captain Ahab is a muscular man in his 50s. He was a military veteran, so he has built body.
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1c15e09a-fd94-4b1b-8661-9ecc96b40836)
-
-* He has a giant old scar across his face, courtesy of his encounter with Cremos, 8 years ago from the current timeline. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/89a57143-d423-457d-95ed-df8553f9400e)
-
-* Like this image of Keanu Reeves, his hair are mostly black, but you can make out white strands on them. Same thing goes for his beard.
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b234f6da-366f-4c9c-ad39-041f6a31f876)
-
-*  His hand suggests that he had done a lot of manual labor in his life time. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2aa47f9c-d930-47b6-9032-168be279b2f3)
-
-* His uniform suggests a high ranking in military, though it is at this point 20 years old, and is very BADLY maintained. So the patches are all off, there are stands of hair and dandruff on it, some parts of it are torn apart and patched manually with other clothes, and some parts of it are just plain missing. The bottom image is of how a well maintained military uniform may looking like. You have to ruin it! 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f2e55abd-b8f6-48b9-9b2a-9f9711d8dba1)
- 
-
-
 ##### Backstory (Brief)
 
 Little is known about Captain Ahab, outside of the fact that one day in 2128, he washed up ashore on Laios-poli. He was wearing a general uniform (which was suspiciously young for his age)  at that point, though because of missing patches and decorations, nobody was able to determine which country he belonged to, until Ahab claimed to stem from Japan, though his efficiency in speaking English, Turkish, Chinese, Korean, and Russian made people question if he was actually chinese or korean, and was hiding his identity due to both countries having bad reputation in their involvement with The Parrots during the war of long ago. Ahab recorded his birth of 2095, but questions have also been brought on that birth year, since Ahab's tendency to reference pop culture events of early to late 2010s like Selena Gomez or Avengers Endgame, has brought in question on his age, despite his physical appearance matching his supposed age.
