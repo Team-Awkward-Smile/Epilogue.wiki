@@ -1149,6 +1149,10 @@ The Gun that is extracted from this monster, is without a doubt, the fire gun or
 **Phase 1 Concept Art By Skaers:**
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9bb0756b-6814-4e03-82c7-e8402e349004)
 
+**Phase 2 Concept Art By Skaers:**
+
+![image](https://github.com/user-attachments/assets/1e9314da-dd59-40c4-b450-7ff432e5b12d)
+
 
 
 
