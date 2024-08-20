@@ -789,3 +789,26 @@ Imagine a mosquito sting mounted on this one.
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/02230169-aced-4d86-9851-26b03f77742b)
 
+
+# Euyor Reference Images 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/761451e4-7419-4c74-ab85-2eb8e9c67226)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/06f490a6-f49e-4dc8-992f-0e529c7a84f0)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cf3b794e-51bb-46cc-b6c1-6ccfef249c39)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2a46c0a3-e2e3-4346-800d-3baadb898453)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6219273b-a800-4922-8552-0c2008d110f4)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/840c53b8-986c-474d-a30f-680c1d1cd986)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7e078ec0-a697-4d5e-9ca5-5ba78bba973c)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f09fc871-2ec2-4f1a-8ddf-45f4a3ae1a5d)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1d1ac0f0-c475-4a82-96e6-fe9804343a79)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b2ec4cdb-d01d-470e-8b00-9370920cf252)
+
