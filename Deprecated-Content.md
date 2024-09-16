@@ -812,3 +812,153 @@ Imagine a mosquito sting mounted on this one.
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b2ec4cdb-d01d-470e-8b00-9370920cf252)
 
+
+# Appearance Description Of Euyor 
+
+##### Appearance
+
+###### Size:
+
+* In both phases Euyor is of a giant stature, similar to Rancors in Star Wars or Troll In Elden Ring. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e798ac9a-e9d8-4962-be50-3622e28893d4)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/608fef5b-69ec-4e5a-adeb-90e0f961d066)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d6833b7f-0bd3-41b7-934d-d1f540865250)
+
+
+**Phase 1:**
+
+
+* Euyor holds a club in his hand, that is similar to the club you might have seen the trolls in Middle Earth hold. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8fc4c115-6605-4011-a2db-4e0112e9e586)
+
+However, the club's color is white, like the fungus of Lion's mane. So in its color it almost resembles a giant tooth.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b4e55173-85d0-4741-89a3-7e81b23e0937)
+
+But again, it is neither of Ivory or wood, it is partially made up of the fungus that grows from Euyor and all the flesh it collects. So imagine a string of dead bodies and guts over a mushroom, shape it like a wooden club that resembles an ivory due to its color, and if everything fails, think of it like a raw chicken leg. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/465b027d-8877-46c5-a736-1ea315d1bf22)
+
+* This club can be used for stomping like a normal club, or like a boomerang/lightsaber to throw at Hestmor. 
+
+* **The size of the club is around 3 ft 3 inches. Around the third of Euyor's own height.**
+
+
+**Phase 2:**
+
+* In the second phase, Euyor's height increases by 4 ft because of the fungus that escapes from his head. It's time for an obligatory Resident Evil 4 image. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/7401381c-102e-4e6e-a22b-dd296edee87f)
+
+However, this escaping fungus resembles more of Lion's Mane mushroom branching out like tree roots.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/3475e658-1412-4c2a-9c40-9d41376fe047)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/e54cca12-dff7-4499-a0f4-ba22c6a8cd67)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/bab1d0da-04c8-4a6a-bee0-3b264d764591)
+
+* This growing fungus on its head, also has pores growing out, which when developed, would throw a poison ball, that will bounce around similarly to the ball from Moss Of Guwama, however it would be colored purple instead of the shiny diamond color that Guwama have. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/24d1a24f-df7e-4d43-ad48-8d88504c5392)
+
+And they would grow on fungus, something like this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/cf353f47-8f22-499d-a790-bc989ed40b27)
+
+* Again, it would use its cut head like a spinning mace.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/88ca0925-43c2-42de-87cc-6335eb5f93c6)
+
+* Said ahead, extended with the gut that it uses like a handle, is almost 3/4th of the height of Euyor himself. 
+
+###### Skin:
+
+* Euyor's skin in both phases is a mixture of Killer Whale and Silver Snake. The skin is textures and patterned like a snake, but colored like a killer whale's skin, if it makes sense. Also there is a tinge of naked mole rat mixed in it too, mainly with how thin its skin is.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/26154219-3f8c-4433-8bf1-65a122913572)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ffb1f1ed-503c-4160-b850-0f1e50ddd510)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/45908d70-192a-461e-b6ce-2ca03a5f9c50)
+
+
+**Phase 2:**
+
+* In phase 2, the fungi coming out of Euyor's head is textured like lion's mane fungus, but with a mixture of occasional blood drops growing that will spit out the poison ball.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/34b269ff-fba7-4a9a-9ab2-530a1b294bda)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/82d44222-bad7-49aa-a11c-c2cc74b40cb5)
+
+
+###### Face:
+
+* Both in Phase 1, where his head is attached, and in phase 2, where his head is like a weapon, his face is similar. I would say while the teeth are like that of a killer whale, with hints of snake in his tongue, the face could be more gieger-esque or even berserk like in its nature, with skin patterns shaping in eerie shapes, and eyes that look hella weird. This one may need more discussion and exploration to this. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5cf9a6c9-b535-4048-9499-923a26ee6d7e)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/743cf6c1-92e8-44af-ac6d-b862f73266ef)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c9f362ff-d2bc-4111-86a8-4195bfa69040)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d739e783-036d-421c-9a97-96c12a817051)
+
+
+**Phase 2:**
+
+* In phase 2, where Euyor uses its head like a weapon, its face is in a permanent shocked expression. Since at the end of phase 1 boss battle, Hestmor chops his head with her bare hands, that permanent expression of fear and shock in on his face. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d739e783-036d-421c-9a97-96c12a817051)
+
+* Now about he fungus, the fungus will move or more accurately drop/spray over constantly in a gif. Like a milk spill, but upwards if you may. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c6848edc-2eb1-430f-9989-ff4c91f9d11f)
+
+If you have seen Scary Movie (2000) you get what I mean on how the fungus may spill upwards. Though unlike a spray milk of Scary Movie, it sprays more thicker like a growing fungus. Basically it pours upwards, instead of spray. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f824edb3-23ba-4215-b788-c0237e38195e)
+
+###### Torso:
+
+* The Torso in both scenarios is similar to how the skin is described, however, as said before, certain fleshy strings and straps, and maybe a seat can be made out, to suggest that Euyor is a rided upon like a horse. The closest example I can think of is Rancor again.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/f25136cb-0c73-40f1-99d1-613296223ff0)
+
+However, again, instead of the leather used on Rancors, this is ALL FLESH and muscles. 
+
+* **Phase 2:**
+
+When his head is cut and the fungus starts pouring upwards, around his head, a little bit of fungus goes downwards. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/75678c53-66db-4993-a184-6452a150b0c4)
+
+
+###### Behind:
+
+* Skin is the same, and nothing major of difference here. 
+
+###### Legs:
+
+* Since it is a mount, its legs are similarly shaped like that of a horse. 
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5160a6aa-b738-4776-a87c-208e0ba06a0a)
+
+
+* Its feet, well, have fun.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c47cde5a-1328-45d5-8622-e2ab7232fe77)
+
+
+* Its nails, again, have fun.
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b1dce0b9-7833-40a6-b9d9-5eadf91d6d35)
+
+Though more seriously, its nail types maybe like ivory white, since nails are our dead cells, and this creature has fungus inside him, so it could be a cool make a mshuroom-type nails I guess. Exploration would be needed, I will try to see if I can draw it by any means,
+
+
+
