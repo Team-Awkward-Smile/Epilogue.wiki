@@ -1,4 +1,4 @@
-# 2D Model Style Guide
+# 2D Art Style Guide
 ## Intro
 This is a style guide for 2D artists which consists of making and animation sprites of 2D backgrounds, objects, and characters. The environmental and monster design style of this game will be similar to that of [Contra III - The Alien Wars](https://youtu.be/uxJ5XbYWMpA) and [Super Castlevania IV](https://www.youtube.com/watch?v=jd7P7niYimk), both of which are one SNES. 
 Some of the artistic inspiration and imagery is also inspired from the 1998 point and click adventure game, [Sanitarium](https://youtu.be/gjjqY5J5tfw). 
@@ -34,11 +34,19 @@ Sprite Sheets should be created with the following rules in mind:
 Backgrounds can be exported as either JPG or PNG. If no transparency is needed, consider using JPG to reduce the final size. Background should always be split so that each layer is it's own image. To allow for parallax and make it easier to position them in a scene, having separate layers is preferable
 
 ### Object Sprites
-If the object is static, just export it as a PNG. Otherwise, follow the same rules as Character Sprites
-
+If the object is static, just export it as a PNG. Otherwise, follow the same rules as Character Sprites.
 
 # In-betweener guideline 
 
 * Main Sprite Artist makes 1st frame, middle frame, and last frame. 
 
 * The inbetweener adds frame in between. 
+
+# Some references 
+
+## Google Sheet of Enemy Bio 
+
+(Note: Currently only includes Stage 1 Enemies) 
+
+https://docs.google.com/spreadsheets/d/1NSR0WaBQssJBz2zv5p5QPHDSvqRc-V03dXpLcZ5x3ys/edit?gid=0#gid=0
+
