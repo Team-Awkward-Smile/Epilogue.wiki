@@ -415,3 +415,127 @@ Either way needs discussion.
 
 [TO BE ADDED]
 
+# Stage 2 - Sewers Of Madness 
+
+## Stage 2 Room 1
+
+So about Stage 2, it looks completely different than Stage 1. Here the most common platforms you will find are black and gooey in nature. The closest comparison I would have regarding this is the tar bubble/grounds. 
+
+![image](https://github.com/user-attachments/assets/c24de915-49db-41d6-8249-56ce2028778b)
+
+Another common type of platform would be the water itself, where Hestmor would swim. This water is dirty in nature, think sewer water, but somehow dirtier and it is mixed with blood in it. 
+
+![image](https://github.com/user-attachments/assets/33bf00ee-baa3-444d-9404-132fe3384851)
+
+![image](https://github.com/user-attachments/assets/723eec9f-7938-4ec0-b707-64d1dbb1a333)
+
+![image](https://github.com/user-attachments/assets/4fd67281-330e-4741-a127-4d13cc6711c4)
+
+![image](https://github.com/user-attachments/assets/e5a0f4c2-a9a7-4f21-9212-400b90879447)
+
+![image](https://github.com/user-attachments/assets/cb3722e8-1a8b-44cb-b973-5ebe7d075453)
+
+## Stage 2 Room 1 - Background: object: pipes 
+
+In the stage, there would some of these weird pipe like things, that may look almost metallic in nature, but are in fact organic. 
+
+The biggest context of how squishy and stuff these "pipes" are supposed to look likeI can give is how the Xenomorph in Alien (1979) hides among the chains. 
+
+![image](https://github.com/user-attachments/assets/dfe0dfc6-d184-4fa1-aeed-3998e42a55be)
+
+If the image doesn't give a better indication, here's another scene later in the film that may satisfy the question.
+
+https://youtu.be/jcweYFGw6tM?si=7ncifEJNotbvqto2 
+
+
+## Stage 2 Room 1: Background +  Platform: Unantunala's umbilical cord
+
+This umbilical cord switches back-and-forth between just something that appears in the background to something you can actively jump on. These are long lines of fleshy umbilical cord, from which the recently born children of Unantunala, aka, TET (Tadaki Ei' Tsko), hang from. 
+
+So for the context of how these umbilical cord are stretched imagine a telephone line. 
+
+![image](https://github.com/user-attachments/assets/d6b15a1a-56df-4389-946a-2069231c424d)
+
+Now imagine someone hanging from it: 
+
+![image](https://github.com/user-attachments/assets/b2b546e1-a57d-42c5-973f-617914e25d54)
+
+(Just imagine these sneakers as the body of Tadaki Ei' Tsko with the shoelaces representing the part of the skin which is still attached to the Umbilical cord, all stretched out.) 
+
+And mix that imagery with this: 
+
+![image](https://github.com/user-attachments/assets/5bc98cb1-5072-4956-a223-2d073e7acd43)
+
+Then you have the imagery of how it's to look. 
+
+
+## Stage 2 Room 1: object - Spike ball 
+
+This one is heavily inspired by Splatterhouse to the point of almost being a homage in how it functions. The spike balls float towards you, and you have to jump to avoid them. 
+
+![(11) Splatterhouse 1 Arcade Gameplay Playthrough longplay - YouTube - Google Chrome 14-10-2024 16_48_30](https://github.com/user-attachments/assets/efd150e3-c335-4c3d-9eb6-e1fafabb66ad)
+
+If the screenshot is inconclusive then skip to 3:58 on this video. 
+
+https://youtu.be/xss7N6ELobU?si=JG8kxtGiaRe-mezb
+
+In terms of appearance, this is somewhat supposed to be parts of Unantunala's skin with bones poking out. These bones are the same bones that TET take out of their mouth to throw at Hestmor. 
+So imagine a spike ball. 
+
+![image](https://github.com/user-attachments/assets/dc9e185a-43a7-48d1-87bd-b0b6604504f4)
+
+That is basically skin turned into a ball. Like a chicken ball if you may. 
+
+![image](https://github.com/user-attachments/assets/4ea80a40-6274-42f2-967a-2ac01a8673ee)
+
+
+And with bones poking out. 
+
+![image](https://github.com/user-attachments/assets/eaf184d3-bc0b-4969-8379-6633321ec583)
+
+
+## Stage 2 Room 1 - Background: An unknown dead body of a creature 
+
+Now, for this let me post the drawing i made. 
+
+![image](https://github.com/user-attachments/assets/8725ce0c-0bb1-4c80-8704-802345c1e466)
+
+![image](https://github.com/user-attachments/assets/acf86558-8acd-47e9-81b8-cd3fd67a7616)
+
+This is the dead body of an unknown creature. This creature will never appear in this game neither in any subsequent game (if we are lucky to make them). This is just a random, fleshed out, brutalized dead body, that I leave up to you on how to make it. So yeah, this one you have full control over. You can even come up with a backstory of what this creature was and how its dead body ended up here in Unantunala's level. But here's a major fact. DO NOT TELL ME OR ANYONE THAT BACKSTORY. Come up with one, and keep it in your head, and make the dead body, and never TELL ANY OF US. That way, it could become a bit intriguing, even for me. 
+
+## Stage 2 Room 1 - Object: Shell/Rock 
+
+To be honest I am 50/50 on whether to keep this as during lining I completely forgot about it after the first room. :v (I need to get better at keeping notes.) But if you want to keep them, then I can add them in blockings instead, and here's what the basic premise of it is. 
+
+The rocks/shells are like, let's say, coagulated dirt that gathers in the sewer and the Tadaki Ei' Tsko, sometimes tie them up with the umbilical cord so they can fall. That's the basic of it, here's a reference image resembling what I had in mind if needed. 
+
+![image](https://github.com/user-attachments/assets/a43be520-88a4-4d91-b6ff-1449d28e973c)
+
+## Stage 2 Room 1 - Outline: 
+
+![image](https://github.com/user-attachments/assets/d58a19af-4952-434e-8d06-3907a2ad3c26)
+
+![image](https://github.com/user-attachments/assets/46ded9af-2bd9-4557-a3ad-feb4b990c512)
+
+![image](https://github.com/user-attachments/assets/296f9b7f-ecc7-4fc9-9d0e-c79b7405a6fc)
+
+![image](https://github.com/user-attachments/assets/15dbe854-2781-43a0-aae4-40af7acee741)
+
+![image](https://github.com/user-attachments/assets/0a6bcfdb-6b16-44a5-a102-e9c9604961b8)
+
+![image](https://github.com/user-attachments/assets/72e8e214-ae10-49f3-88bc-3972edafe265)
+
+![image](https://github.com/user-attachments/assets/b63890cb-dd9c-43e8-b66e-0737dc7826f3)
+
+##
+
+
+
+
+
+
+
+
+
+
