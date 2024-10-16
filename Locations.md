@@ -435,7 +435,7 @@ Another common type of platform would be the water itself, where Hestmor would s
 
 ![image](https://github.com/user-attachments/assets/cb3722e8-1a8b-44cb-b973-5ebe7d075453)
 
-## Stage 2 Room 1 - Background: object: pipes 
+### Stage 2 Room 1 - Background: object: pipes 
 
 In the stage, there would some of these weird pipe like things, that may look almost metallic in nature, but are in fact organic. 
 
@@ -448,7 +448,7 @@ If the image doesn't give a better indication, here's another scene later in the
 https://youtu.be/jcweYFGw6tM?si=7ncifEJNotbvqto2 
 
 
-## Stage 2 Room 1: Background +  Platform: Unantunala's umbilical cord
+### Stage 2 Room 1: Background +  Platform: Unantunala's umbilical cord
 
 This umbilical cord switches back-and-forth between just something that appears in the background to something you can actively jump on. These are long lines of fleshy umbilical cord, from which the recently born children of Unantunala, aka, TET (Tadaki Ei' Tsko), hang from. 
 
@@ -469,7 +469,7 @@ And mix that imagery with this:
 Then you have the imagery of how it's to look. 
 
 
-## Stage 2 Room 1: object - Spike ball 
+### Stage 2 Room 1: object - Spike ball 
 
 This one is heavily inspired by Splatterhouse to the point of almost being a homage in how it functions. The spike balls float towards you, and you have to jump to avoid them. 
 
@@ -494,7 +494,7 @@ And with bones poking out.
 ![image](https://github.com/user-attachments/assets/eaf184d3-bc0b-4969-8379-6633321ec583)
 
 
-## Stage 2 Room 1 - Background: An unknown dead body of a creature 
+### Stage 2 Room 1 - Background: An unknown dead body of a creature 
 
 Now, for this let me post the drawing i made. 
 
@@ -504,7 +504,7 @@ Now, for this let me post the drawing i made.
 
 This is the dead body of an unknown creature. This creature will never appear in this game neither in any subsequent game (if we are lucky to make them). This is just a random, fleshed out, brutalized dead body, that I leave up to you on how to make it. So yeah, this one you have full control over. You can even come up with a backstory of what this creature was and how its dead body ended up here in Unantunala's level. But here's a major fact. DO NOT TELL ME OR ANYONE THAT BACKSTORY. Come up with one, and keep it in your head, and make the dead body, and never TELL ANY OF US. That way, it could become a bit intriguing, even for me. 
 
-## Stage 2 Room 1 - Object: Shell/Rock 
+### Stage 2 Room 1 - Object: Shell/Rock 
 
 To be honest I am 50/50 on whether to keep this as during lining I completely forgot about it after the first room. :v (I need to get better at keeping notes.) But if you want to keep them, then I can add them in blockings instead, and here's what the basic premise of it is. 
 
@@ -512,7 +512,7 @@ The rocks/shells are like, let's say, coagulated dirt that gathers in the sewer 
 
 ![image](https://github.com/user-attachments/assets/a43be520-88a4-4d91-b6ff-1449d28e973c)
 
-## Stage 2 Room 1 - Outline: 
+### Stage 2 Room 1 - Outline: 
 
 ![image](https://github.com/user-attachments/assets/d58a19af-4952-434e-8d06-3907a2ad3c26)
 
@@ -528,7 +528,67 @@ The rocks/shells are like, let's say, coagulated dirt that gathers in the sewer 
 
 ![image](https://github.com/user-attachments/assets/b63890cb-dd9c-43e8-b66e-0737dc7826f3)
 
-##
+## Stage 2 Room 2 
+The room is just Hestmor falling, so we reuse a lot of sprites. 
+
+### Stage 2 Room 2 Background: Waterfall
+
+So the waterfall that falls sideways is just the blood filled sewer water falling down. 
+
+### Stage 2 Room 2 Platform/Trap: Spike Bones on edges of cliff 
+So imagine edges like this... 
+
+![image](https://github.com/user-attachments/assets/42a803aa-1674-4129-97c2-72a2c08308b1)
+
+And the spikes that come out of TET's mouth are dug in the ground. So kind of like this. 
+
+![image](https://github.com/user-attachments/assets/22d8e481-88d0-4c1d-ba2e-2f72c2e883bc)
+
+### Stage 2 Room 2 Outline
+
+![image](https://github.com/user-attachments/assets/70681267-5309-4ff1-bb7a-f6bce2c73299)
+
+![image](https://github.com/user-attachments/assets/88e2b523-de2c-4842-95da-7419a19c4913)
+
+![image](https://github.com/user-attachments/assets/e5a2ea6c-eee0-4504-84b5-4c112ba87800)
+
+![image](https://github.com/user-attachments/assets/192282ba-edd5-4288-8c5a-1d0e5f5baefa)
+
+![image](https://github.com/user-attachments/assets/7466dde8-1c35-4a48-b954-b07376e6f8e5)
+
+![image](https://github.com/user-attachments/assets/b91157d3-15d5-4188-b2c9-605f143c0b4e)
+
+![image](https://github.com/user-attachments/assets/99a5bb65-8bcb-4ffb-b94a-b6ba2df33db0)
+
+![image](https://github.com/user-attachments/assets/7d114c71-08d0-4906-a815-1963d018d517)
+
+![image](https://github.com/user-attachments/assets/36a98221-6057-4bff-a036-7c2230a8762a)
+
+![image](https://github.com/user-attachments/assets/2caa60b2-2e91-4068-83c8-5b7d20e471d7)
+
+![image](https://github.com/user-attachments/assets/ca36a7d0-63e0-4984-bb70-51de94459e9e)
+
+![image](https://github.com/user-attachments/assets/fb9288b4-ce01-42db-be48-1d7b1bb2909c)
+
+![image](https://github.com/user-attachments/assets/b075c995-f2fc-49da-aa68-eee3f043a04f)
+
+![image](https://github.com/user-attachments/assets/5adc496b-dde6-4b4c-8ba6-3d078b03fb7b)
+
+![image](https://github.com/user-attachments/assets/e35a7388-1e7f-4870-a0ee-a79244102879)
+
+![image](https://github.com/user-attachments/assets/b14e1e56-a102-4a77-ad1a-093ac80323dc)
+
+![image](https://github.com/user-attachments/assets/788b41d4-900d-4c86-898d-24f39f1f849e)
+
+![image](https://github.com/user-attachments/assets/5770687e-3b1f-458a-970e-bff9ef47b091)
+
+![image](https://github.com/user-attachments/assets/dc05d93c-a1e4-4ad5-aeb5-bf2cc1fe84ca)
+
+![image](https://github.com/user-attachments/assets/85b9963f-fec5-4082-88b5-6b255171ad74)
+
+
+
+
 
 
 
