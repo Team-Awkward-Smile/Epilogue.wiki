@@ -658,6 +658,36 @@ Well, there are pieces of veins (removed from the skin of unantunala) that are h
 ![image](https://github.com/user-attachments/assets/cfd0afec-e427-457b-8b17-d02b6259d7d3)
 
 
+## Stage 2 Room 4 
+
+Stage 2 Room 4 has no new assets. 
+
+### Stage 2 Room 4 Outline
+
+![image](https://github.com/user-attachments/assets/5f47c133-8f3c-473a-afa7-d4073993c201)
+
+![image](https://github.com/user-attachments/assets/9b5ca90b-1da6-4812-b53b-44f234b1f495)
+
+![image](https://github.com/user-attachments/assets/4d17a7ed-ac56-4dd6-92a9-37e2289a477c)
+
+![image](https://github.com/user-attachments/assets/74a0dd6a-dff7-40a2-9793-933d60e97711)
+
+![image](https://github.com/user-attachments/assets/736d1676-4009-42b5-87c2-0e50be592c7a)
+
+![image](https://github.com/user-attachments/assets/87787736-5d7f-4de8-a184-0c44f2e058f9)
+
+![image](https://github.com/user-attachments/assets/7527c955-20bc-4caa-8a3d-a186a94d02f5)
+
+![image](https://github.com/user-attachments/assets/fc3656fa-9ed6-4da5-953d-2fc5d83a5606)
+
+![image](https://github.com/user-attachments/assets/2a7b930d-28e6-425b-ad94-0561de64e962)
+
+![image](https://github.com/user-attachments/assets/cceb9c55-ca93-43dc-b8fa-ce12e44e2411)
+
+![image](https://github.com/user-attachments/assets/001dde38-1c82-47f3-9ed8-94e78e3d475b)
+
+![image](https://github.com/user-attachments/assets/ccb9e4a5-32fe-4222-8a4c-00195034764f)
+
 
 
 
