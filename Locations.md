@@ -588,6 +588,75 @@ And the spikes that come out of TET's mouth are dug in the ground. So kind of li
 
 
 
+## Stage 2 Room 3 
+
+Most of the stage uses similar asset to the first two, but there are few background goodies to see. 
+
+### Stage 2 Room 3: Background: Unantunala's skin spiraled into a shell
+
+So parts of unantunala or previous unantunala's skin has be ripped apart put in a spiral in the background for all to see. Here's how the pattern goes. 
+
+![image](https://github.com/user-attachments/assets/30711486-60bb-4b2f-8f57-e83f27001c92)
+
+The skin is obviously dripping with the blood and all, and parts of inner muscles and tendrils kind of falling out. Some examples to give the tone of it would be these pictures: 
+
+![image](https://github.com/user-attachments/assets/dfe18b5e-cb3c-40ea-8aa3-989ea93109c7)
+
+![image](https://github.com/user-attachments/assets/68a46a58-5f59-45fd-a9fd-d9add3096e9a)
+
+![image](https://github.com/user-attachments/assets/279bab60-1dfc-4d5c-95ad-ab0ad47551ef)
+
+![image](https://github.com/user-attachments/assets/2f502034-d8ba-4d5e-88fc-19f3fdab33b7)
+
+### Stage 2 Room 3: Background: The Gate 
+
+So remember the unantunala children, The TET, hanging from the umbilical cord. Well they are stitched together to form a gate. I don't have any relevant stock photos, so I am just gonna share the linings i made. 
+
+![image](https://github.com/user-attachments/assets/e7c6962f-0d3c-43d9-9fd0-a181603b4640)
+
+### Stage 2 Room 3: Background: Thick Penis Like Looking stalacite 
+
+So you remember the good old stalacite's from the first stage, well they make a return. 
+
+![image](https://github.com/user-attachments/assets/469c52f7-5e7d-4622-b42d-3e7e1c235ced)
+
+But now with a twist. 
+
+So you know like how penis has veins in them. 
+
+![image](https://github.com/user-attachments/assets/ba43c8fc-744b-4e7f-8dcc-a85323001be3)
+
+Well, there are pieces of veins (removed from the skin of unantunala) that are hanging around a stalacite, almost giving it a look of a penis. 
+
+![image](https://github.com/user-attachments/assets/663d096f-b75b-4c14-ab1b-5b9c620af491)
+
+
+### Stage 2 Room 3 Outline 
+
+![image](https://github.com/user-attachments/assets/97023d1d-2dfd-42d7-94d3-393535398efa)
+
+![image](https://github.com/user-attachments/assets/7f3df53e-1fed-4e6a-802e-5153670a0f84)
+
+![image](https://github.com/user-attachments/assets/6448db1c-6f04-4a50-8aab-a4969297f872)
+
+![image](https://github.com/user-attachments/assets/2e1a25b0-e48f-4c48-956a-6ec7cde0cf0f)
+
+![image](https://github.com/user-attachments/assets/de0f54d4-02c6-4b55-a5c2-7700bc603ee4)
+
+![image](https://github.com/user-attachments/assets/16e7301f-c5b7-4ace-8cc0-7d7f945818fc)
+
+![image](https://github.com/user-attachments/assets/a887f1cc-8525-479a-8fda-197d403a7d57)
+
+![image](https://github.com/user-attachments/assets/cd20aee9-39a9-414e-841b-cfe893fc3953)
+
+![image](https://github.com/user-attachments/assets/3a7bcb81-e892-487a-ac0b-99a4afe7667d)
+
+![image](https://github.com/user-attachments/assets/f501489d-6e67-44e9-b606-6324b9502d21)
+
+![image](https://github.com/user-attachments/assets/c28978c9-c377-48c4-b063-249d6d3d5b18)
+
+![image](https://github.com/user-attachments/assets/cfd0afec-e427-457b-8b17-d02b6259d7d3)
+
 
 
 
