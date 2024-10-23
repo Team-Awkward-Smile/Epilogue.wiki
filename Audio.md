@@ -1,6 +1,15 @@
 # Audio Export Guidelines 
+(Note 1: Please Read (Courtesy of HHK187 on Discord October 13, 2024 1:03 PM (IST) 
 
-(Note: The current audio export is written by someone who is not a musician, and is based completely on hunches and feedback from sound designers. It is subject to change on both an overall basis, and maybe even individual sfx basis if we wish to use it. And my research only led me so far, because I do not have even the basic mastery on the subject. If any of the testing sounds from this comes out wrong, and anyone loses their hearing ability because of the imabalancing in sound...well I cannot pay for your surgery, but I will gift you a free copy of "I am deaf now, and it's all my director's fault" by Hans Zimmer, who by now, I am pretty sure, cannot hear a single shit because Nolan keeps telling him to blast noises so loud that it makes half of United Kingdom deaf.) 
+Whenever you try to name a file and want to forward it to a programmer, there is some rules that you'd have apply
+1. No Spaces between words. Exemple : hestmor 1.png => hestmor_1.png
+2. Camel Casing. Exemple : hestmorjumping2.mp3 =>  HestmorJumping2.mp3
+
+It's just general rules, if you don't respect them here, it's fine, we rename them anyways, but in a professional environment it's kinda important.)
+
+(Note 2: The current audio export is written by someone who is not a musician, and is based completely on hunches and feedback from sound designers. It is subject to change on both an overall basis, and maybe even individual sfx basis if we wish to use it. And my research only led me so far, because I do not have even the basic mastery on the subject. If any of the testing sounds from this comes out wrong, and anyone loses their hearing ability because of the imbalance in sound...well I cannot pay for your surgery, but I will gift you a free copy of "I am deaf now, and it's all my director's fault" by Hans Zimmer, who by now, I am pretty sure, cannot hear a single shit because Nolan keeps telling him to blast noises so loud that it makes half of United Kingdom deaf.) 
+
+
 
 ## SFX 
 
