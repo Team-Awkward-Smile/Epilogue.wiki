@@ -1,4 +1,14 @@
 # 2D Art Style Guide
+## Note: Please Read (Courtesy of HHK187 on Discord October 13, 2024 1:03 PM (IST) 
+
+Whenever you try to name a file and want to forward it to a programmer, there is some rules that you'd have apply
+1. No Spaces between words. Exemple : hestmor 1.png => hestmor_1.png
+2. Camel Casing. Exemple : hestmorjumping2.mp3 =>  HestmorJumping2.mp3
+
+It's just general rules, if you don't respect them here, it's fine, we rename them anyways, but in a professional environment it's kinda important.
+
+
+
 ## Intro
 This is a style guide for 2D artists which consists of making and animation sprites of 2D backgrounds, objects, and characters. The environmental and monster design style of this game will be similar to that of [Contra III - The Alien Wars](https://youtu.be/uxJ5XbYWMpA) and [Super Castlevania IV](https://www.youtube.com/watch?v=jd7P7niYimk), both of which are one SNES. 
 Some of the artistic inspiration and imagery is also inspired from the 1998 point and click adventure game, [Sanitarium](https://youtu.be/gjjqY5J5tfw). 
