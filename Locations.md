@@ -689,6 +689,72 @@ Stage 2 Room 4 has no new assets.
 ![image](https://github.com/user-attachments/assets/ccb9e4a5-32fe-4222-8a4c-00195034764f)
 
 
+## Stage 2 - Room 5
+
+Stage 2 Room 5 has few new assets, though they are ornamental and mostly don't affect the level that much. 
+
+### Stage 2 - Room 5 - Object: The Hanging stone mural of the destruction symbol 
+
+So you know what stone murals are, but in case you don't know, here they are. 
+
+![image](https://github.com/user-attachments/assets/1d0302fc-cdc5-46b8-9963-5a42b2c5f849)
+
+Now, imagine a circular stone mural, hanging from a ceiling and attached to the umbilical cord of the TET. 
+
+![image](https://github.com/user-attachments/assets/6a267952-1e75-4efe-aaf5-a22ce4f38888)
+
+(Reminder symbol no. 10 here was chosen as symbol of destruction) 
+
+![image](https://github.com/user-attachments/assets/de3b69ca-3087-478a-bec5-3fd337b4ca33)
+
+![image](https://github.com/user-attachments/assets/567d8e54-a0d0-4a7b-958b-3a3e93b03f3a)
+
+### Stage 2 - Room 5 - Platform: The Sacrifice Platform 
+
+So the sacrifice spot here in linings look like this. 
+
+![image](https://github.com/user-attachments/assets/b407d2e6-6a13-4177-836a-ef07911aaf79)
+
+It is made up of rocky grayish stone, and have a screaming face like carvings (as you can see above), that resembles a screaming face. 
+
+(The rock color in question) 
+![image](https://github.com/user-attachments/assets/1defb4ce-6d7e-4ba6-b325-4dac00e238a2)
+
+(A very painting that we can use for reference)
+
+![image](https://github.com/user-attachments/assets/4e9a4e30-6e4a-420b-a3a9-6e67a720a7e7)
+
+The shape of this platform is almost hour glass in nature. 
+
+![image](https://github.com/user-attachments/assets/61a237ae-0b04-41e8-ad81-e2433b4a5300)
+
+Though the middle section is more wider (as seen in the lining to accompany the screaming engravings). 
+
+### Stage 2 Room 5 - Outline: 
+
+![image](https://github.com/user-attachments/assets/9df43f9e-12ab-453b-9812-545cd84d43de)
+
+![image](https://github.com/user-attachments/assets/5834dbb1-dd7e-4aab-abe4-0695b14662c8)
+
+![image](https://github.com/user-attachments/assets/550444fc-5abe-4172-b6bc-520d5f7b0447)
+
+![image](https://github.com/user-attachments/assets/72ba8c20-01d7-48aa-aff4-0c2af9a94ab4)
+
+![image](https://github.com/user-attachments/assets/55faef4b-891a-4772-b3b7-f11bbcf70971)
+
+![image](https://github.com/user-attachments/assets/63c43155-027a-40e4-9871-a456766579a9)
+
+![image](https://github.com/user-attachments/assets/82ef1fdc-e064-4ab9-8a5a-5094ff537ff7)
+
+![image](https://github.com/user-attachments/assets/ac52db74-78eb-495e-a760-455ee764a978)
+
+![image](https://github.com/user-attachments/assets/7548cf6b-214f-4c30-934b-4f2e0ff5869b)
+
+![image](https://github.com/user-attachments/assets/3b9bd591-fa8e-46cd-a971-26ce99cc6da3)
+
+![image](https://github.com/user-attachments/assets/66a1d661-dba4-489a-885f-cd3f3ee207fa)
+
+![image](https://github.com/user-attachments/assets/dbb27a60-b32e-43e3-be7d-188c135324ce)
 
 
 
