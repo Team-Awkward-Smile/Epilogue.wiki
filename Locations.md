@@ -833,6 +833,30 @@ For the lungs, refer to this ad: https://youtu.be/l8K_f4DVvVc?si=O-XtDmvSekiZqAd
 ![image](https://github.com/user-attachments/assets/3a28ace6-5de5-4d2e-8a14-a01226b53f00)
 
 
+## Stage 2 - Room 7
 
+Stage 2 Room 7 has no new assets. 
 
+### Stage 2 - Room 7 - Outline: 
 
+![image](https://github.com/user-attachments/assets/bb9528a5-789b-4b24-8620-29f17ded8ed7)
+
+![image](https://github.com/user-attachments/assets/f7c2d6d6-2d05-41bb-891f-cfac66ace8f3)
+
+![image](https://github.com/user-attachments/assets/6d91f022-636c-4b84-8f9e-6b937325bd32)
+
+![image](https://github.com/user-attachments/assets/b450f291-0d41-4f99-9029-6be86305728d)
+
+![image](https://github.com/user-attachments/assets/6014d759-b4f8-410f-b0b9-2f606e643c1b)
+
+![image](https://github.com/user-attachments/assets/99e4599a-c979-45b1-be1c-ef06f2e98740)
+
+![image](https://github.com/user-attachments/assets/f7eada1c-3df9-4c75-9986-08a5e038c161)
+
+![image](https://github.com/user-attachments/assets/1a41c7cd-8edc-4c8a-86de-2d17b66f834e)
+
+![image](https://github.com/user-attachments/assets/dcd7a05e-1744-4359-828a-f6b025cd9bb6)
+
+![image](https://github.com/user-attachments/assets/094821b0-8428-42bc-8d3a-4d240099f7e4)
+
+ 
