@@ -757,8 +757,80 @@ Though the middle section is more wider (as seen in the lining to accompany the 
 ![image](https://github.com/user-attachments/assets/dbb27a60-b32e-43e3-be7d-188c135324ce)
 
 
+## Stage 2 Room 6
+
+Stage 2 Room 6 doesn't have any new platforms but it does have a few background props. 
+
+### Stage 2 - Room 6 - Background: Hanging eyes of a monster 
+
+I don't know how to describe their shape, so I drew them. 
+
+![image](https://github.com/user-attachments/assets/73fd87d7-8e1d-4c5f-aea9-a8d4b57da8e6)
+
+These eyes are like stretched out by their sclera as if they are a stretched dough. 
+
+![image](https://github.com/user-attachments/assets/faba3b33-8859-4d07-aa52-e0568fac4e58)
+
+### Stage 2 - Room 6 - Background: Beating heart, chopped ear, and a giant stomach 
+
+So, I am going to squeeze three in one here. 
+So there's a beating heart, that more **circular** in shape. 
+There is a small ear.
+And there is a giant, and I am mean, giant stomach. 
+
+![image](https://github.com/user-attachments/assets/b445bdcf-3b54-42c9-b129-59d1d18648c1)
+
+These all are held together by the various fleshy strings. 
+
+The stomach is held together by a reddish-brown oesophagus and other pipes. 
+
+![image](https://github.com/user-attachments/assets/628a77ae-87cd-4226-9475-b4c5681e0700)
 
 
+### Stage 2 - Room 6 - Background: Liver 
+
+Liver. 
+
+![image](https://github.com/user-attachments/assets/a80a5539-5223-4e67-9a45-949fa7e54662)
+
+![image](https://github.com/user-attachments/assets/838e93e6-4616-47e5-8e28-b28595fb26b6)
+
+### Stage 2 - Room 6 - Background: Unantunala face 
+
+Please refer to the Unantunala face whenever the character concept art for that is made. Meanwhile, here's the outline explaining how it hangs against the background. 
+
+![image](https://github.com/user-attachments/assets/24ea2616-4ed9-494b-aed1-11f91183d0ea)
+
+
+### Stage 2 - Room 6 - Cut apart mouth, and lungs 
+
+So, this is bit inspired by a non-smoking/tobacco ad. 
+
+So, as you can see in the outline, there is mouth and lungs hanging about. 
+
+![image](https://github.com/user-attachments/assets/c83b886e-0ca9-4a26-b407-8e608e174f07)
+
+
+For the cut apart mouth, refer to this ad: https://youtu.be/00SN33eyxIU?si=EUKVmf4JCLBKph7K
+
+For the lungs, refer to this ad: https://youtu.be/l8K_f4DVvVc?si=O-XtDmvSekiZqAdV
+
+
+### Stage 2 - Room 6 - Outline: 
+
+![image](https://github.com/user-attachments/assets/04d23ca7-0670-4478-97b8-4f0ff52f2721)
+
+![image](https://github.com/user-attachments/assets/8f783a63-1689-4885-a72c-8337dd767dc3)
+
+![image](https://github.com/user-attachments/assets/e38b2bc9-e67f-4988-bfe6-2e9322224eb6)
+
+![image](https://github.com/user-attachments/assets/93e82523-4a60-4245-87b3-a55072e2eaf1)
+
+![image](https://github.com/user-attachments/assets/9af2c586-c77e-4cf3-aef9-3fd7fbe0491c)
+
+![image](https://github.com/user-attachments/assets/c0a396ab-1872-4f99-a897-c3669bf27694)
+
+![image](https://github.com/user-attachments/assets/3a28ace6-5de5-4d2e-8a14-a01226b53f00)
 
 
 
