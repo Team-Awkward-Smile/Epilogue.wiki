@@ -859,4 +859,88 @@ Stage 2 Room 7 has no new assets.
 
 ![image](https://github.com/user-attachments/assets/094821b0-8428-42bc-8d3a-4d240099f7e4)
 
+## Stage 2 Room 8 
+
+Stage 2 Room 8 has  a few organs hanging out, and a statue that is kind of important. 
+
+### Stage 2 - Room 8 - Background - Object: The Tongue, The guts, and The skin of face 
+
+I think you already know what tongue, guts, and skin are. I didn't had any particular details in mind to be honest, so I will leave these linings here, and let your creativity play a bit here. 
+
+![image](https://github.com/user-attachments/assets/c385849a-d08d-4f23-8677-086cbe51b698)
+
+Keep the patterns of the hanging in mind, but the more finer details are something we can discuss later as we do basic revisions and brainstorming. 
+
+### Stage 2 - Room 8 - Platform - Object: The Statue Of Mikharu-aotush-stampah-terugama-oori-sayugahita-aotish-warentinak-rankiri-idarii (or for short, Mastosawari) 
+
+So this is an extinct species, that's why it wasn't in the bio. They were known to have large heads (that was said to be three times bigger than their own chest), for having a really elongated tongue, and for having very sturdy nerve system, because of which species like that of Jumangura and the priests hunted them to use their dead bodies as an efficient pipe system for water and cultivation. Irfakahs and even spider-mother have known to use their dead bodies for irrigation purposes. 
+Here's a rough idea of how their head look like that I draw (note: I only drew their cut head since that is all that appears in the game, and that is all that should be concepted/implemented):
+
+![image](https://github.com/user-attachments/assets/8ae37c8b-e967-4a84-aa1b-32653f45252c)
+
+Also, they have eaten flesh on the behind of the head: 
+
+![image](https://github.com/user-attachments/assets/f46e5cc0-54f9-439c-803d-66c08a6035eb)
+ 
+Their eyes are ever open, and the torn off flesh on their back is thin enough to move against the wind. 
+
+
+### Stage 2 - Room 8 - Outline: 
+
+![image](https://github.com/user-attachments/assets/e381c656-e9cc-4a45-84e0-39e2dad51792)
+
+![image](https://github.com/user-attachments/assets/8a0a9fa8-5dc9-4434-afae-a63b48cf3cbe)
+
+![image](https://github.com/user-attachments/assets/f70926ef-53c0-4c51-b228-6554d3b6961d)
+
+![image](https://github.com/user-attachments/assets/688f80a4-c60b-40d7-9533-4020a58d0600)
+
+![image](https://github.com/user-attachments/assets/0614e872-a33e-4528-ad22-8bc95b11bf20)
+
+![image](https://github.com/user-attachments/assets/65014d32-30fe-4cd3-9a25-6b3a9db3ba22)
+
+![image](https://github.com/user-attachments/assets/b1b8d4d6-c442-463a-bb8f-68e9087183e3)
+
+![image](https://github.com/user-attachments/assets/d7eea987-5f92-473b-880d-d075b39a17dd)
+
+
+## Stage 2 - Room 9 
+
+There are no new assets in Stage Room 9. 
+
+### Stage 2 - Room 9 - Outline: 
+
+![image](https://github.com/user-attachments/assets/6815cabb-523e-4ce3-8ddd-d75931888719)
+
+![image](https://github.com/user-attachments/assets/524623db-9377-443c-9240-6369381fb31f)
+
+![image](https://github.com/user-attachments/assets/802d4c36-ee13-4f60-a5b2-1e070539f7da)
+
+![image](https://github.com/user-attachments/assets/567cfd10-7801-494e-b23f-de581316ff65)
+
+![image](https://github.com/user-attachments/assets/0f16582b-a737-488f-a889-ab9fbfb05a42)
+
+![image](https://github.com/user-attachments/assets/89eac0e5-bf7c-4001-9d5a-fff9e8976321)
+
+![image](https://github.com/user-attachments/assets/d993934b-e79d-4093-9d17-f2574ac35e70)
+
+![image](https://github.com/user-attachments/assets/9ffaa5c2-ffd0-4a0f-93ea-41422ef9222d)
+
+![image](https://github.com/user-attachments/assets/7a0e9e2d-11cf-4409-ae81-d178eb03824b)
+
+![image](https://github.com/user-attachments/assets/c2f0d879-cdb6-403e-81c7-b7f69d918050)
+
+![image](https://github.com/user-attachments/assets/b5d554ed-c779-4ef7-ae08-5567f0ade2f1)
+
+![image](https://github.com/user-attachments/assets/a29fe5d6-718a-4497-aa64-ad8c0e9582fd)
+
+![image](https://github.com/user-attachments/assets/74fbac3a-ee53-485f-9734-39b608e4f071)
+
+![image](https://github.com/user-attachments/assets/e7b2af73-0d4a-4e3d-9ea6-c615c1ebe29b)
+
+![image](https://github.com/user-attachments/assets/9070d8e7-559d-4d95-b8dc-100f757e7ed0)
+
+![image](https://github.com/user-attachments/assets/3b5baea8-dce4-4f75-aa40-c26c0eef4971)
+
+  
  
