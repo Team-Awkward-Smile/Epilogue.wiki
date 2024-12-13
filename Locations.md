@@ -15,9 +15,8 @@
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/6078a9f8-dc71-45fb-98af-7840707d462a)
 
 
-## Stage 1 Ceilings And Walls concept by sen
+## Stage 1 Ceilings And Walls concept by Lorenzo
 
-[TBD]
 
 
 ## Stage 1 - Room 1 
