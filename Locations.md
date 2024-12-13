@@ -17,6 +17,7 @@
 
 ## Stage 1 Ceilings And Walls concept by Lorenzo
 
+![image](https://github.com/user-attachments/assets/27fae8f0-d71c-4bac-8fb3-cef9be09b66e)
 
 
 ## Stage 1 - Room 1 
