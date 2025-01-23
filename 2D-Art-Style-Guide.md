@@ -78,3 +78,4 @@ https://docs.google.com/spreadsheets/d/1NSR0WaBQssJBz2zv5p5QPHDSvqRc-V03dXpLcZ5x
 
 * [Vitor feel free to leave any more suggestions you have, I think most are defined. In case you leave any more, then inform me so we can discuss what is and isn't viable.]    
 
+* [Also, vitor. I know it is a dumb question, but should the new game+ area be in a separate layer as well. And a separate layer from the overlay layers like that of water and background non-interactable assets? I know it should be, but just asking at a risk of sounding like a total dumbass.] 
