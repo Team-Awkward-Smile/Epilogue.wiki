@@ -60,3 +60,21 @@ If the object is static, just export it as a PNG. Otherwise, follow the same rul
 
 https://docs.google.com/spreadsheets/d/1NSR0WaBQssJBz2zv5p5QPHDSvqRc-V03dXpLcZ5x3ys/edit?gid=0#gid=0
 
+# Level Design blocking guide 
+
+* Every block should be 64x64 pixel. 
+
+* Each room should be its own file so that it is easier for it to load in godot. (Like me almost burning vitor's pc with the level 2 blocking is impressive. :v ) 
+
+* Outside of stairs and slopes, don't try to make complex designs with the blockings. Make sure the stairs and slopes are well defined. No need to explain the complexity of the bottom part of a platform or other stuff with the blocking. Leave that to the artist and keep it simple. 
+
+* Make sure to use blocks like that of water in stage 2 in separate layer, where they maybe nothing but an overlay. 
+
+* [Vitor need some reccomendation on how I can leave notes in the blockings. Say I want them to move side ways upon player interaction, how do I leave a note there in godot, or should I just use a different tileset to say display a different functionality of the environment like i am already doing.] 
+
+* [Will fill the criteria for ceiling to ground distance when we have ran some tests.] 
+
+* Try to keep obstacle heights like spike balls more accurate to what is desired for better testing. 
+
+* [Vitor feel free to leave any more suggestions you have, I think most are defined. In case you leave any more, then inform me so we can discuss what is and isn't viable.]    
+
