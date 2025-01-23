@@ -76,6 +76,14 @@ https://docs.google.com/spreadsheets/d/1NSR0WaBQssJBz2zv5p5QPHDSvqRc-V03dXpLcZ5x
 
 * Try to keep obstacle heights like spike balls more accurate to what is desired for better testing. 
 
+* Each stage with some exceptions is represented by 10 rooms. Though the 10th room is only reserved for boss fights and the blockings are to be only constructed after proposed boss fight mechanics are well defined and animations have been made to define the core height and stuff. 
+
+* Each stage will have one or two unique gimmicky platform or other stuff to spice things up in a gameplay sense. So make sure to discuss these aspects before hand and check location wiki if necessary to include those things.
+
+* Speaking of unique gimmicky platform and other stuff, make sure to represent them with a separate tile color so it easy for the programmers to distinguish on what their functionality is supposed to be.  
+
+* Try to follow the proposed outlines made on the square grid notebook but feel free to experiment and change things as necessary. The outlines are there to give general ideas. 
+
 * [Vitor feel free to leave any more suggestions you have, I think most are defined. In case you leave any more, then inform me so we can discuss what is and isn't viable.]    
 
 * [Also, vitor. I know it is a dumb question, but should the new game+ area be in a separate layer as well. And a separate layer from the overlay layers like that of water and background non-interactable assets? I know it should be, but just asking at a risk of sounding like a total dumbass.] 
