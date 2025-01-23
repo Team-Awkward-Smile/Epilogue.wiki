@@ -7,7 +7,7 @@
 
 [icarasia-ai-1.2.pdf](https://github.com/Team-Awkward-Smile/Epilogue/files/13834831/icarasia-ai-1.2.pdf)
 
-- [x] If their position is assigned to a higher position (i.e, near the ceiling) and Hestmor is not in line of sight, Icarasia can be seen flying near the ceiling to check for any Terra Bischem nearby. 
+- [x] If their position is assigned to a higher position (i.e, near the ceiling) and Hestmor is not in line of sight, Icarasia can be seen flying near the ceiling to check for any Terra Bischems nearby. 
 
 - [x] If a Terra Bischem is nearby, Icarasia can be seen flying around them. (Note: we don't need to do this dynamically, just place the flying sprite near a Terra Bischem from time to time, depending on the stage.)
 
