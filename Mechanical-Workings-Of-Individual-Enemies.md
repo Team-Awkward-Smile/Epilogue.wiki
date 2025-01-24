@@ -334,4 +334,131 @@ Note: Growl mechanics have no effects on Environmental enemies as of yet. At lea
 </details>
 
 
+# Stage 2 Enemies 
 
+## Regular Enemies 
+
+<details>
+<summary> Tadaki Ei' Tsko </summary>
+
+### Name [required]
+
+Tadaki Ei' Tsko (for easy speaking purposes, you can abbreviate it to TET)
+ 
+### Idle [required]
+
+#### In Water 
+
+ - [ ] If Hestmor is not in detection range, they would be swimming under water, left and right. Their bodies won't be visible, but bubbles can be seen erupting from the water. 
+
+ - [ ] **Detection:** When TET detects Hestmor in water, the bubbles on the water at their position will start bubbling up and they will first jump out of the water and throw a projectile in Hestmor's direction. Then engage in any attempt at either melee or more projectile.
+
+#### On Land 
+
+ - [ ] If Hestmor is not detected, they would be sleeping on the ground. 
+
+ - [ ] **Detection:** When TET detects hestmor on ground, it will wake up, and will directly run to melee Hestmor. While it will perform jump and projectile on ground, though less likely, it will never use that as its first attempt like it does in the water.   
+
+#### Birthing String 
+
+- [ ] On the organic birthing string that can be seen in most of stage 2, they would be hanging from it. Almost lifeless. 
+
+ - [ ] **Detection:** Certain TET on these birthing strings, upon Hestmor detection will start struggling at their place, and drop down to the ground. The rest of combat activities are similar to that of land. 
+
+* **Special Note Of Discussion (For Vitor):** I was thinking of making the TET dropping down from the birthing strings to be on randomizer. Basically which TET falls down to combat Hestmor will be totally random each time the player plays through certain of this section. So basically say the player passes through one of these strings, and it has TET A, TET B, TET C, and TET D, in it, and the first time around, TET B drops in. The player, let's say later dies either with this TET or before a checkpoint from some other enemy, and upon passing through this section they will assume that TET B will drop again, but instead of TET B, TET A drops instead. Then in next run, TET D is the one to drop instead. You know stuff like that where we do a little trolling. A little jest. A little daring-do. Keep the player on the edge. (obviously they will have a visual indicator of TET struggling for a second on their strings first).  
+
+### Combat [required]
+
+#### Melee Attack
+
+- [ ] The creature try to scratch hestmor with its crustacean legs both in water and on land. 
+
+#### Projectile 
+
+##### In Water 
+
+- [ ] In water it will always attempt to jump and throw a spear projectile from its mouth. 
+
+##### On Land 
+
+- [ ] On Land the projectiles would be slower. It will cough it out of its mouth and then throw the projectile in Hestmor's direction. While the jump and projectile is possible on land, that is very unlikely and has a rare chance. (Note: If this rare chance deal is too stupid sounding and unnecessary to code, then we can just make it that TET doesn't jump on land at all.)
+
+
+
+### Growl [required]
+
+#### Level 1 Growl
+
+- [ ] In both water and land, the creature would walk backwards a few units before running towards to Hestmor to melee her. 
+
+#### Level 2 Growl
+
+- [ ] In both water and land, would stun at its place for a few seconds out of fear. 
+
+#### Level 3 Growl 
+
+##### In Water 
+
+- [ ] In water the creature would go underwater again, with the bubbles can be seen running away from Hestmor for a good part of few seconds. After the effect is done, they will return to level 2 state where they will be stun for a while, before returning to regular combat. 
+
+##### On Land 
+
+- [ ] On land, they will run away like a bitch. Basically the same behavior as water, but we can actually see them run away screaming for their life. 
+
+### Taking Damage [optional]
+
+#### In Water
+
+- [ ] In water, their sprite will slide a few steps back with either melee or gun attack. Some of the water will splash around. 
+
+#### On Land 
+
+- [ ] On Land, the same thing will happen as water, but no splash will happen for obvious reason. 
+
+
+### Vulnerability [optional]
+
+- [ ] When vulnerable, the creature will remain standing on its place, with its head spinning dizzily. This is same in both water and land.
+
+### Desperation [optional]
+
+- [ ] The Kamikaze attack in this case is them rushing towards hestmor and giving her a big hug, and attempting to bite off Hestmor's head. Basically they will run and then attempt a grab, and if the player gets into their grab, they will give her a bite. 
+
+- [ ] If Hestmor is on just one health left, then she gets beheaded upon bite.  
+
+
+### Dying [optional]
+
+#### In Water 
+
+- [ ] While the animation for death is same in both water and land, i.e., they fall down bleeding through their body. In water, they will disappear as their body lowers, and a pool of blood will form at their death spot. 
+
+#### On Land 
+
+- [ ] The body will simply fall to the ground bleeding. Again, same animation. And then disintegrate. We can leave pool of blood on the ground as well if you want. 
+
+### After Player Dies [optional]
+
+- [ ] Nothing special as they just return to idle state. 
+
+### Execution [optional]
+
+#### Fast Glory Kill
+
+- [ ] In fast glory kill Hestmor just puts her hand down the Tadaki Ei' Tsko's throat and pulls out the spear gun. 
+
+#### Slow Glory Kill
+
+- [ ] In slow glory kill Hestmor rips the creature from jaw to stomach, and then take out the spear gun from its body. 
+
+
+### When Shot (optional)
+
+- [ ] As mentioned in taking damage section, the same thing will happen when melee, in that they will slide back.
+
+
+### Specific Behaviors [optional]
+
+- [ ] This is not a programmer's thing, more of an artist but just mentioning here, that in the Unantunala boss fight, they will birth themselves by eating out of her body. This is as said an animation thing if anything. 
+
+</detail>
