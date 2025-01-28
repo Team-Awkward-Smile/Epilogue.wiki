@@ -461,4 +461,54 @@ Tadaki Ei' Tsko (for easy speaking purposes, you can abbreviate it to TET)
 
 - [ ] This is not a programmer's thing, more of an artist but just mentioning here, that in the Unantunala boss fight, they will birth themselves by eating out of her body. This is as said an animation thing if anything. 
 
-</detail>
+</details>
+
+<details>
+<summary> Kak-Karau-Hakan </summary>
+
+### Idle [required]
+
+- [ ] The creature will remain still at its position the entire time since it belongs to the environmental enemy variety. It's tongue will stretch all the way to the ground. 
+
+### Combat [required]
+
+- [ ] When Hestmor steps onto its tongue's detection range, the tongue wraps itself around Hestmor's neck and pulls her up. 
+
+- [ ] In case of other hearts, Hestmor will get a small bite and break free.
+
+- [ ] in case of one heart, she will die and her head will be chomped up (i know this is probably more of an animator's thing, but just leaving it here as a reminder in general).  
+
+### Growl [required]
+#### Level 1 Growl 
+- [ ] In level 1 growl, the enemy will retract its tongue by one unit for 3 seconds. Giving Hestmor a chance to escape its grasp by a long slide. 
+
+#### Level 2 Growl 
+- [ ] In level 2 growl, the enemy will retract its tongue by two units for 3 seconds, giving Hestmor a chance to escape its grasp by a medium slide. 
+
+#### Level 3 Growl 
+
+- [ ] In level 3 growl, the enemy will retract its tongue by three units for 3 seconds, allowing Hestmor a chance to escape its grasp by just simply walking past it.   
+
+
+### Dying [optional]
+
+- [ ] Upon death it will burst and its body parts will fall to the ground. 
+
+### After Player Dies [optional]
+
+- [ ] Munching sound can be heard as its mouth can be seen chewing on the fresh Hestmor skull it has eaten. 
+
+
+### When Shot (optional)
+
+- [ ] When shot, the creature will close its eyes and retract its tongue. 
+
+### Specific Behaviors [optional]
+
+- [ ] Since this is an venus fly trap equivalent, if an Icarasia is lured to its tongue, the Icarasia will get caught and be eaten. 
+
+- [ ] Since Vafa Keleth is of the same height-weight ratio as Hestmor, it will be able to pick it up, but Vafa Keleth will throw fire at him, and kill him immediately. 
+
+- [ ] In case of other enemies, they would be too heavy for it to lift. So the tongue will lift them a few inches before the enemies drop back to the ground on their own. (we won't even require any animations I believe, just the sprites being lift up; but we can add something special in post production if the artist agrees to it)
+
+</details> 
