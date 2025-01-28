@@ -463,6 +463,8 @@ Tadaki Ei' Tsko (for easy speaking purposes, you can abbreviate it to TET)
 
 </details>
 
+## Environmental Enemies
+
 <details>
 <summary> Kak-Karau-Hakan </summary>
 
@@ -512,3 +514,99 @@ Tadaki Ei' Tsko (for easy speaking purposes, you can abbreviate it to TET)
 - [ ] In case of other enemies, they would be too heavy for it to lift. So the tongue will lift them a few inches before the enemies drop back to the ground on their own. (we won't even require any animations I believe, just the sprites being lift up; but we can add something special in post production if the artist agrees to it)
 
 </details> 
+
+# Stage 2 Boss - Unantunala 
+
+(Note: will fill this later) 
+
+# Stage 3 Enemies 
+
+## Regular Enemies 
+
+<details>
+<summary>Temela Umami Chibara (or short for TUC) </summary>
+
+### Idle [required]
+- [ ] When player is not detected, it would be sleeping on the ground OR a water body if its nearby. 
+
+- [ ] Some of them maybe running back and forth, in such case there might be a dead body nearby to suggest a freshly eaten corpse. 
+
+- [ ] **Detection:** When player is detected while it is sleeping, it will first get on its feet and throw projectile at it. 
+
+- [ ] **Detection:** When player is detected while it is running around, it will storm closer to Hestmor to give her a kick (melee). 
+
+### Combat [required]
+- [ ] For melee they get closer and give Hestmor a kick. 
+
+- [ ] For projectile, they shoot out their own second head from their ass. 
+
+
+### Growl [required]
+
+#### Level 1 Growl 
+
+- [ ] Level 1 Growl Makes them angry as if they were at a distance throwing projectile, they will get closer to you and switch the melee. 
+
+- [ ] If they were already at a melee state, then they will give you two successive kicks instead of one. 
+
+#### Level 2 Growl 
+
+- [ ] At level 2 growl, they will get a bit afraid, and take four or five steps back from Hestmor for 2-3 or seconds i guess. During this backing up state, they won't respond to any attacks given and take it like a bitch. 
+
+#### Level 3 Growl 
+
+- [ ] At level 3 growl, they will run away in the opposite direction of Hestmor for good 5 seconds. When they regain composure instead of going near Hestmor, they will stay at whatever position they stopped to. 
+
+- [ ] In case they hit a wall while running away, they will stop running regardless of time. 
+
+- [ ] If Hestmor gets in their detection range again, combat resumes as normal.  
+
+
+### Taking Damage [optional]
+
+- [ ] When taken damage by either Melee or shooting, they will remain still at their position. 
+
+- [ ] Upon taking damage, they will experience a stun of few seconds. 
+
+
+### Vulnerability [optional]
+
+- [ ] When in vulnerability threshold, their entire body sprite would change from that of a creature with endoskeleton to a creature with exoskeleton. (See story bible for more information https://github.com/Team-Awkward-Smile/Epilogue/wiki/Story-Bible#temela-umami-chibara-or-short-for-tuc) 
+
+
+### Desperation [optional]
+
+- [ ] When in Kamikaze mode, the creature will attempt to headbutt the player. 
+
+
+### Dying [optional]
+
+- [ ] When dying normally, it will bleed a bit and fall to the floor. 
+
+
+### After Player Dies [optional]
+
+- [ ] They will T-bag hestmor's corpse. 
+
+### Execution [optional]
+
+#### Fast Glory Kill 
+
+- [ ] In fast kill, Hestmor will directly pull the undeveloped head out of TUC's ass and blood will fall out from the ass if droves when the weapon is removed. 
+
+#### Slow Glory Kill 
+
+- [ ] In slow kill, Hestmor will first tear of its legs, then she will tear apart his butt by splitting it open, that the weapon and the guys of this creature will fall out on the floor. Hestmor will then pick up the weapon automatically.  
+
+
+#### When Shot (optional)
+
+- [ ] When shot normally, they will slightly bleed, but it won't cause a change in their behavior. 
+
+Specific Behaviors [optional]
+
+- [ ] If they accidentally come in the front of Vafa Keleth when its throwing out fire, then a bit of STEAM will evaporate from it. 
+
+
+
+</details>
