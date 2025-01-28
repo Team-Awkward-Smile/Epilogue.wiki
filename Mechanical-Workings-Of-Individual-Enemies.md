@@ -607,6 +607,59 @@ Specific Behaviors [optional]
 
 - [ ] If they accidentally come in the front of Vafa Keleth when its throwing out fire, then a bit of STEAM will evaporate from it. 
 
+</details>
+
+## Environmental Enemies 
+
+<details> 
+<summary> Weeseat Dentacle </summary>
+
+### Idle [required]
+
+- [ ] When idle, it will remain still with its spike parts showing upwards. 
+
+### Combat [required]
+
+- [ ] It has only one attack. If hestmor passes it, then it will slam itself on the ground (in a 2.5 D manner). 
+
+- [ ] If it gets Hestmor at 3 or 2 health, then one health will be removed. 
+
+- [ ] If it kills Hestmor, then its spikes in front can be seen bleeding. 
+
+
+### Growl [required]
+
+Growls have no effects on Weeseat dentacles. 
+
+
+### Taking Damage [optional]
+
+- [ ] The only area it can damage at, is its eye on its back, which is only exposed when it slams itself on the ground. So the player will have to dodge by sliding to expose this eye. 
+
+
+### Dying [optional]
+
+- [ ] When dead, its eye will burst and a bubbled form of Omega-3 fatty acid will pour out. 
+
+(Note for vitor: should we make this omega-3 fatty acid drinkable to restore health? Since I just realized that a common source of Omega-3 fatty acid is fish, which is beneficiary for cats). 
+
+
+### After Player Dies [optional]
+
+- [ ] As mentioned in the combat, section, its spikes may bleed. (sorry for the repetition). 
+
+
+### When Shot (optional)
+
+- [ ] Whether shot or meleed in its eyes, it will show the same behavior as told in *Taking Damage* section. 
+
+
+### Specific Behaviors [optional]
+
+(May need discussion)
+
+- [ ] This is a super, super, secret easter egg idea referencing this - https://www.youtube.com/watch?v=RkgO8kTcS6g . If the player goes into the audio files and replace the stage music with this audio file https://downloads.khinsider.com/game-soundtracks/album/maniac-mansion/12.%2520Tentacle%2520Mating%2520Call.mp3 , then Weeseat Dentacles will start dancing instead of attacking, with the dialogue, "FUCK YEAH, TENTACLE MATING MUSIC" showing above their head.  
+
 
 
 </details>
