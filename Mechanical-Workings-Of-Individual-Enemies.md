@@ -663,3 +663,7 @@ Growls have no effects on Weeseat dentacles.
 
 
 </details>
+
+# Stage 3 Boss - Jovam and Jonan 
+
+Note: will write the mechanical workings of the boss later
