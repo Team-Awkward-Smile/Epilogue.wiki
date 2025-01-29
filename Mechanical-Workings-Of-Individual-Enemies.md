@@ -771,7 +771,7 @@ Then it will turn to four or three layers from either bottom or up; allowing Hes
 
 
 
-###Combat [required]
+### Combat [required]
 
 - [ ] It only has one combat move since it is an environmental enemy, and that is if Hestmor steps on it, he will bite. 
 
