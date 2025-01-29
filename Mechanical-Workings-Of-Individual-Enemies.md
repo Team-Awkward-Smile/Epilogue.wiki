@@ -667,3 +667,93 @@ Growls have no effects on Weeseat dentacles.
 # Stage 3 Boss - Jovam and Jonan 
 
 Note: will write the mechanical workings of the boss later
+
+
+# Stage 4
+
+## Regular enemies 
+<details>
+<summary>Korgo-ahan</summary>
+
+### Idle [required]
+
+- [ ] When Hestmor is not detected they can be seen meditating on the ground with their scythe buried straight up. 
+
+- [ ] **Detection:** Upon Detection they spring up to their feet and grab their scythe. 
+
+- [ ] **Detection:** After they have gotten to their feet though, they will never approach Hestmor themselves, and will spit projectile at her. 
+
+- [ ] **Detection:** Only when Hestmor herself comes near them, do they switch to melee. 
+
+### Combat [required]
+- [ ] Melee: For melee they swing their scythe. 
+- [ ] (Note: This is more of an animation thing than anything as a reminder) Whenever they swing their scythe, they have trouble pulling its weight and almost falls down sideways in trying to swing it.
+
+- [ ] Projectile: They throw spread bullet from their mouth. Which is similar to this. 
+
+![image](https://github.com/user-attachments/assets/46af44d5-490c-4237-85bb-2e0ccbdc3039)
+
+- [ ] (Note: again, more of an animation thingey) They spit spread bullets from their mouth, and do a gagging motion before throwing that.
+
+### Growl [required]
+#### Level 1 Growl 
+
+- [ ] Melee: Level 1 growl will make their scythe swing slower. 
+
+- [ ] Projectile: Level 1 growl will reduce the number of spread patterns thrown out of the mouth. For example of the pattern is of five layers usual. 
+
+![image](https://github.com/user-attachments/assets/02a0947e-057e-414e-9e71-8ffd2f993fb3)
+
+Then it will turn to four or three layers from either bottom or up; allowing Hestmor better area to dodge. 
+
+#### Level 2 Growl 
+
+- [ ] Level 2 growl is what would make them angry, and the only time, if they are at a distance they will come closer to themselves instead of the other usual way around. 
+
+- [ ] If they are already close though, then it will cancel out their next swing of scythe. 
+
+#### Level 3 Growl 
+
+- [ ] A level 3 growl will stun them at their place for a good part of a 6 or so seconds. 
+
+
+
+
+
+### Taking Damage [optional]
+
+- [ ] When taking damage, they don't move at all because of their heavy weight. 
+
+- [ ] (Currently this is just a suggestion) Perhaps due to their fat body, it is Hestmor that gets bounced back a few steps if she melees them. The korgo-ahan will still be the one to receive the damage, but yeah, thought that might be funny. 
+
+### Vulnerability [optional]
+
+- [ ] Upon reaching vulnerability threshold, their armor will break. 
+
+- [ ] When vulnerable they will roll on the floor in their stun state. 
+
+### Desperation [optional]
+
+- [ ] If they are in Kamikaze mode, they will roll towards Hestmor. Like, they will roll their entire body towards Hestmor, and the crush of it can kill her.
+
+### Dying [optional]
+- [ ] Upon normal death, their body will deflate like a balloon as blood will pour out onto the land. If Hestmor slides on this poured blood, she will reach extra distance. 
+
+### After Player Dies [optional]
+
+- [ ] After Hestmor dies, they decapitate her head with their scythe. 
+
+### Execution [optional]
+- [ ] When killed in slow glory kill, hestmor will make a slash on their guts, making said guts fall out, and then ripping upwards would take out their entire head for weapon.
+
+- [ ] When killed in fast glory kill, Hestmor will just round-house kick the head out of the skull (upwards) and then will quickly catch the head.
+
+### When Shot (optional)
+
+- [ ] The bullets that hit their skin will do damage, but those that hit their armor might deflect (needs discussion)
+
+### Specific Behaviors [optional]
+- [ ] The working of them also works on a chain AI observation. Basically if there are two enemies in the room, and you kill first one by shooting it in the stomach, then the second one would lay down everytime you try to shoot it at the stomach. So you would either have to shoot at head or legs. This might or might not work. So, we can abandon this if possible. But it is not a complete learning process. Basically information given to enemies of one room, won't carry over to enemy of another room. It is basically on the fact, if there are two Korgo-ahans in 100 unit distance from each other, then one can observe how the player kills the first one, and try to avoid the same mistakes. Base word: Try. I do have a flowchart in mind on how that works. But yeah, out of all the things, this idea might get the axe easily if it does work out in the first few rounds of testing, since...it already sounds like a nightmare, even if I think it is pullable since I do have the behaviors in mind. ;o
+
+
+</details>
