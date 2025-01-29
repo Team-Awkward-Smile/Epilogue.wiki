@@ -757,3 +757,66 @@ Then it will turn to four or three layers from either bottom or up; allowing Hes
 
 
 </details>
+
+## Environmental Enemies 
+
+<details>
+<summary> Vicious Ribiscus </summary>
+
+### Idle [required]
+
+- [ ] When Hestmor is not detected, its mouth remain open on the ground. 
+
+- [ ] **Detection:** As soon as Hestmor steps on it, its jaw will snap. 
+
+
+
+###Combat [required]
+
+- [ ] It only has one combat move since it is an environmental enemy, and that is if Hestmor steps on it, he will bite. 
+
+- [ ] To get out of its grasp, the player will have to hit the attack button repeatedly or it will drain their entire health. 
+
+
+### Growl [required]
+
+#### Level 1 
+
+Level 1 growl has no effect on the enemy. 
+
+#### Level 2 
+
+Level 2 growl has no effect on the enemy. 
+
+#### Level 3 
+
+- [ ] In level 3 growl, all the Vicious ribiscus in Hestmor's 100 unit radius will shut their mouth for five-to-eight seconds, allowing her to walk over them. 
+
+
+
+### Taking Damage [optional]
+
+- [ ] They cannot be melee. If the player attempts to, they will get their foot trapped. 
+
+
+Dying [optional]
+
+- [ ] When they die, their jaw opens as their entire body disintegrates. 
+
+
+When Shot (optional)
+ - [ ] When shot, their jaws will snap for two seconds before opening back up. Allowing the player to walk past them. 
+
+Specific Behaviors [optional]
+
+- [ ] (needs discussion) I was thinking if heavier enemies like Korgo-ahan or TUC walk over them, they will die from the pressure of weight put upon them. Same thing goes for Vafa' Keleth, as they may die from their heat. 
+
+- [ ] (needs discussion) The only enemy I was thinking that could get trapped on them were TET, but dunno if making additional animation for it would be worth it. So will put this on a "things we can add in post-production if we have the energy and will" list. 
+
+
+</details>
+
+
+# Stage 4 Boss - Kokisho 
+
+Note: Will write this later. 
