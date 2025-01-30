@@ -916,4 +916,57 @@ Note: Will write this later.
 - [ ] Note, they don't simply walk, they hop. Basically they will hop forward instead of walking, so they will always skip a few blocks and stuff while in movement. 
 
 
-</detail>
+</details>
+
+## Environmental Enemies 
+
+<details>
+
+<summary> Laqua Biramba </summary>
+
+(Note: Think of this creature like a deadly see-saw)
+
+(In case any description here seems confusing, then let me know, and I will try to explain it better with drawings.)
+
+### Idle [required]
+
+- [ ] When Hestmor is not detected, this creature will remain still, with both its balancing board like thorns resting at equal height. 
+
+- [ ] **Detection:** It will tilt in Hestmor's direction to stomp her with one of her thorns.  
+
+### Combat [required]
+
+- [ ] It tilts left and right, hoping to crush Hestmor with his thorns. That's it, that its function as an environmental enemy. 
+
+### Growl [required]
+
+All levels of Growl has no effect on the enemy.
+
+
+### Taking Damage [optional]
+
+- [ ] When taking damage, maggots pour out of its mouth and eye socket. 
+
+## Dying [optional]
+
+- [ ] When dying, its face will go flat, and all get covered in the maggots that pour out in droves and almost cover its face. [More of an animation thingey.]
+
+### After Player Dies [optional]
+
+- [ ] It will go back to its idle position after player death. 
+
+
+### When Shot (optional)
+
+- [ ] Same as taking damage. 
+
+
+### Specific Behaviors [optional]
+
+- [ ] At one point, the player will encounter a Laqua Biramba that is tired and visible ill (more maggots pore out of its eye socket and mouth). The player can make an enemy fall on one of its plank and climb up on the other side of the plank. When the enemy falls, the creature leans heavily on one side, propogating Hestmor up in the air.
+
+
+
+</details>
+
+# Stage 5 Boss - Foki-Umia 
