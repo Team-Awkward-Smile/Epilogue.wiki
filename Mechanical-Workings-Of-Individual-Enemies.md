@@ -820,3 +820,100 @@ Specific Behaviors [optional]
 # Stage 4 Boss - Kokisho 
 
 Note: Will write this later. 
+
+# Stage 5 Enemies 
+
+## Regular Enemies 
+
+<details>
+<summary> Chi-Chairpo </summary>
+
+### Idle [required]
+
+- [ ] When Chi-Chairpo have not detected Hestmor, they could be seen moving their jaws as if chewing something. [More of an animation thingey] Bottom line is they stand still in one place. 
+
+- [ ] If there are two Chi-Chairpo's nearby, they can be seen staring at each other and moving their mouth as if holding a conversation. If there are three then the third one would be ignored in conversation. 
+
+![image](https://github.com/user-attachments/assets/1ba537f4-57c8-4a82-99de-2356a0e98df0)
+
+- [ ] **Detection:** Whenever they spot Hestmor nearby, their first line of attack is the spit attack - regardless of the distance. 
+
+
+### Combat [required]
+
+- [ ] They spit an acidic goo as a projectile, that forms a puddle on the ground. When hestmor gets hit by it, she at first obviously loses a health, but if she remains standing with the goo beneath her, she will get trapped in it. (Since this follows the logic of the puddle, Hestmor will have to front roll to get out of the puddle before the creatures come near her to melee.) 
+
+- [ ] Projectile pattern is follows spitting logic, so it isn't in a straight line but always locked onto Hestmor's position before they spit it out. (but obviously when the spit is out, hestmor can dodge forward or backward to escape the projectile.) 
+
+![image](https://github.com/user-attachments/assets/5c7561d3-24ae-44f8-9606-8fc2403d2878)
+ 
+
+- [ ] If Hestmor is trapped in their goo, then they will come near her to melee. The melee is them hitting you with the tentacle.
+
+### Growl [required]
+
+#### Level 1 Growl 
+
+- [ ] A level 1 growl would stun them in their position for 1 or 2 second. 
+
+#### Level 2 Growl 
+
+- [ ] Level 2 growl will make them unable to change position (read specific behavior for further details). Basically if they are standing upside down on the ceiling they will be unable to fall to the ground and if they are on ground, they will be unable to fall back to the ceiling. This effect lasts for a good 10-15 seconds. 
+
+#### Level 3 Growl 
+
+- [ ] On level 3, it will mess with their lock-on on hestmor, and they will miss all of their spit shots for the next 5-10 seconds. Making them unable to hit Hestmor. 
+ 
+
+### Taking Damage [optional]
+
+- [ ] They will slide a few inches upon being hit, and their mouth will open in agony and SFX of them screaming will play. 
+
+
+### Vulnerability [optional]
+
+- [ ] When vulnerable and spinning, some of Zagara's parasites can be seen spitting out of their mouth. (Note this is more animation thingey)
+
+### Desperation [optional]
+
+- [ ] When in Kamikaze mode, their entire eye will go red, and they will jump towards Hestmor in an attempt to grab her.
+
+- [ ] If grabbed, they will lift Hestmor by their tentacles, and then do an acid spill on her over and over again, until she is dead. In order to break free Hestmor will have to repeatedly press the attack button.
+
+
+### Dying [optional]
+
+- [ ] When dead, their goo will spread at their dying spot, creating a temporary puddle for 2-5 seconds before fading away. However, if Hestmor lands on this puddle she won't lose a health, only get stuck that would require a front roll to get out like any puddle. 
+
+
+### After Player Dies [optional]
+
+- [ ] After player's death, they will hop away from her. Not even bothering to eat her. 
+
+- [ ] In the secret co-op mode, if they manage to kill both BOB and Hestmor, and if two Chi-chairpo are standing nearby, they will take out a can of fanta and cheers with each other. (This is for post production, and animation, and only if we got time or wish to add this. Need discussion regarding that secret co-op mode later.) 
+
+
+### Execution [optional]
+
+- [ ] In Fast glory kill, Hestmor will simply put her hand in their mouth (we can reuse some animation from Icarasia fast glory kill here) and pull out the acid gun from it. 
+
+- [ ] In Slow Glory Kill, Hestmor will dig both her claws on their upper jaw, and put one leg on their lower jaw and then rip them from up to down. 
+
+
+### When Shot (optional)
+
+- [ ] If they manage to get shot (read specific behaviors), then in case they were standing up when shot, they will fall down, and if they were standing on the group, they will jump to the ceiling. 
+
+- [ ] If shot by a flamethrower or spread gun, they will remain in their position but **not** be stunned. 
+
+- [ ] If hit by the spear gun (their biggest weakness), then they will go stun on their place for a few minute seconds. 
+
+
+### Specific Behaviors [optional]
+
+- [ ] They dodge attacks. Yes. If Hestmor shoots at them Horizontally with a gun that is anything but a flamethrower or spread gun, they will jump upward or downwards. In order to defeat them, Hestmor will have to shoot at them diagonally or vertically.
+
+- [ ] Note, they don't simply walk, they hop. Basically they will hop forward instead of walking, so they will always skip a few blocks and stuff while in movement. 
+
+
+</detail>
