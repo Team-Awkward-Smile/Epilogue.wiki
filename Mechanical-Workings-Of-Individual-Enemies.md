@@ -1040,6 +1040,8 @@ Note: Will write mutated mifa fish behavior later.
 - [ ] For melee, they will attempt to bite off Hestmor with their jaw.  
 
 
+
+
 ### Vulnerability [optional]
 
 - [ ] When on their knees while vulnerable, and as their head rotates around, their two big teeth can be seen shaking at their places. 
@@ -1072,10 +1074,33 @@ Note: Will write mutated mifa fish behavior later.
 
 - [ ]  It is at second hurt, that they will actually get closer for melee.
 
+- [ ] While the sticky gun damage them a little because of the acid, they do not remain stuck at place unlike other enemies, because the nature of the sticky skin they have, they easily wither out of it. In fact, they may not even be stun at a place because of it. 
+
+
 ### Specific Behaviors [optional]
 
 - [ ] While meditating their light on their head lamp may blink to say, "This enemy is not inside me. This voice is not me." 
 
+- [ ] While drinking water, the head lamp will blink in yellow to say, "Perhaps clenching the thirst will make this mad voice in my head go away." 
 
+- [ ] When they notice Hestmor, the lantern on their head blinks in "your enemy" in morse code. However, unlike other blinks, this blinking happens in red color to signify that the Zagara parasite is inside them.
+
+- [ ] Whenever they get hurt, in morse code, their headlight blinks, "pain".
+
+- [ ] When they are vulnerable, the headlamp in red will blink, "You cannot die. You must serve me." 
+
+- [ ] When they melee, their headlamp blinks in yellow, "Get away, it hurts!" 
+
+- [ ] When they shoot, their headlamp blinks in yellow, "The voice, it is telling me to kill this creature." 
+
+- [ ] When Hestmor fails to kill them and they turn into kamikaze mode, their headlight will blink in yellow, "Death doesn't feel scary anymore."
+
+- [ ] (super secret easter egg) if the player is recording their gameplay, then their headlamp may blink, "Why are you looking at the footage of the game when you can easily be playing it? Are you stupid?" 
+
+- [ ] (in secret co-op mode) if in co-op mode with BOB, their headlamp will blink, "Hamburger, cheeseburger, Big Mac, Whopper" instead. 
+
+- [ ] (super secret easter egg) If the player has tentacle mating music on (see weeseat dentacle) then their headlamp will say, "Ooo, sugoi kawaii. Mesa want some tentacle in my bussy." 
+
+- [ ] (super secret easter egg) If they player replaces the stage music in the audio files with the Rick Roll, the headlamp will sing the entire lyrics with the song as it plays. (Note: this one might be tricky in case we want to keep the blinking in line with the music.)    
 
 </details>
