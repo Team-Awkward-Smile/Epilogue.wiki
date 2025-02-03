@@ -970,3 +970,112 @@ All levels of Growl has no effect on the enemy.
 </details>
 
 # Stage 5 Boss - Foki-Umia 
+
+Note: will write boss entry later 
+
+# Bonus Level 
+
+## Regular Enemies 
+
+Note: Will write spider-children behavior after discussion. 
+
+# Bonus level boss - Spider-mother 
+
+Note: I am thinking of some meta tricks for her, but will write finalized versions here after group discussion. 
+
+# Stage 6 
+
+Note: will write stage enemies behavior after discussion. 
+
+# Stage 7 
+
+Note: Will write mutated mifa fish behavior later. 
+
+# Stage 8 
+
+## Regular Enemies 
+
+<details>
+
+<summary> Blight-Mantee </summary>
+
+### Idle [required]
+
+- [ ] When not noticing Hestmor, they can be seen meditating on the ground.
+
+- [ ] If they are near a water body, then they can be seen gulping them water instead. [more of an animation thing that a gameplay one.] 
+
+- [ ] **Detection:** When they notice Hestmor, they will get in a medium distance from her (100 units for test value), and will try to shoot her with their projectile. 
+
+
+### Combat [required]
+- [ ] For projectile, attack they shoot flesh from their noses. 
+
+### Growl [required]
+
+#### Level 1 
+
+- [ ] In level 1 growl, their lamp will glow in morse code saying, "Danger! Danger!" in yellow color, and they will move 50 units back and continue the combat. 
+
+- [ ] If they are engaged in melee combat with Hestmor, then they will move back 50 units and return to projectile. 
+
+#### Level 2 
+
+- [ ] In level 2 growl, their lamp will glow in morse code saying, "We may die, we may die!" in red color, and they will go stun at their place. 
+
+#### Level 3 
+
+(needs discussion)
+
+- [ ] In level 3 growl, their lamp will glow in morse code saying, "It is that monster! It is true! She is the one who killed me before!" in red, and the Blight Mantee in confusion will damage itself by punching itself. Taking a few HP off. 
+
+- [ ] If they are in a group, in confusion, the blight mantee may hit a friend instead.   
+
+
+### Taking Damage [optional]
+(Note: also check when shot) 
+
+- [ ] if the player goes near them and melee them, they will switch to melee as well. This projectile is like a shotgun per se. 
+
+- [ ] For melee, they will attempt to bite off Hestmor with their jaw.  
+
+
+### Vulnerability [optional]
+
+- [ ] When on their knees while vulnerable, and as their head rotates around, their two big teeth can be seen shaking at their places. 
+
+
+### Desperation [optional]
+
+- [ ] In kamikaze mode, they will remove two of their longer teeth, and holding them in their hand, they will attempt to slash/stab at Hestmor. 
+
+
+### Dying [optional]
+
+- [ ] In normal death, their head just detaches from their body and rolls on the ground, as the rest of the body falls before disintegration. 
+
+
+### After Player Dies [optional]
+
+- [ ] When Hestmor dies, they will go back to meditation, and the head lamp on their head will blink in morse code, "I am now Zagara, I am a part of him, he has accepted me." 
+
+### Execution [optional]
+
+- [ ] In fast kill, Hestmor will round-house kick as the head detaches from body, and then catching the head, she will take out the shotgun from it. 
+
+- [ ] In slow kill, Hestmor will bite down on the enemy's head, and then rip their nose off, before puncturing the eyes of the enemy and splitting the entire head in half, and then taking the gun out of their body.  
+
+
+### When Shot (optional)
+
+- [ ] When they are shot for the first, they will only gradually move by 20 units and try to continue projectile.
+
+- [ ]  It is at second hurt, that they will actually get closer for melee.
+
+### Specific Behaviors [optional]
+
+- [ ] While meditating their light on their head lamp may blink to say, "This enemy is not inside me. This voice is not me." 
+
+
+
+</details>
