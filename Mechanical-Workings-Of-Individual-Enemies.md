@@ -1104,3 +1104,118 @@ Note: Will write mutated mifa fish behavior later.
 - [ ] (super secret easter egg) If they player replaces the stage music in the audio files with the Rick Roll, the headlamp will sing the entire lyrics with the song as it plays. (Note: this one might be tricky in case we want to keep the blinking in line with the music.)    
 
 </details>
+
+## Environmental Enemies 
+
+<details>
+<summary> Mwandora </summary>
+
+Note: I won't be lying chief, their entire mechanical function is almost 1-to-1 copied from the baby enemies in Splatterhouse, with few minor tweaks and behaviors here and there. For more information, you can check this video: https://www.youtube.com/watch?v=rs8ycSFnU-M
+
+### Idle [required]
+
+- [ ] If the egg doesn't notice Hestmor, then there are small bubbles blowing at its spawn point. 
+
+- [ ] **Detection:** When the eggs notice Hestmor in 50 unit distance from themselves, then they swell open and start floating in the air.
+ 
+
+### Combat [required]
+
+- [ ] Upon approx 3 or 5 seconds after floating, the bubbles burst and the baby falls to the ground. Then it makes its way towards Hestmor to sting her. 
+
+- [ ] If Hestmor's body touches the egg, it bursts early. 
+
+- [ ] The enemy dies once it stings Hestmor. 
+
+
+### Growl [required]
+
+#### Level 1 Growl 
+
+- [ ] In level 1 growl, the egg's hatching will be delayed by 1 second. 
+
+- [ ] If the egg is already hatched, then the creature will miss its first sting towards Hestmor. 
+
+#### Level 2 Growl 
+
+- [ ] In level 2 growl, the egg's hatching will be delayed by 2 seconds. 
+
+- [ ] If the egg is already hatched, then the creatures will retreat for 3 seconds.
+
+#### Level 3 Growl 
+
+- [ ] In level 3 growl, the egg's won't hatch even if they touch Hestmor's sprite, and will remain hatchless for 5 seconds. 
+
+- [ ] If the egg is already hatched, then the creature will go stun and roll itself into a ball. 
+
+![image](https://github.com/user-attachments/assets/fe5c5635-380a-4fdc-bb75-6f38bdd1f166)
+
+
+### Taking Damage [optional]
+
+- [ ] The egg dies in one hit. 
+
+- [ ] If the baby is meleed, it will curve itself in a ball for 1 or 2 seconds, before coming back up to sting again. 
+
+
+
+### Dying [optional]
+
+- [ ] If this egg is shot or meleed down before the baby develops, then the egg goes red, falls to ground, and deflates all the blood out of it.
+
+- [ ] If the baby is killed by Hestmor before it can sting, then the same animation of the body melting and dying plays that does when it successfully stings hestmor. 
+
+
+
+### After Player Dies [optional]
+
+- [ ] If the player dies, then one of them will attach themselves to Hestmor's head. (you know where the reference is going) 
+
+![image](https://github.com/user-attachments/assets/f859ab60-d5c0-49be-8412-30d38ac0d18c)
+
+
+
+### When Shot (optional)
+
+Same thing as shot when meleed (read taking damage section) 
+
+
+### Specific Behaviors [optional]
+
+(most of this is sfx, but just writing here as a reminder to myself)
+
+- [ ] They have gradual crying sfx from the point that they are bubble to the point they hatch. 
+
+- [ ] Upon their death, terrible baby crying sfx is heard. 
+
+- [ ] (super secret easter egg; new game +) If in new game+, you decide to kill patches right away and develop love with spider-mother, then arriving at Level 8, the player will find all the mwandora eggs crushed and killed, with no mwandora to spawn. Perhaps to add more to that, in one of the walls behind Hestmor, in the web spider-mother will leave a heart symbol and in middle of that heart symbol, will be mark of her kiss -- except, instead of lipstick its blood. (needs discussion)  
+
+- [ ] (super secret easter egg) If the stage music is replaced by the tentacle mating music, then upon bursting, instead of stinging hestmor, they will just dance at a single. 
+
+- [ ] (easter egg) if the player takes a screenshot for the first time (by pressing F12 on steam or if we are able to determine by any other means), then the creature will roll itself into a ball, and an achievement, "Camera Shy" will pop up.  
+
+</details>
+
+# Boss of stage 8 - Yougona 
+
+Will write this later. 
+
+# Bonus level - Morrikan 
+
+Will write it more 
+
+# Stage 9 
+
+Will write armored icarasia behavior after discussion. 
+
+# Stage 9 - Boss: Jumangura 
+
+Will write this one later. 
+
+# Stage 11 
+
+Will write mechanical workings of all Zagara phases after discussion. 
+
+# Stage 12 
+
+Will write mechanical workings of all Zagara phases after discussion. 
