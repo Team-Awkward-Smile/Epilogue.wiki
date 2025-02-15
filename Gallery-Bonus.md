@@ -40,5 +40,8 @@ Will add any extra bonus content here for backup and reminding purposes this pag
 
 ![image](https://github.com/user-attachments/assets/f820a51c-fe28-4c3c-8530-78ef8bac2549)
 
+# Sometimes its hard being a Hestmor by Skaers 
+
+![image](https://github.com/user-attachments/assets/d728fbac-efa2-4cda-bba3-a76a8c5b84dd)
 
 
