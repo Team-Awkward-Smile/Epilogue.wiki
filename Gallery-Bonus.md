@@ -44,4 +44,8 @@ Will add any extra bonus content here for backup and reminding purposes this pag
 
 ![image](https://github.com/user-attachments/assets/d728fbac-efa2-4cda-bba3-a76a8c5b84dd)
 
+# Idiots with a pen (a feline representation of art directors Lorenzo [orange kitty] and Mint [black kitty] hard at work) by mintbiscuits 
+
+![image](https://github.com/user-attachments/assets/a0ce0a68-91c9-445c-a3ac-321791ec3853)
+
 
