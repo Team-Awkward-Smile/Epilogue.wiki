@@ -80,6 +80,7 @@ Pseudo's Reccomendation Of Anime Appears | Titties-dodging-bullets |
 Pseudo's Reccomendation Of Manga Appears | Is-Vagabond-Still-On-Hiatus | 
 Play Backroom 1995 | Back-rub-me-in-the-backroom | 
 Pseudo's Reccomendation of Podcast | You-either-Kowabana-or-you-Kowanana | 
+Hestmor front roll hurts enemy | Keep-rollin'-rollin'-rollin'-rollin' | 
  
 
  
