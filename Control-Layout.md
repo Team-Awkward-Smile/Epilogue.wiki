@@ -78,6 +78,8 @@ Pseudo's Reccomendation Of Novels Appears | What-A-Novel-Idea |
 Pseudo's Reccomendation Of Visual Novel Appears | Move-my-hips-like-an-educated-prostitute | 
 Pseudo's Reccomendation Of Anime Appears | Titties-dodging-bullets | 
 Pseudo's Reccomendation Of Manga Appears | Is-Vagabond-Still-On-Hiatus | 
+Play Backroom 1995 | Back-rub-me-in-the-backroom | 
+Pseudo's Reccomendation of Podcast | You-either-Kowabana-or-you-Kowanana | 
  
 
  
