@@ -48,4 +48,12 @@ Will add any extra bonus content here for backup and reminding purposes this pag
 
 ![image](https://github.com/user-attachments/assets/a0ce0a68-91c9-445c-a3ac-321791ec3853)
 
+# Robed Maiden Sketch by mintbiscuits 
+
+![image](https://github.com/user-attachments/assets/1a8363c5-6ebe-431e-b157-187c8f5242cb)
+
+# Eepy by mintbiscuits 
+
+![image](https://github.com/user-attachments/assets/df164c18-ca3b-47ca-a14a-55d3196b4ea2)
+
 
