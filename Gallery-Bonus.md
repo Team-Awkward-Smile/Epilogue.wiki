@@ -68,5 +68,8 @@ Will add any extra bonus content here for backup and reminding purposes this pag
 
 ![image](https://github.com/user-attachments/assets/362c3751-9c89-4e64-9219-37b7e4868ea6)
 
+# Game Development by mintbiscuits 
+
+![image](https://github.com/user-attachments/assets/7cc9366d-6385-4d88-9c2a-e6f6e9222de2)
 
 
