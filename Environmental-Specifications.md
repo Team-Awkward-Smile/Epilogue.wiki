@@ -54,3 +54,18 @@ Though again this will be brief and only in direction where Hestmor isn't standi
 - [ ] In certain rooms, Jovam might fill the room with water, needing hestmor to climb up to safety, (this is inspired by the water level from Castlevania Bloodlines https://youtu.be/6mwlzeCeOAQ?t=79 ). If the water catches up with Hestmor then game over. 
 - [ ] The Stage 3 enemies Temela Umami Chibara (or short for TUC) can be seen drinking this water from time to time. 
      
+# Wind - Stage 4 
+
+- [ ] The wind's move from left to right. 
+- [ ] The properties of the wind are somewhat inspired by a similar stage from Ninja Gaiden 2: The Dark Sword Of Chaos (NES). (https://youtu.be/nmR3eU9aKOU?t=161) 
+- [ ] If the player is stationary, the winds will keep pushing them backwards or forwards depending on the direction the player is facing at in context to the wind direction. 
+- [ ] The wind can be both diagonal or horizontal. 
+- [ ] The wind at the boss fight, Kokisho, is horizontal and at its maximum speed (speed yet to determine).
+- [ ] If the player walks, jumps, or slide in the direction of the wind, then they will get an extra boost of speed. 
+- [ ] If the player walks, jumps, or slide against the direction of the wind then they will get a bit of a pushback that will slow them down or in case of jump, land them earlier than expected. 
+- [ ] (needs discussion and testing) if the player jumps vertically, then the will push them as it is a bit in its direction. 
+- [ ] In case of controllers, if the player is going against the direction of the wind, the rumble may vibrate harder.  
+- [ ] The wind may knock down some environmental objects, that can crush the main character. 
+- [ ] (needs discussion) in case of lighter projectile like the ammo of the dung gun, if you shoot it against the wind, then the projectile will go a little far before U-turning it back in Hestmor's direction, possibly hitting her if it comes in Player's path. 
+- [ ] (needs discussion) the fire projectile of the flamethrower throws fire at a reduced diameter. Some of the flames may also travel back in Hestmor's direction when used against the wind direction. 
+   
