@@ -20,6 +20,12 @@
 ![image](https://github.com/user-attachments/assets/27fae8f0-d71c-4bac-8fb3-cef9be09b66e)
 
 
+(Note: This following version had some extra contract and coloring done by mintbiscuits) 
+
+![image](https://github.com/user-attachments/assets/0d684725-6aef-4aef-bab3-c764d10c9451)
+
+
+
 ## Stage 1 - Room 1 
 The first room, just comprises of Hestmor's Nest, as it is. It is mostly a walking and melee room, as Hestmor doesn't get the very first weapon until the second room. The details of the actual "Hestmor's Nest" is provided below. 
 
