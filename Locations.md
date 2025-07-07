@@ -950,3 +950,66 @@ There are no new assets in Stage Room 9.
 
   
  
+# Stage 3 - Lake Of Va' kua-Eunch
+
+## Stage 3 Room 1 - Background object: Diamonds/Pearls 
+
+Lorenzo, this is where your idea for shiny material that you initially was suggesting for Stage 1 and were inspired from warframe or something can come into play in terms of lighting, as they may be the light source of this stage is mostly glowing water and diamonds. 
+Talking about diamonds here, they are shiny, and all. Some are even less of diamonds and more pearls and all. But yeah, they are colorful, they are beautiful, and unlike the ugliness of Stage 1 and 2 or the rest of the game, this is possibly the prettiest looking place in the game, and is shining with glamor and all. 
+The diamonds/pearls are embedded into the walls behind and some what act similarly to the flame torches in Stage 1 do. 
+
+![image](https://github.com/user-attachments/assets/39fee4d0-5c6c-4833-949c-aa28fc14a3a5)
+
+![image](https://github.com/user-attachments/assets/03a08353-ffef-455b-8d08-8206b7418f1e)
+
+![image](https://github.com/user-attachments/assets/c3a380c0-0808-4bb2-9c01-415a6919f751)
+
+![image](https://github.com/user-attachments/assets/f3665191-914d-46d0-b4a7-8c02dbe90eb9)
+
+![image](https://github.com/user-attachments/assets/d0e98ac1-f1d6-4bb0-b74e-6daed939873d)
+
+![image](https://github.com/user-attachments/assets/36d67772-df2e-4908-bbd9-656e9ef887a1)
+
+![image](https://github.com/user-attachments/assets/3a895af1-21ae-4f6b-a217-d86ccc9d46d5)
+
+## Stage 3 Room 1 - Lighting and Walls 
+
+I would say this stage has a big blue-ish motiff, because this stage has pure water in comparison to Stage 2's muddy sewer water. The lighting, well it needs to be a bit discussed with the art team better, but I am thinking of a range between the light blue and turquoise or something. I am not good with color names and all. Hopefully these reference images help. 
+
+ 
+![image](https://github.com/user-attachments/assets/0674c5ba-4f3f-451b-b3e2-31d1bd7324a2)
+
+![image](https://github.com/user-attachments/assets/fca12b3a-981b-4053-a617-1797722b7bad)
+
+![image](https://github.com/user-attachments/assets/cf67e837-9c32-4c9b-aae3-4bd8f22d1913)
+
+![image](https://github.com/user-attachments/assets/cc15ab4e-53ab-4380-8f56-62e65b150e09)
+
+![image](https://github.com/user-attachments/assets/48c4ce9f-b22c-403f-84fa-8e80d021371d)
+
+![image](https://github.com/user-attachments/assets/fe1f0ee4-860e-4cbc-b6e5-e0df339823a7)
+
+![image](https://github.com/user-attachments/assets/ddc549dc-1850-4922-b54c-67af6a3c561f)
+
+## Stage 3 Room 1 - Platform: Water 
+
+The water of this stage is pure, classical bluish depiction of water, and maybe even shining a bit. Basically, just from art alone, the player should feel like drinking it if it makes sense. Here are some references: 
+
+![image](https://github.com/user-attachments/assets/eddb91af-750b-44be-b0f6-e877cf8cbf6d)
+
+![image](https://github.com/user-attachments/assets/81993700-77b7-4140-8991-be7bc17ee954)
+
+![image](https://github.com/user-attachments/assets/2a92cd68-f95f-4a9c-aef6-b8e7e08a832f)
+
+![image](https://github.com/user-attachments/assets/c5d9c56a-52a0-4e3f-9d1b-f94543198597)
+
+![image](https://github.com/user-attachments/assets/0aef2cc7-356e-4a71-a85a-be3e779e599c)
+
+![image](https://github.com/user-attachments/assets/b492c762-eef7-4e71-bfa0-419b9f7b01f6)
+
+![image](https://github.com/user-attachments/assets/d805686e-d50f-4657-9ec0-f7e81d181a79)
+
+![image](https://github.com/user-attachments/assets/6483d44a-27c0-4fff-9bf3-8b9a7c4a83a0)
+
+
+
