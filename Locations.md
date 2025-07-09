@@ -1012,4 +1012,3 @@ The water of this stage is pure, classical bluish depiction of water, and maybe 
 ![image](https://github.com/user-attachments/assets/6483d44a-27c0-4fff-9bf3-8b9a7c4a83a0)
 
 
-
