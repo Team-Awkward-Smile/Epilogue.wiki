@@ -1011,4 +1011,18 @@ The water of this stage is pure, classical bluish depiction of water, and maybe 
 
 ![image](https://github.com/user-attachments/assets/6483d44a-27c0-4fff-9bf3-8b9a7c4a83a0)
 
+## Stage 3 Room 2 - Platform 
 
+The more solid ground platform of the stage still has some wetness to it, including diamonds embedded in it. 
+
+<img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/23c5063d-e85f-48e5-940b-9816305cb50d" />
+
+Since blue and white are the main color motiff of the stage, it is similar to the walls in the background where they have rocky like surface to them with jewels/diamonds/pearls/rubies whatever-whatever you know. 
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/b781abb1-1d06-44a1-a9f3-ecb8cbd5b8b5" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b296d6c5-bc9e-4166-b0fc-eb255132e531" />
+
+<img width="462" height="280" alt="image" src="https://github.com/user-attachments/assets/e8eb405a-a51d-4cfc-8c42-1cc3fa6782f2" />
+
+## Stage 3 Room 2 - 
