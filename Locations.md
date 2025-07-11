@@ -1011,7 +1011,14 @@ The water of this stage is pure, classical bluish depiction of water, and maybe 
 
 ![image](https://github.com/user-attachments/assets/6483d44a-27c0-4fff-9bf3-8b9a7c4a83a0)
 
-## Stage 3 Room 2 - Platform 
+## Stage 3 Room 2 - Platform: Dead bodies 
+
+In stage 3 room 2, we are not on solid grounds yet, but there are dead bodies floating on the water that the player can jump on. The dead bodies mainly belong to new priests as an example of some slaughter carried out by old priest. 
+
+<img width="612" height="408" alt="image" src="https://github.com/user-attachments/assets/96a998f3-1e02-4a6f-af4a-6cd32208d271" />
+
+
+## Stage 3 Room 3 - Platform: Ground 
 
 The more solid ground platform of the stage still has some wetness to it, including diamonds embedded in it. 
 
@@ -1025,4 +1032,4 @@ Since blue and white are the main color motiff of the stage, it is similar to th
 
 <img width="462" height="280" alt="image" src="https://github.com/user-attachments/assets/e8eb405a-a51d-4cfc-8c42-1cc3fa6782f2" />
 
-## Stage 3 Room 2 - 
+
