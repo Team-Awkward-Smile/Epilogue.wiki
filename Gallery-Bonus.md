@@ -5,6 +5,7 @@ Will add any extra bonus content here for backup and reminding purposes this pag
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/d3f920a2-340e-474b-92f2-7eaa11d2c9b0)
 
 # First Hestmor Doodle by Pseudo64
+(as you can see the name hestmor came from me randomly rearraging of the words Thermos, until it spelled something cool XD) 
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/71bca86c-74a2-4d85-bd20-da599735aeb1)
 
