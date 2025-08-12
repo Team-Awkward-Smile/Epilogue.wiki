@@ -1314,6 +1314,9 @@ The Gun that is extracted from this monster, is without a doubt, the fire gun or
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/03177bcd-db63-4ace-a240-7e2780baee7b)
 
+<img width="833" height="833" alt="image" src="https://github.com/user-attachments/assets/8ef7252f-b568-4088-95bb-15234c642da7" />
+
+
 
 
 * **Name: ** Tadaki Ei' Tsko (Human language), Hikarwarnah (Old priest Language), Hikarwsamah (New Priest Language)
