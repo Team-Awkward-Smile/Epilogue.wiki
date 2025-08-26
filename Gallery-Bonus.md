@@ -77,5 +77,8 @@ Will add any extra bonus content here for backup and reminding purposes this pag
 
 <img width="612" height="617" alt="image" src="https://github.com/user-attachments/assets/c1d7b7a7-bc8a-437e-ade7-59404a6959a5" />
 
+# Flesh door alternative by Lorenzo (Skaers) 
+
+<img width="1110" height="833" alt="image" src="https://github.com/user-attachments/assets/fd11b8c2-3c97-4c6c-88e6-3ef102deb59f" />
 
 
