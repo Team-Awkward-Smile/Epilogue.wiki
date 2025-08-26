@@ -73,4 +73,9 @@ Will add any extra bonus content here for backup and reminding purposes this pag
 
 ![image](https://github.com/user-attachments/assets/7cc9366d-6385-4d88-9c2a-e6f6e9222de2)
 
+# Spider-mother gooning by mintbiscuits 
+
+<img width="612" height="617" alt="image" src="https://github.com/user-attachments/assets/c1d7b7a7-bc8a-437e-ade7-59404a6959a5" />
+
+
 
