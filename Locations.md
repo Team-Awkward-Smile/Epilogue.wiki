@@ -25,6 +25,10 @@
 ![image](https://github.com/user-attachments/assets/0d684725-6aef-4aef-bab3-c764d10c9451)
 
 
+# Stage 1 - Flesh Door Concept By Lorenzo (Skaers) 
+
+<img width="1110" height="833" alt="image" src="https://github.com/user-attachments/assets/1fa6bb1e-a0ae-4396-9dda-cdb55c5272f4" />
+
 
 ## Stage 1 - Room 1 
 The first room, just comprises of Hestmor's Nest, as it is. It is mostly a walking and melee room, as Hestmor doesn't get the very first weapon until the second room. The details of the actual "Hestmor's Nest" is provided below. 
