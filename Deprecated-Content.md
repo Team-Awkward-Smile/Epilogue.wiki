@@ -962,3 +962,18 @@ Though more seriously, its nail types maybe like ivory white, since nails are ou
 
 
 
+# Jovam references
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5d7f794c-8abc-4c22-ad9f-7ef6b4185f27)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/74daa6f5-a242-43f7-87e8-666c4ca37958)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a25bc697-03cf-4dff-b9a0-df2bc03c3b73)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/70e0f6c8-842b-4330-9cbb-7f1ab4965014)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ab9e5317-32a6-4542-9467-85521e890c13)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c2bb64d7-e87c-4838-a256-953ed1b45007)
+
+![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0fc178d4-6f40-4622-a4f0-81e461a605b7)
