@@ -2300,23 +2300,9 @@ I am just going to tell the lore reason for this, these plants have homo sapiens
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4ab77b25-a958-4717-88cd-5b441ac66695)
 
+**Final concept art by mintbiscuits**
 
-
-
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/5d7f794c-8abc-4c22-ad9f-7ef6b4185f27)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/74daa6f5-a242-43f7-87e8-666c4ca37958)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a25bc697-03cf-4dff-b9a0-df2bc03c3b73)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/70e0f6c8-842b-4330-9cbb-7f1ab4965014)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ab9e5317-32a6-4542-9467-85521e890c13)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c2bb64d7-e87c-4838-a256-953ed1b45007)
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/0fc178d4-6f40-4622-a4f0-81e461a605b7)
+<img width="764" height="849" alt="Capture" src="https://github.com/user-attachments/assets/0c0d6f43-4b1e-4099-b7d6-4f339fd63371" />
 
 
 * **Name:** Jovam, Of Ice And Flower (also known as Itera mai Jonan utuya (Jonan's wife of a different species) by New Priest Testament, Kieyuru Mineea (birth name into the cult of Aqua), Yurwashiq Teyuru (Sacrificer of her own children) by Jumangura) 
@@ -2377,113 +2363,6 @@ I am just going to tell the lore reason for this, these plants have homo sapiens
 * **Resistance:** Water Gun 
 
 * **Descriptions:** The small but dangerous lover of Jonan, she is the smallest non-environmental enemy in the entire game and also the smallest boss. She also has thick thighs. Her species'(Irfakah) ability to bend water and make spears out of them is still something that baffles the remaining few scientist of the earth, and the group is highly intelligent and quick enough to avoid any testing captures. The group works on a complete religion-to-religion verbatem, and every decision in the group should first spiritually be taken permission from their goddess Aqua.
-
-##### Appearance 
-
-###### Size
-
-* Jovam is small in size, but has a slender shape and body. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2dc02662-aaf4-4da9-9d2b-67952facc775)
-
-* Her breast size is 28 - G. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/158dd796-b0e0-46d0-b2e3-a4516fff3533)
-
-
-###### Dress
-
-* With Bluish Nets, the dress almost resembles this one. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/984dc506-de96-44b5-b811-4d5be5035e63)
-
-* From torso to legs, she is very similar to the image above, the only difference being, she is bluish in color. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/4e28fa5a-800e-4cd5-9fbf-1daa1c6aaf8f)
-
-
-* The bluish net/dress has a glitter shine to them. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/ef8c052b-719d-43fa-aaea-d66947bb0c3b)
-
-
-* The dress DOES NOT hide her thighs though. :v 
-
-###### Face
-
-(Note: **Her EYES ARE RED IN PHASE 1, because she is overtaken by the parasite. In phase 2, when she lets go of the parasite, her eyes turn back blue. THIS DETAIL IS NOT TO BE MISSED.)
-
-* Her face resembles very closely to that of a barn owl but it has human features to it as well. I don't know how to put what is in my mind, but imagine a human face shaped like a barn owl if that explains anything? 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/10af8e65-0537-47b6-b020-a9987409ab7f)
-
-Yeah, try making that sexy and beautiful. :v 
-
-* Her hair is straight up tied like Audrey Hepburn. Though dark bluish in color to match her form.
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/32daf143-1285-41c2-9b0c-5d6e741620ae)
-
-INCLUDING THE DIAMOND ON HER HEAD. Jovam too would shiny sea pearls embeded on her head like Audrey Hepburn has at the above image. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1471e302-42ee-4464-9043-ab0fe692ba9c)
-
-* Though her face is shaped like an owl, and mostly resembles that of a human in other features like lips, nose, ears, and eyebrows (copy Audrey Hepburn's eyebrows please), her eyes are like that of a butterfly. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/027f4045-787a-4886-a9e3-f793891f3c83)
- 
-
-###### Mouth 
-
-* When she SCREAMS, her mouth literally opens like this. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/a3da109d-f3b6-44fd-b162-95de55765376)
-
-
-###### Arms and legs 
-
-* Thigs are thick. 
-
-* Arms slender. 
-
-* Both resembling a human woman. 
-
-* Fingers have no nails though. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2e2697f9-55b1-4d5d-89d0-274a55ccc0d2)
-
-* Additional thing. While it may not be seen in sprite, lore wise, she has gills like scars on both her palms, through which cold air exhales from her. These are what she use to not only bend water to a particular shape, but also make spears. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/b7babf30-9c09-4b84-b4e5-a3920118439b)
-
-So at points, there would be an animation of cold white exhumes coming from her palms. 
-
-
-###### wings 
-
-* So the wings mostly resembles that of a blue butterfly. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/1a4cdd28-d262-4022-8e40-4a6369a03ab9)
-
-But they also have an element in either shape or semi transparency where they may resemble a little like flying fish as well. (Optional) 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/9936ad05-6d8f-4eed-9143-c962b17ce797)
-
-* The edges of her wings are embedded with the same pearls that lies on her head. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/659ef2bb-0dec-48d6-89a6-f5ddb620e2be)
-
-
-###### Spear 
-
-* She makes Ice Spears out of water and the cold exhumes from her hand. 
-
-* There are two ice spears. One that she makes in phase one, that looks more jaggedy and quickly made. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/c7cd7ccc-f01a-478c-9b1e-5b15ac47253a)
-
-* Another one is the one she makes from her tears upon Jonan's death. And it has a more well defined shape. 
-
-![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/8dd6e3ff-1582-4298-9f71-48afe30e714a)
 
 
 ###### Lore 
