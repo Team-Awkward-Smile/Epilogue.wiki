@@ -1036,4 +1036,41 @@ Since blue and white are the main color motiff of the stage, it is similar to th
 
 <img width="462" height="280" alt="image" src="https://github.com/user-attachments/assets/e8eb405a-a51d-4cfc-8c42-1cc3fa6782f2" />
 
+## Stage 3 Room 3: Background: Babies 
 
+So Jovam and Jonan's children are behind these large red colored eggs that are attached to the walls. Their silehouttes are visible. They are very egg shaped I wanna say, but they also have a tube like nature to them. Now, this may need some discussion later on, but depending on whether or not we want a sequence where the babies give chase, we may or may not need a concept art for them. I am thinking if we are pressed for time, then keep the babies as a tease for a sequel, so again, may need discussion with mint here, but otherwise, babies behind red fleshy eggs is something that will definitely need to make it in. 
+
+![maxresdefault-997857008](https://github.com/user-attachments/assets/96d5d163-b482-48f2-9c24-15e01d063972)
+
+https://static.wikia.nocookie.net/bioshock/images/3/3f/Gilbert.jpg/revision/latest?cb=20100308212325
+
+![80mm-Large-Red-Crystal-Ball-scaled-scaled-173601288](https://github.com/user-attachments/assets/977a3e4b-67d1-4096-b225-054c1860ebd1)
+
+![1343335-2316555879](https://github.com/user-attachments/assets/2afe1b88-b2e6-4c6b-afcc-1c07478a3fbf)
+
+<img width="2000" height="1004" alt="image" src="https://github.com/user-attachments/assets/4b15808d-392d-4719-ba08-6ed5ffbff954" />
+
+
+## Stage 3 Room 3 - Platform: Falling platforms 
+
+Just platforms made of ice that look thin enough to break apart when you land on them. 
+
+Kind of like say, transparent cubes level of thins, but yeah, thin platforms, very fragile, break easily and quickly. 
+
+![zelda-in-echoes-of-wisdom-doing-the-slumber-trial-blank-slate-battle-ice-on-thin-icy-platforms-and-blocked-off-ice-enemies-2419354992](https://github.com/user-attachments/assets/b5631a34-7f19-4321-8116-a992aad6bb7c)
+
+## Stage 3 Room 3 - Falling Spikes 
+
+So, on top there would be these ice stalactites and they look lose enough to fall but also sharp enough to pierce. 
+
+![341119292_83c80f8136_b-2642732857](https://github.com/user-attachments/assets/b436ea27-3bea-461e-bb65-c8341262ec91)
+
+![Grotto-stalactites-stalagmites-ice-cave_1920x1200-2808997800](https://github.com/user-attachments/assets/c5a10d33-a565-4ad8-8533-fd22a0b19795)
+
+![ice-stalactite-2663106966](https://github.com/user-attachments/assets/e7daa042-4104-44c7-827e-f81149b9c8f2)
+
+## Stage 3 Room 4 - Object: Broken rocks 
+
+
+
+ 
