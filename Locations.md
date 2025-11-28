@@ -1071,6 +1071,15 @@ So, on top there would be these ice stalactites and they look lose enough to fal
 
 ## Stage 3 Room 4 - Object: Broken rocks 
 
+Basically they are upside down cracked rocks from which water would be seen leaking down. These are cracked by Jovam later on to fill the place.  
+
+![circumferential-break-spray-10130513](https://github.com/user-attachments/assets/6c11d9fa-26a9-4a4b-ae56-eb945a5fab2b)
+
+## Stage 3 Room 4 - Object: Mountains of pearls 
+
+At one spot, we could see all the pearls that Jonan has collected for Jovam over the year. 
+
+![maxresdefault-3637150679](https://github.com/user-attachments/assets/116d371f-d1d3-487f-82ea-e06c2966df81)
 
 
  
