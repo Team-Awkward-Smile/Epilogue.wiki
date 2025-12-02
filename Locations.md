@@ -1015,6 +1015,7 @@ The water of this stage is pure, classical bluish depiction of water, and maybe 
 
 ![image](https://github.com/user-attachments/assets/6483d44a-27c0-4fff-9bf3-8b9a7c4a83a0)
 
+
 ## Stage 3 Room 2 - Platform: Dead bodies 
 
 In stage 3 room 2, we are not on solid grounds yet, but there are dead bodies floating on the water that the player can jump on. The dead bodies mainly belong to new priests as an example of some slaughter carried out by old priest. 
@@ -1081,5 +1082,41 @@ At one spot, we could see all the pearls that Jonan has collected for Jovam over
 
 ![maxresdefault-3637150679](https://github.com/user-attachments/assets/116d371f-d1d3-487f-82ea-e06c2966df81)
 
+ 
+## (New Game + only) Stage 3 Room 7 - Platform: open Gate 
 
+A gate at the ground made of bones that are embedded with pearls. During new game they are closed, however, during new game + this gate is open. 
+
+![bone-pearls-4022082700](https://github.com/user-attachments/assets/cf4a9acf-c8f8-40c9-a3fa-42a7157489ce)
+
+![19857_87763_pt-1580574624](https://github.com/user-attachments/assets/7e4de36d-1fdf-4d7b-9c85-91616b4c2f04)
+
+![OIP-316834241](https://github.com/user-attachments/assets/4b2ea652-58f5-47b8-9ca7-23ea81c32d07)
+
+## (New Game + Only) Stage 3 Room 7 - Giant Hole That Looks Like A Pussy 
+
+Basically Hole-ussy and Hole-ussy should be giegerish. 
+> The said whole, resembles a mermaid vagina. No. I am not joking. It is literally a giant ass mermaid vagina. Here the player will have to growl to receive dialogues from the other side of the wall.
+
+
+
+## (New Game + Only) Stage 3 Room 8 - Secret Room 
+
+Nothing much on this secret room except for maybe just a diary note from Captain Ahab. This one's unlocked as in New Game + Only, does the egg falls down on Hestmor, taking her to secret room. 
+
+## Stage 3 Room 9 - Chalice Of Vernaja 
+
+This is different from Cup of Sedallis, as this belongs to the new priests who seek assimilation. The view of their Utopia is assimilation of all living beings into one, so in the cup, we can see a united being looming over horizon of a rising sun. 
+
+![1a5c330e89c9df43b330352fbdb8c41f-704604433](https://github.com/user-attachments/assets/71807957-57a5-47ea-b1b9-ffbc17cd1d36)
+
+![maxresdefault-3099328567](https://github.com/user-attachments/assets/b3802544-e0f7-441e-9e48-32b216b16266)
+
+May need a bigger discussion of this on what we could show assimilated, but I think most creatures from the game can show in. 
+
+
+## Stage 3 Outlines: [TBA]
+
+
+# Stage 4 - Graveyard Of Explorers 
  
