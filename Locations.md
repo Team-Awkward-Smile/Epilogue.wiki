@@ -1120,3 +1120,98 @@ May need a bigger discussion of this on what we could show assimilated, but I th
 
 # Stage 4 - Graveyard Of Explorers 
  
+## Stage 4 Room 1 - Background: Inside tents/castles walls 
+
+Big notes about this stage:
+* It is kind of a homage to Castlevania, and so some gothicky vibes are needed. In terms of gothicky vibes I am thinking something closer to that weird french underground skull catacombs that I remember seeing a lot in horror communities. Like, basically some level of mud mixed with skulls and dead bodies for walls, plus stone walls for the more castley parts (explained as Jumangura's tents, or more accurately stone tents).
+
+![__opt__aboutcom__coeus__resources__content_migration__mnn__images__2018__08__Brno_Ossuary_Bone_House-8c858be193a94414a012c430db2adf2c-629558560](https://github.com/user-attachments/assets/f927c527-de73-4f4c-8873-96feec45d9d6)
+
+<img width="1440" height="1080" alt="qeqgztxo9jgom9jxipuh-1548540485" src="https://github.com/user-attachments/assets/d6394444-848f-45d3-99bb-57d81d1cfdfc" />
+
+<img width="1440" height="1080" alt="ys3urz5zpv4h8lmcrbcr-2282111013" src="https://github.com/user-attachments/assets/c7d86952-494a-4841-a82d-1d07bf4a4754" />
+
+![El_castillo_de_Otranto_C-305334445-large-1329827503](https://github.com/user-attachments/assets/6a8df770-790e-4260-ae8d-5ec3394e081a)
+
+![1825228-amnesia_the_dark_descent2919_580x358-170110940](https://github.com/user-attachments/assets/2cc7b38a-7c7f-4e68-baaa-ba01753c1fbf)
+
+Throughtout these stages, through gaps in the walls behind, moon can be seen peering in. 
+
+## Stage 4 Room 1 - Platform: ground 
+
+The platforms are normal stone like slabs, however, instead of perfect architecture that humans build, these are comprised of heavy usage of mud or even sometimes pieces of flesh to keep them together. 
+
+![old-stone-castle-wall-made-of-stone-brick-slabs-ancient-medieval-fortified-wall-fence-with-green-grass-and-moss-texture-pattern-P1ADGP-3473264010](https://github.com/user-attachments/assets/afb27a72-03c7-4574-bdcc-3c6da08e5346)
+
+
+![thumb-1920-852997-3318822547](https://github.com/user-attachments/assets/e9367c1c-ff6c-4018-bbbb-1bfa561b3501)
+
+![001_castlevania-symphony-of-the-night-walkthrough-4769175-3f41824c86dc42b785aa596d9fb700ef-2605430395](https://github.com/user-attachments/assets/a8f70c78-8e42-44d3-89df-ad7d49d668f0)
+
+![the-walls-at-machu-picchu-aydin-gulec-3922200443](https://github.com/user-attachments/assets/d95755f9-9822-46dc-b7ca-68fc3558fac9)
+
+![d132c057b0c841acab9eaa2ad096017d-1627365225](https://github.com/user-attachments/assets/22292d80-4cc6-4cda-a9bb-af2e9e959f0a)
+
+
+
+## Stage 4 Room 1 - Platform: Stairs 
+
+The stairs, while still being comprised of stone slabs, are more flesh based in nature. I am thinking of incorporating both spiral like stairs and more traditional going straight up kind of stairs in this equation. 
+
+### More Spiral Like Stairs 
+
+![maxresdefault-1173122010](https://github.com/user-attachments/assets/687f22d5-1328-4780-8f3d-423c0a70dd75)
+
+<img width="466" height="469" alt="39be9b645ac100750e84091c839b348c-4060141928" src="https://github.com/user-attachments/assets/b494418a-f04b-447b-90f9-7f913adbad7d" />
+
+![a8eb3527e11b90c5b6af6b75f6a641a8-3778098764](https://github.com/user-attachments/assets/51160445-1eac-4cd9-8063-a933e0a7c417)
+
+<img width="256" height="408" alt="spiralsaircase-2405665238" src="https://github.com/user-attachments/assets/727f10c2-b789-423a-b154-9e7b7f6b4a4a" />
+
+
+### More Straight Stair case
+
+These are normal stair cases that take you to a the next floor. Straight, and probably some pseudo three dimensionality to them?  Will have to discuss and see. 
+
+<img width="750" height="576" alt="Super+Castlevania+4+2018-10-07+15 05 06-2866952883" src="https://github.com/user-attachments/assets/dba9f2a2-e593-49c1-86b8-91954bc0f1e9" />
+
+<img width="552" height="480" alt="16856997-castlevania-the-adventure-rebirth-wii-a-mess-of-stairs-2430549189" src="https://github.com/user-attachments/assets/73d57b5c-d178-4d3f-a10c-29fca61b4575" />
+
+<img width="875" height="720" alt="95705068-3a11-4145-9053-bcb3cfd24432-2464884820" src="https://github.com/user-attachments/assets/1489faa7-dc63-48b6-b3da-369e534aaf9a" />
+
+![maxresdefault-4107634721](https://github.com/user-attachments/assets/ecefafa6-ffa4-447b-87dd-dd26166508c5)
+
+![bls3-56217563](https://github.com/user-attachments/assets/fc6daf32-fe12-41e7-9cc4-d0f652abba4b)
+
+I am also thinking some stairs to be more flesh based, like the flesh parts have overtaken the stairs and all. 
+
+
+
+
+
+## Stage 4 Room 1 - Background: Dead bodies 
+
+Some dead bodies lay crushed between the stone slabs or skull walls, with parts of their body parts like arms and face popping out. 
+
+![CFF7A568-12D4-46CE-91A9-A345DEABCF65_large-3504889969](https://github.com/user-attachments/assets/6e52d442-96b1-4aeb-ba16-1a55a293ef0c)
+
+![Hellblade014-2261668360](https://github.com/user-attachments/assets/31cbe495-a270-481d-be38-c29013e86b2d)
+
+![f8dzeij67koa1-721026974](https://github.com/user-attachments/assets/33abff87-dd0a-4bec-bcba-5c8b455cdc64)
+
+![scorn-is-a-work-of-art-v0-53kg2l61qku91-1734888836](https://github.com/user-attachments/assets/ade1e56e-3e45-4cec-9e3e-96d15ea23f2d)
+
+So, here's a personal anecdote, I once saw a guy crushed between two vehicles that had an accident. I cannot share the images here for obvious reasons, and if you are not interested in seeing any reference images that's fine (not even I could stand to look at them too long). However, I can draw later on to the best of ability to communicate what I am thinking in terms of some dead bodies being squished between rocks or skulls. 
+
+## Stage 4 Room 1 - Platform: Falling Platforms 
+
+Similar in concept to previous falling platforms, in that if you walk over them, they shake, and they fall. So in terms of animations and programming they are nothing new, just a bit of a cosmetic change to fit the background of this particular stage. 
+
+I am thinking them somewhat of a flat stone slabs here. I will share more detailed video of Prince Of Persia 2D stairs. 
+
+![princeofpersia-3482151960](https://github.com/user-attachments/assets/f26c9b0e-607c-40e8-b20f-12a52aa273c7)
+
+
+
+
+  
