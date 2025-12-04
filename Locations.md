@@ -1119,6 +1119,8 @@ May need a bigger discussion of this on what we could show assimilated, but I th
 
 
 # Stage 4 - Graveyard Of Explorers 
+
+**Note:** I would say this is the only stage of the game which is majorly right to left than left to right. Obviously by the end of this stage we go back to being left to right again, but for the majority of the game Hestmor and the player as a whole is running leftward. 
  
 ## Stage 4 Room 1 - Background: Inside tents/castles walls 
 
@@ -1203,6 +1205,11 @@ Some dead bodies lay crushed between the stone slabs or skull walls, with parts 
 
 So, here's a personal anecdote, I once saw a guy crushed between two vehicles that had an accident. I cannot share the images here for obvious reasons, and if you are not interested in seeing any reference images that's fine (not even I could stand to look at them too long). However, I can draw later on to the best of ability to communicate what I am thinking in terms of some dead bodies being squished between rocks or skulls. 
 
+**NOTE FOR DISCUSSION:** I am thinking that some dead bodies will move left and right in quick succession to suggest they are still alive. Kind of like how the head moves in this scene I guess. 
+
+https://www.youtube.com/watch?v=DaIbVg8cN7A
+
+
 ## Stage 4 Room 1 - Platform: Falling Platforms 
 
 Similar in concept to previous falling platforms, in that if you walk over them, they shake, and they fall. So in terms of animations and programming they are nothing new, just a bit of a cosmetic change to fit the background of this particular stage. 
@@ -1212,6 +1219,53 @@ I am thinking them somewhat of a flat stone slabs here. I will share more detail
 ![princeofpersia-3482151960](https://github.com/user-attachments/assets/f26c9b0e-607c-40e8-b20f-12a52aa273c7)
 
 ![798379-939484_20070525_005-1963763288](https://github.com/user-attachments/assets/c9f90af0-a5bf-49f6-9d54-a4836765c731)
+
+## Stage 4 Room 1 - Door Exit 
+
+An exit door at the end of these "castles"/tents to suggest some sort of civility in the creatures that made them. If I have to say at what period of history Jumagura's species might be in comparison to humans, then I would say they are very much into their greek/roman era of developing philosophies and venturing outside for conquests. 
+
+<img width="1152" height="896" alt="Roman door with detailed carvings and metalwork" src="https://github.com/user-attachments/assets/90d723cc-da83-4297-a585-e9ee79493153" />
+
+So something in accordance to roman era doors may help. We may need to discuss the materials used though. We need to keep some gothicky vibes, but also keep this door a bit different from how humans make them. So, I **mint** if you are reading this, I might need disucssion on this as soon as you read this, and develop how a creature different from us might structure the context of a door. 
+
+
+## Stage 4 Room 2 - Platform & Background: Open Road 
+
+This is truly the one flat and open part of the game in terms of being spacious and less claustrophobic. 
+
+### Mountains 
+
+Behind us we could see some rows and rows of mountainous area, somewhat suggesting we are still in the confines of an island, but not at the beach yet. 
+
+![204-2899599397](https://github.com/user-attachments/assets/2c13a038-b722-4d03-883f-b496e6ee7877)
+
+![snaefellsjokull-national-park-snaefellsj-kull-national-park-iceland-1824878852](https://github.com/user-attachments/assets/109b661e-a62e-4a55-a1dc-7cb5054b71e8)
+
+### Silhouette of the clock tower 
+
+The clock tower would be expanded further in its section, however, upon first entering Stage 4 Room 2, the clock tower's (on top of which Kokisho resides) dithering silehoutte can be seen behind the mountains, and the first thing the player hears upon them exiting is a roar from Kokisho.  
+
+
+### The Road 
+
+The road is a simple island road, kind of muddy but also filled with some probable spears and spills of blood on the ground to suggest that Jumagura's army was here. We will also see some dead bodies and a crash site going forward, but that's in another room. Here's some images to properly convey the mood of the road. 
+
+![horses-steppe-hills-rural-kazakhstan-grassland-central-asian-landscape-82341499-681488697](https://github.com/user-attachments/assets/d09a377c-01a2-41d7-aa94-7ae0cf81935a)
+
+![horses-steppe-hills-rural-kazakhstan-grassland-central-asian-landscape-82341499-681488697](https://github.com/user-attachments/assets/c080bbfb-2a63-4d77-96f5-d5f0a6c90653)
+
+![vlad_tepes-640197777](https://github.com/user-attachments/assets/9d159c7e-3bd4-4892-9fae-a874744867f8)
+
+![2abad77149275500138ee8d8848c5da6-1292566652](https://github.com/user-attachments/assets/feb01595-4787-4ca4-a6ea-534893eb74cb)
+
+### The Moon
+
+In the background of all of this, the one thing that constantly follows Hestmor is the giant big beautiful white moon. 
+
+![black-and-white-moon-ocean-during-night-time-ov-4243962674](https://github.com/user-attachments/assets/d98a1dd5-6095-4316-ab8c-3d1cb352e405)
+
+
+
 
 
   
