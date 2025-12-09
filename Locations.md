@@ -1264,6 +1264,20 @@ In the background of all of this, the one thing that constantly follows Hestmor 
 
 ![black-and-white-moon-ocean-during-night-time-ov-4243962674](https://github.com/user-attachments/assets/d98a1dd5-6095-4316-ab8c-3d1cb352e405)
 
+**Note:** The moon remains at the center of the screen all the time. 
+
+### Ocean (maybe???)
+Some view of the ocean at the top horizon if need be, though it should be made obvious through mountains and stuff blocking them that one could not easily just walk to there. 
+
+### Wet Shiny Red Rocks 
+
+There are red rocks all over the ground here and there, and in some of them, that are wet, the moonlight shines.
+
+(NOTE FOR PSEUDO, aka me, : Please add reference photos later when you have time off from fapping to 90s hentai) 
+
+
+## Stage 4 Room 2 - Background:  
+
 
 
 
