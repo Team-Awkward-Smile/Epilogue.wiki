@@ -1273,10 +1273,187 @@ Some view of the ocean at the top horizon if need be, though it should be made o
 
 There are red rocks all over the ground here and there, and in some of them, that are wet, the moonlight shines.
 
-(NOTE FOR PSEUDO, aka me, : Please add reference photos later when you have time off from fapping to 90s hentai) 
+<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/95e6af96-403e-4fcf-93f5-98e9f7b9e560" />
+
+<img width="1300" height="956" alt="image" src="https://github.com/user-attachments/assets/18ffb2c8-0772-4af3-9dcd-60e926600e93" />
+
+### Human Dead Bodies 
+
+Some dead bodies, resembling humans or human limbs could be seen in the background. 
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/29b8be16-3cb9-455d-940e-ffb3d8c8e939" />
 
 
-## Stage 4 Room 2 - Background:  
+Note: I won't post here to traumatize anyone, but if you are able to look at some crash site dead bodies references without puking them, it is advisable to take some reference from there. Though I would like to discuss this further if I am able to. 
+
+
+## Stage 4 Room 3 - Background: Tunnel 
+
+Basically, using some carcasses, dung, and maybe even molten metal, the army of Jumangura creates these tunnels in middle of roads, where usually their army might hide to. 
+
+<img width="3072" height="2048" alt="image" src="https://github.com/user-attachments/assets/76e7ab87-df45-446a-97d9-fa20e3bb042a" />
+ 
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/430618d7-af78-4f50-a8f0-c6cb3161430b" />
+
+The tunnels are smaller in height than rest of them, so have a lower altitude to them. In terms of lighting in the tunnels, moonlight seeping in through the crevices is what lights them up. 
+
+<img width="474" height="316" alt="image" src="https://github.com/user-attachments/assets/427fb045-e54e-4eda-a145-22307030cff3" />
+
+<img width="1300" height="956" alt="image" src="https://github.com/user-attachments/assets/18ffb2c8-0772-4af3-9dcd-60e926600e93" />
+
+## Stage 4 Room 4 
+
+Just the road, no new asset. 
+
+## Stage 4 Room 5 (AKA The "Fuck You" room) - Platform: Moving Platforms 
+
+Here we are introduced to some of the moving platforms. They are connected via a horizontal chain system, and are pulled left and right like clockwork. The platform itself is made of **stones** that the background walls are made off (though we may need to keep them of a different color that stands out against the background better), and mostly it is the side through **hatches* that it is connected to the chains that are connected to clock work. 
+
+<img width="320" height="200" alt="image" src="https://github.com/user-attachments/assets/ae93b426-4d95-4ca5-a39b-99e5c269b9e8" />
+
+<img width="600" height="512" alt="image" src="https://github.com/user-attachments/assets/aecc50e8-bcc1-43cf-b8ff-ad2006929dee" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/70ef0f77-d24d-491d-bae1-3a5b4fbb1f01" />
+
+To better explain what I meant in terms of the mechanism of the moving platforms, here's a diagram. 
+
+<img width="256" height="223" alt="image" src="https://github.com/user-attachments/assets/2a54de18-4641-40b3-b052-37bf1be7ae59" />
+
+### Rotation Clocks 
+
+They are basically like clockworks and part of the background. Very Castlevania-esque if I have to be honest. 
+
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5770d7fa-c98c-4625-856a-749a51c40418" />
+
+### Hatches 
+
+The hatches are made out of some form of gold that are very hastily molded into the the edges of the stone platform. 
+
+<img width="1000" height="560" alt="image" src="https://github.com/user-attachments/assets/6e0e9ee2-cd8a-46ce-b7bb-2345b96a0c1d" />
+
+
+<img width="1096" height="799" alt="image" src="https://github.com/user-attachments/assets/457c0227-385c-4d9f-875b-e627fe7bbf4d" />
+
+### Chains 
+
+The chains are similarly molded with dripping gold, though some may contain a flesh or two due to lack of material on Jumangura's end. 
+
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/5ff4a191-90ff-4478-bd78-d9045fcee6b0" />
+
+
+## Stage 4 Room 5: Platform - Moving Platforms that may fall 
+
+This is the same as moving platforms, however, at certain parts of the chain there would be a visible crack, that due to the weight of hestmor would or could make the entire thing fall, forcing player to jump off the platform to another moving platform or solid ground to save themselves. 
+
+## Stage 4 Room 5: Platform - Moving platforms that may change direction mid-way 
+
+While artistically everything is the same as moving platforms, some moving platforms may start going back midway than expected, or sometimes on a pattern of time, they may move back and forth. Discussion with artist and programmer needed. 
+
+
+## Stage 4 Room 5: Platform - Normal Falling Platforms 
+
+Just normal stationary platforms that may crack or break upon player's weight, forcing them to jump off. 
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/fcc68a21-c9d5-4252-811f-46ffede0a0d2" />
+
+## Stage 4 Room 5: Platform - Sneakily moving platform/Ground 
+
+I will copy paste what I wrote in the script: 
+
+When the player reaches the halfway point of the stairs, and jumps on the platform, the platform sneakily moves to the right or left, and the players falls down on another platform, and then has the climb a new set of stairs beneath that platform.
+
+<img width="548" height="799" alt="image" src="https://github.com/user-attachments/assets/4def7353-9dbd-497a-8902-e6b59290cb88" />
+
+In terms of how they may look, they will look some sort of pillars with stairs on their side. 
+
+<img width="499" height="799" alt="image" src="https://github.com/user-attachments/assets/e7d3dbae-ccc1-4f99-aa90-ebf2ac50462c" />
+
+### Spikes 
+
+On certain ground there are spears, that act as the spikes of the game. 
+
+<img width="1200" height="738" alt="image" src="https://github.com/user-attachments/assets/1bb0f80f-7b14-4f36-b981-bc16b70221d5" />
+
+
+## Stage 4 Room 6 - Astronaut/Nuclear Scientist crash site 
+
+In the background we could see debris of an crashed airplane. 
+
+<img width="1200" height="738" alt="image" src="https://github.com/user-attachments/assets/bd53cb74-ffde-4566-b141-8153646d1b53" />
+
+There are also dead bodies of some nuclear scientist lying around in what seems to be an astronaut suit. The reason they are wearing astronaut suits is because if the planes fly at the altitude where crockaham lies, they are susceptible to the poison they release at that altitude. That is why space suits are often suggested for them. 
+
+<img width="874" height="1400" alt="image" src="https://github.com/user-attachments/assets/59216bdf-adab-4a5c-810d-fd8fa932d4f9" />
+
+
+
+## Stage 4 Room 6 New Game + Secret: Three Pits 
+
+All three pits are covered with mud in New game, but in New Game + they are open to jump inside. They are simple walls similar to those we saw in the tunnels/bunkers, so nothing new, and mainly have a diary entry. 
+However, one of them do possess a hole through which the player can talk to Spider-mother. 
+
+## Stage 4 Room 7
+
+No new assets. 
+
+## Stage 4 Room 8
+
+No new assets. 
+
+## Stage 4 Rooom 9
+
+No new assets, however, a turn happens here through stairs, which makes the player go back to walk in the right direction instead of the left one. 
+
+## Stage 4 Room 10 
+
+Here we reach the edge of what seems to be a dead end cliff with nothing in it. However, there is a Chalice Of Vernaja here, which when the player walks to, a bridge to the top of the final clock tower extends. 
+
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/7205e34d-9cd9-46a7-8652-373ee644337d" />
+
+That eventually leads to stairs to the top of the clock tower. 
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e50f5803-c8c2-4063-9726-b53b5e54c8fc" />
+
+## Boss Room 1: Top of the Clock Tower 
+
+So, this part's a bit inspired by Castlevania: The Adventure on Wii, with the boss fight taking place at top of a clock tower. Atleast in terms of visuals. 
+
+<img width="552" height="480" alt="image" src="https://github.com/user-attachments/assets/4bd886d5-c085-4688-852d-191c74b04d1c" />
+
+However, the clock hands in the middle are made of large slabs of flesh, and Kokisho occasionally hits these hand of clocks to damage Hestmor. (Will explain in boss documents further). 
+
+Kokisho's main weapon in this boss fight is a shovel, and when we first see him, he is digging a grave at top of the clock tower. This is the closest comparison I have to be honest. 
+
+<img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/c719755b-260d-443e-985f-862d07c60b57" />
+
+https://www.youtube.com/watch?v=biy2FZtZLck
+
+## Boss Room 2: The Tunnel With Red River 
+
+We transition to this river tunnel after Kokisho transforms into his giant form, and makes the entire clock tower crumble. This is a river with floating dead bodies, and the background is more fleshy. 
+
+<img width="1024" height="415" alt="image" src="https://github.com/user-attachments/assets/358c8803-29c5-44a9-9aa9-91e67117f1f3" />
+
+At the end of the stage, when Kokisho is defeated a whirlpool also forms. 
+
+
+## Stage 4 Outlines: [TBA]
+
+# Stage 5 - Shrine Of Maratama 
+
+
+
+  
+  
+
+ 
+
+
+
+
+
+ 
 
 
 
