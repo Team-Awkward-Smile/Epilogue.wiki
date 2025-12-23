@@ -1442,7 +1442,7 @@ At the end of the stage, when Kokisho is defeated a whirlpool also forms.
 
 # Stage 5 - Shrine Of Maratama 
 
-
+## Stage 5 Room 1: Platform: Streamwater mixed with blood water 
 
   
   
