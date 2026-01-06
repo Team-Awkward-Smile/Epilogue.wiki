@@ -1442,7 +1442,25 @@ At the end of the stage, when Kokisho is defeated a whirlpool also forms.
 
 # Stage 5 - Shrine Of Maratama 
 
-## Stage 5 Room 1: Platform: Streamwater mixed with blood water 
+## Stage 5 Room 1: Platform: Streamwater mixed with blood water
+
+This is internal and still resembles a rockish cave. In fact, the color palette of this level is the most rock like, with greyish color palette. 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/08141973-b522-4ef6-b12a-735ab4714ad0" />
+
+The water is red however, in line with the water we saw in the Kokisho boss fight. 
+If you go to the left side of the stage, you will find a broken ceiling from which water falls like a water fall, since the falling Kokisho created the hole, which resulted in a whirpool. But now, it is just water falling from above because a hole was created in the river's pathway. If you go the EXTREME left side of the stage, you will see another water fall, which would explain why this fucking room is not drowning from all the water that comes from the river of blood.
+
+## Stage 5 Room 1: Lighting: Water shining on the walls 
+
+So you know that wavy reflection of water, that kind. 
+
+<img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/498085bc-5d37-4bd0-9b1e-dd29170ac338" />
+
+## Stage 5 Room 2: Background: The Stone Walls 
+
+
+ 
 
   
   
