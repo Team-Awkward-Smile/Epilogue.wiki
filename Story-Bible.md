@@ -1292,6 +1292,8 @@ The Gun that is extracted from this monster, is without a doubt, the fire gun or
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/98b1cf1a-1267-4f47-8196-b0d99eb9aa17)
 
+<img width="600" height="855" alt="image" src="https://github.com/user-attachments/assets/e94e8713-e8ef-4b72-919c-ce10174c0ba5" />
+
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/2cf26612-5daf-4d4f-95eb-d5b6e5d620d4)
 
 ![image](https://github.com/Team-Awkward-Smile/Epilogue/assets/92845232/615a3997-f1a2-4b37-96d8-ef624e6c7f60)
