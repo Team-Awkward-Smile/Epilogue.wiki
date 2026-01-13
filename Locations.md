@@ -1459,6 +1459,26 @@ So you know that wavy reflection of water, that kind.
 
 ## Stage 5 Room 2: Background: The Stone Walls 
 
+The background of this room has grayish stone walls with purple slimey layers to it, mixed with cobwebs and tree roots that look more like arteries.
+
+<img width="1920" height="1238" alt="image" src="https://github.com/user-attachments/assets/7a87698a-d8b8-4b5a-8022-a320d396367b" />
+
+<img width="1050" height="855" alt="image" src="https://github.com/user-attachments/assets/dac7ec51-b66f-4b4f-8f07-13ee4321c341" />
+
+<img width="866" height="1390" alt="image" src="https://github.com/user-attachments/assets/e9fe9f60-54ff-4ca0-b0f2-97ae37516ea4" />
+
+<img width="800" height="532" alt="image" src="https://github.com/user-attachments/assets/cfc5e437-5a1b-4855-a8f2-75670554722a" />
+
+<img width="1536" height="864" alt="image" src="https://github.com/user-attachments/assets/b4fc97f4-313a-4a47-b263-49877b8a604f" />
+
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/14d5a48b-e62b-4039-a398-11851971cef4" />
+
+
+## Stage 5 Room 2: Object: The Hanging Lamp 
+
+
+
+
 
  
 
