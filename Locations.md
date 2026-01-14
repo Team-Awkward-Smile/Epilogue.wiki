@@ -1476,6 +1476,23 @@ The background of this room has grayish stone walls with purple slimey layers to
 
 ## Stage 5 Room 2: Object: The Hanging Lamp 
 
+These are lamps that have similar artistery to some well know lamp shapes that we know and love, but made with more primitive means. One thing I can explain for better understanding is that a lot of creatures based their own "furniture" and "accessories" based on an already existing things that humans possessed. So, think Flintstones. How it feels like a concept of "what if modern design was there in primitive times with lesser material". That is how you end with that famous Fred Flintstones car. Similarly, I am thinking the same thing of how they would achieve a lantern like this --
+
+<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/99d71605-018a-412d-a80e-6c851dcb551d" />
+
+-- and have it hanging instead of being on a pole. So it is hanging and swinging by the ceiling. Now, it is previously established fact that this stage is kind of rocky and has tree roots all over the place, so we can have tree roots be there on top of ceiling at the spots where they are tied. Maybe the tree roots act as strings as well, or we can use some heavy concentration of cobwebs there. Either way work. 
+Now, the glass. Obviously, we won't be using glass for cover, so something either like a collection of cobwebs or even skins can be useful. We may need to discuss and explore this. 
+
+## Stage 5 Room 2: Background: Engraving of seed 
+
+So, you know stone engravings. 
+
+<img width="570" height="507" alt="image" src="https://github.com/user-attachments/assets/4935baca-4f3b-4b92-ad3a-27e376674fed" />
+
+The one we need here is that of a seed planted underground. So we would need a line above to show ground (perhaps the stones under that ground line are of darker color or shade to hit the point home), and an engraving of seed is planted on it. 
+
+<img width="612" height="408" alt="image" src="https://github.com/user-attachments/assets/8c479e46-077e-4b50-a07d-186c27ea50ab" />
+
 
 
 
