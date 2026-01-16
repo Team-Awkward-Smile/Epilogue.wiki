@@ -1494,6 +1494,13 @@ The one we need here is that of a seed planted underground. So we would need a l
 <img width="612" height="408" alt="image" src="https://github.com/user-attachments/assets/8c479e46-077e-4b50-a07d-186c27ea50ab" />
 
 
+## Stage 5 Room 2: Platform: Normal Rocky Surface 
+
+The platform is nothing out of this world, just the same versions of platform that we saw in Stage 5 Room 1 but with no layer of water over it. 
+
+## Stage 5 Room 3: Background: Maratama as a Baby 
+
+While every other asset in this room is same, the background engravings change a little. Here we go from the earlier seed engraving art, to an art of a baby Maratama growing like a plant from a soil. The image is of a giant eye looking down on the ground, and from the soil is the baby Maratama blooming. I have some specific positions in mind that might be a bit hard to explain in words above, so ask me for a lining. I am not good at drawing, but I think I can atleast communicate positions well enough with some linings. 
 
 
 
