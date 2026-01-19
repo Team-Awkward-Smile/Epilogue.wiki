@@ -1498,9 +1498,65 @@ The one we need here is that of a seed planted underground. So we would need a l
 
 The platform is nothing out of this world, just the same versions of platform that we saw in Stage 5 Room 1 but with no layer of water over it. 
 
-## Stage 5 Room 3: Background: Maratama as a Baby 
+## Stage 5 Room 3: Background: Maratama as a Baby Growing From Soil 
 
 While every other asset in this room is same, the background engravings change a little. Here we go from the earlier seed engraving art, to an art of a baby Maratama growing like a plant from a soil. The image is of a giant eye looking down on the ground, and from the soil is the baby Maratama blooming. I have some specific positions in mind that might be a bit hard to explain in words above, so ask me for a lining. I am not good at drawing, but I think I can atleast communicate positions well enough with some linings. 
+
+For now, will put this image as the reference. 
+
+<img width="447" height="281" alt="image" src="https://github.com/user-attachments/assets/baaacc8d-fea3-4de7-801a-2fd99ec61481" />
+
+## Stage 5 Room 4: Platform: See-Saw/Tilting Platform 
+
+So, you know how a see-saw is?
+<img width="2560" height="1361" alt="image" src="https://github.com/user-attachments/assets/7a67e7ed-efbc-4293-be2d-89b989e09faa" />
+
+You go to one side and it tips to that side and yada-yada. 
+
+So our see saw platform is made out of rocks, large slabs of rocks, and whatever side Hestmor walks to, that side the see-saw platform tilts to. If it tilts too far, then Hestmor can slide down to her death to the spikes, and so she must jump at the right moment to avoid that. 
+
+This means, that if Hestmor remains standing on the lowered side of the see-saw, then she will fall down to her death, and if she goes to the upper side of the room, then Foki-umia's mouth/eye will eat her. So, the only choice the player has is to jump on another see-saw, and hope to god that they don't stand on the lower edge, or the gravity will take its effect.
+
+## Stage 5 Room 4: Background: Imagery of the god Maratama in his younger years  
+Similar stone engravings in the background. A young Maratama sits on a throne made of tree roots in a silk cloth. 
+
+<img width="700" height="503" alt="image" src="https://github.com/user-attachments/assets/a7c58639-3245-4cae-8342-3bac370e8a11" />
+
+<img width="736" height="552" alt="image" src="https://github.com/user-attachments/assets/e3cd7b56-5f6d-41ac-bcab-25bb16afa561" />
+
+<img width="960" height="960" alt="image" src="https://github.com/user-attachments/assets/9bd57f03-f364-4584-a52e-a645ca4e5250" />
+
+<img width="1084" height="1446" alt="image" src="https://github.com/user-attachments/assets/f637b082-3fdf-4232-8583-584910b98722" />
+
+<img width="1200" height="750" alt="image" src="https://github.com/user-attachments/assets/d4840b35-f504-4f13-b346-2bef1611f416" />
+
+Note: while he is not a human creature, I am only attaching a human photo for a size and cloth reference. 
+
+<img width="780" height="1170" alt="image" src="https://github.com/user-attachments/assets/da5c0cdf-48ba-49f9-91fd-ccea0859da95" />
+
+Since he was known as the god of flowers amongst his fellow creatures, maybe some flower motifs can also help. My personal pick for a flower motif on either clothes or surrounding parts of it would be Baby's breath since they are a representation of innocence in chinese culture, and _siwang zhe men_ as an island has chinese origin. 
+
+<img width="1024" height="683" alt="image" src="https://github.com/user-attachments/assets/6d8964a9-e2f7-4f49-b075-b1b8c1dedcd0" />
+
+## Stage 5 Room 5: Background:  Maratama being set ablaze on fire by a bunch of Vafa' Keleth
+
+So this stone engraving is like a similar image to the women in medieval times being set on fire with a young Maratama being tied to a tree trunk. 
+
+<img width="997" height="1260" alt="image" src="https://github.com/user-attachments/assets/5a32b6b3-7745-4f17-92da-137d0195f9e3" />
+
+<img width="976" height="650" alt="image" src="https://github.com/user-attachments/assets/e7892fdd-a6d7-4890-85f3-98370b49fcce" />
+
+Surrounding them are a bunch of Vafa' Keleth who are spitting out fire from their mouth to set the stake ablaze. 
+
+## Stage 5 Room 6:  Maratama's burnt skin, and on top of it the engraved image of Foki-Umia.
+
+So in this engraving Maratama has a burnt skin and all his tree root organs pop out (similar to how we see the boss body). 
+
+<img width="450" height="855" alt="image" src="https://github.com/user-attachments/assets/3be9dcbd-dfbd-4250-bfb5-1d87bc183c91" />
+
+At top of this engraving, the eye of Foki-Umia looks down on his dead body. 
+  
+
 
 
 
