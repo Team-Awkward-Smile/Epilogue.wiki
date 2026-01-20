@@ -1548,13 +1548,46 @@ So this stone engraving is like a similar image to the women in medieval times b
 
 Surrounding them are a bunch of Vafa' Keleth who are spitting out fire from their mouth to set the stake ablaze. 
 
-## Stage 5 Room 6:  Maratama's burnt skin, and on top of it the engraved image of Foki-Umia.
+## Stage 5 Room 6: Background:  Maratama's burnt skin, and on top of it the engraved image of Foki-Umia.
 
 So in this engraving Maratama has a burnt skin and all his tree root organs pop out (similar to how we see the boss body). 
 
 <img width="450" height="855" alt="image" src="https://github.com/user-attachments/assets/3be9dcbd-dfbd-4250-bfb5-1d87bc183c91" />
 
 At top of this engraving, the eye of Foki-Umia looks down on his dead body. 
+
+## Stage 5 Room 7: Background: the statue of Miratama's body being wrapped around with Foki-Umia
+
+This is not a stone engraving but a large statue that pops out in detail. It shows Miratama's body being wrapped around by Foki-Umia. In a fictional language,  at the bottom is written: THE SOUL OF MIRATAMA NOW LIES IN HIS CURSE, THE BODY BELONGS TO FOKI-UMIA.
+When you come to drawing this, ask me for the fictional language font. 
+
+Some position reference for how Foki-Umia wraps itself around Miratama. 
+
+<img width="1095" height="730" alt="image" src="https://github.com/user-attachments/assets/c4792430-e090-40fe-ac6a-6ec3fe83668c" />
+
+## Stage 5 Room 8: Background: Miratama (Foki-Umia) in anger
+
+Another statue, Miratama (as wrapped around and controlled by Foki Umia) eating a bunch of Vafa' Keleth, while Jovam & Jonan run away from him in fear. The position is Saturn eating the children kind of deal, while Jovam and Jonan can be seen hiding behind a cliff. 
+
+<img width="150" height="450" alt="image" src="https://github.com/user-attachments/assets/5756f9a9-2104-4858-b3ec-5c445e52003d" />
+
+## Stage 5 Room 9: New Game + : Secret Room: Flower Walls 
+
+So there would be these flowers engraves within the background wall, but also in foreground, certain flowers will act like a barrier of sorts. 
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/9160aa9b-9669-48ad-8171-91c8fa942ac3" />
+
+The lore reason for this is, that these are the last flowers that Miratama made before he was burnt at stake by Vafa Kaleth and eventually been taken over by Foki Umia. 
+
+## Stage 5 Boss Room
+[TBA]
+
+## Stage 5 Outlines: 
+
+
+# Stage 6
+
+
   
 
 
