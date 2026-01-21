@@ -1585,7 +1585,21 @@ The lore reason for this is, that these are the last flowers that Miratama made 
 ## Stage 5 Outlines: 
 
 
-# Stage 6
+# Stage 6 - Darkness Of Unknown 
+
+## Stage 6 Room 1: Lighting: Darkness
+
+This stage is completely covered in darkness and the only thing that can illuminate this stage is the flashlight attached to the blight mantee's dead body. The flashlight creates an arc that is the area that illuminates the room. 
+<img width="516" height="389" alt="image" src="https://github.com/user-attachments/assets/c9519841-402a-4aac-b916-7e298a70eee2" />
+
+<img width="516" height="389" alt="image" src="https://github.com/user-attachments/assets/d308de54-abc4-48a1-b38c-5366341189e9" />
+
+<img width="1096" height="1160" alt="image" src="https://github.com/user-attachments/assets/6cddfda9-8473-4c45-a64b-5345e5a5885f" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9e85e4a3-4319-404c-aa5c-9fdf629f95b7" />
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/3b0c3dca-d894-4f7a-9148-e40137ea31b5" />
+
+
 
 
   
