@@ -1587,6 +1587,7 @@ The lore reason for this is, that these are the last flowers that Miratama made 
 
 # Stage 6 - Darkness Of Unknown 
 
+
 ## Stage 6 Room 1: Lighting: Darkness
 
 This stage is completely covered in darkness and the only thing that can illuminate this stage is the flashlight attached to the blight mantee's dead body. The flashlight creates an arc that is the area that illuminates the room. 
@@ -1600,6 +1601,9 @@ This stage is completely covered in darkness and the only thing that can illumin
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/3b0c3dca-d894-4f7a-9148-e40137ea31b5" />
 
 
+## Stage 6 Room 1: Ceiling and bottom: Dark Stalactite and Stalagmite 
+
+Basically in the background, dark bluish Stalactite can be seen whenever the torch is shone, and from below, below the water, dark stalagmite can be occasionally scene. In terms of their patterns, I want the stalagmite and stalctite to be arranged in such a way, that when kept against each other, the entire rooms feels like this one giant mouth of a creature, and the stalactite and stalgmite its teeth.   
 
 
   
