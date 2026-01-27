@@ -1590,7 +1590,7 @@ The lore reason for this is, that these are the last flowers that Miratama made 
 
 ## Stage 6 Room 1: Lighting: Darkness
 
-This stage is completely covered in darkness and the only thing that can illuminate this stage is the flashlight attached to the blight mantee's dead body. The flashlight creates an arc that is the area that illuminates the room. 
+This stage is completely covered in darkness and the only thing that can illuminate this stage is the flashlight attached to the blight mantee's dead body. The flashlight creates an arc that is the area that illuminates whatever comes in front of the torch arc. 
 <img width="516" height="389" alt="image" src="https://github.com/user-attachments/assets/c9519841-402a-4aac-b916-7e298a70eee2" />
 
 <img width="516" height="389" alt="image" src="https://github.com/user-attachments/assets/d308de54-abc4-48a1-b38c-5366341189e9" />
@@ -1603,7 +1603,48 @@ This stage is completely covered in darkness and the only thing that can illumin
 
 ## Stage 6 Room 1: Ceiling and bottom: Dark Stalactite and Stalagmite 
 
-Basically in the background, dark bluish Stalactite can be seen whenever the torch is shone, and from below, below the water, dark stalagmite can be occasionally scene. In terms of their patterns, I want the stalagmite and stalctite to be arranged in such a way, that when kept against each other, the entire rooms feels like this one giant mouth of a creature, and the stalactite and stalgmite its teeth.   
+Basically in the background, dark bluish Stalactite can be seen whenever the torch is shone, and from below, below the water, dark stalagmite can be occasionally scene. In terms of their patterns, I want the stalagmite and stalctite to be arranged in such a way, that when kept against each other, the entire rooms feels like this one giant mouth of a creature, and the stalactite and stalgmite its teeth.
+
+<img width="1600" height="1210" alt="image" src="https://github.com/user-attachments/assets/0fdeb09a-1e4b-4621-9bf5-c40768800dad" />
+
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/bb10eba7-993e-4e0f-8b05-ee182565d2cc" />
+
+
+## Stage 6 Room 1: Platform: Sensitive Platform 
+
+So the sensitive platform is this really, really, thin rocky platform that would shake when the character is walking, but would actually break and fall if the character is running. So, very thin rocky surface that shakes a lot due to weight. So, if you jump, run, or slide on this platform, this platform will break apart from said actions and the player will fall to their death. So, for the majority of this stage, the player will need to walk, very, very, slowly.
+
+
+<img width="1000" height="633" alt="image" src="https://github.com/user-attachments/assets/81aa1ada-4ed5-45cf-8d1a-b522a438eaa5" />
+
+<img width="580" height="386" alt="image" src="https://github.com/user-attachments/assets/66d711d7-aadb-4c4f-aa61-e1f7a84cd7ed" />
+
+Note: I am somehow want them even thinner than whatever reference images I have shared above. 
+
+## Stage 6 Room 1: Background: Darkness, Complete Darkness 
+
+So yeah, just complete darkness in terms of background as the torch in Hestmor's hand can only illuminate the what's in front of it. 
+
+## Stage 6 Room 1: Water 
+
+We will be using the clean water from Stage 3 here, though much darker and not very well illuminated, and it is where multiple Robed Maiden will sit beneath the platforms Hestmor. If the sensitive platform breaks, then obviously Hestmor falls in the water and gets caught by Robed Maiden. 
+
+## Stage 6 Room 2: Objects: Mutilated Dead Bodies 
+
+Plenty of mutilated dead bodies, including dead bodies of other hestmors, blight mantees (they are important one because of shotgun), and even some humans if need be. This is the stage where the mutilated dead bodies are the grossest. 
+
+## Stage 6 Room 5: Platform: Rocky Cliff 
+
+In a mostly, walk forward linearly stage like this, there is a small rocky cliff that sticks out of the side that you can climb and in New Game, there is nothing here, but as like anything before, in New Game+, there is a hole.
+
+<img width="1000" height="605" alt="image" src="https://github.com/user-attachments/assets/9166c6ed-d242-43b3-aa00-4bc8e1a8ac01" />
+
+<img width="800" height="534" alt="image" src="https://github.com/user-attachments/assets/0b687591-5967-4618-8ea4-63a058985604" />
+
+## Stage 6 Room 5 (New Game +): Secret Room 
+
+
+    
 
 
   
