@@ -1641,8 +1641,31 @@ In a mostly, walk forward linearly stage like this, there is a small rocky cliff
 
 <img width="800" height="534" alt="image" src="https://github.com/user-attachments/assets/0b687591-5967-4618-8ea4-63a058985604" />
 
-## Stage 6 Room 5 (New Game +): Secret Room 
+## Stage 6 Room 5 (New Game +): Secret Room: Blood Puddle & Lighting 
 
+ It is somewhat similar to this pool of blood in The Descent. In fact, at the end of the pool, the flare is placed in a similar position to a similar rock like this image, where this burning torch is placed. When the player reaches said rock, they are dripping in blood, and there is just one note. This is not captain ahab's diary though. This is a separate note, and the words on it are written in blood.
+Your skin…it is so, so, cold.
+
+
+<img width="618" height="365" alt="Capture" src="https://github.com/user-attachments/assets/6b094acd-9f75-4b6d-ac7c-62291261fd8f" />
+
+
+## Stage 6 Room 7-8: Foreground: Hand Peaking from a hole 
+
+The POV in these rooms suddenly changes that that from a cave tunnel. Okay, so let me explain. So while you are still controlling Hestmor, she and the platform is more distant, and there is a weird cave like texture in the corner, signifying that something is watching Hestmor from a cave tunnel.
+
+In Room 8, a hand is suspiciously visible at the edge of the cave like texture. 
+
+<img width="382" height="216" alt="Capture" src="https://github.com/user-attachments/assets/f8416b60-695a-43fa-9e35-2f101dbfc4f0" />
+
+
+## Stage 6 Boss Room 
+
+TBA 
+
+## Stage 6 Outlines: 
+
+TBA 
 
     
 
