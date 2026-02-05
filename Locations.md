@@ -1670,7 +1670,18 @@ TBA
     
 # Stage 7 - Ocean Of Fire, Ocean Of Blood (Or Blood Sacrificial Ritual Spot)  
 
-  
+## Stage 7 Room 1: Background: Ceiling + Lighting: Lava Tubes 
+
+The ceiling has sort of a glass tube (which is a bit dirty, unrefined, rusted, and obviously strung together and bolted together by pieces of flesh and bones), in which runs lava, that illuminates the place in a red-yellowish glow.
+This red yellowish glow is what illuminates this stage the most in a dim yet magnificent lighting. 
+
+<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/f3993cc7-cacd-4ded-9326-5ab6fc0bc955" />
+
+<img width="3022" height="2015" alt="image" src="https://github.com/user-attachments/assets/c8f82cec-0839-4fed-b662-fde7d6042321" />
+
+<img width="3022" height="2015" alt="image" src="https://github.com/user-attachments/assets/63167e08-aff5-469e-b457-483e0e7b59a6" />
+<img width="1200" height="338" alt="image" src="https://github.com/user-attachments/assets/eede9e0d-2f68-43d6-96c0-0386dc7d8517" />
+
 
 
 
