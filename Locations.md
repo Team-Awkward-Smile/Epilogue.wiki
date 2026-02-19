@@ -1683,8 +1683,22 @@ This red yellowish glow is what illuminates this stage the most in a dim yet mag
 <img width="1200" height="338" alt="image" src="https://github.com/user-attachments/assets/eede9e0d-2f68-43d6-96c0-0386dc7d8517" />
 
 
+## Stage 7 Room 1: Platform: Rusty Floor 
+
+The platform here is a somewhat rusted metallic floor with mud here and there. Something like this I am thinking. 
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/cf2883c4-c9cc-4846-b3b3-8c8894f27d55" />
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/61cd4d02-2dc0-4cd2-ae03-a949a64046f3" />
 
 
+## Stage 7 Room 1: Mechanical Trap: Opening and closing 
+
+This is the only trap in the game that is not a monster itself, and is there to show the advancement that spawns of Zagara have achieved. It is a fleshy, yet, mechanical acting door, that opens and closes on a rhythmic pattern. Kind of like that 2d prince of Persia obstacle.
+
+<img width="320" height="200" alt="image" src="https://github.com/user-attachments/assets/4343dac7-2e87-45be-a394-567d762ed8c2" />
+
+In terms of "fleshy" part, the parts are mostly rotating wheels and strings of flesh on the side of its frames, that rotate automatically. The rotating wheel is more made out of bones and such, while the string of flesh holding the glass or blade is a red string of flesh that feels like it has been stretched out a bit. 
 
  
 
