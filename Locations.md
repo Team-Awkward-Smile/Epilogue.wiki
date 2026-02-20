@@ -1704,6 +1704,10 @@ In terms of "fleshy" part, the parts are mostly rotating wheels and strings of f
 
 <img width="600" height="338" alt="image" src="https://github.com/user-attachments/assets/66c82375-7c3b-437a-802a-39ad60cb4424" />
 
+## Stage 7 Room 1: Corrupted Jovam and Jonan Pods 
+
+Its the same baby pods from Stage 3, but this time blue liquid is replaced with red liquid. 
+
 
  
 
