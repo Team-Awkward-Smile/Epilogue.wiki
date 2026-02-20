@@ -1700,6 +1700,11 @@ This is the only trap in the game that is not a monster itself, and is there to 
 
 In terms of "fleshy" part, the parts are mostly rotating wheels and strings of flesh on the side of its frames, that rotate automatically. The rotating wheel is more made out of bones and such, while the string of flesh holding the glass or blade is a red string of flesh that feels like it has been stretched out a bit. 
 
+<img width="612" height="612" alt="image" src="https://github.com/user-attachments/assets/dcf7179c-0d17-4b60-973c-7fdb5c09f806" />
+
+<img width="600" height="338" alt="image" src="https://github.com/user-attachments/assets/66c82375-7c3b-437a-802a-39ad60cb4424" />
+
+
  
 
   
