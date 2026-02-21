@@ -634,7 +634,7 @@ Growls have no effects on Weeseat dentacles.
 
 ### Taking Damage [optional]
 
-- [ ] The only area it can damage at, is its eye on its back, which is only exposed when it slams itself on the ground. So the player will have to dodge by sliding to expose this eye. 
+- [ ] The only area it can be damage at, is its eye on its back, which is only exposed when it slams itself on the ground. So the player will have to dodge by sliding to expose this eye. 
 
 
 ### Dying [optional]
