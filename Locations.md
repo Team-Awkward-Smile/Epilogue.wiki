@@ -1708,6 +1708,17 @@ In terms of "fleshy" part, the parts are mostly rotating wheels and strings of f
 
 Its the same baby pods from Stage 3, but this time blue liquid is replaced with red liquid. 
 
+## Stage 7 Room 2: Background: Object: Cages 
+
+A mixture of thick bones held together by melted rusted metal at the edges, to form a cage inside which some Vafa' Keleth may be found. 
+
+<img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/41935693-4c07-40c6-9be6-ee3a4c6ae1d8" />
+
+<img width="1000" height="630" alt="image" src="https://github.com/user-attachments/assets/de86632d-22de-4b2d-995e-dfd5fd35b598" />
+
+## Stage 7 Room 2: Platform: The Bridge 
+
+
 
  
 
