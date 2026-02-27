@@ -1718,6 +1718,20 @@ A mixture of thick bones held together by melted rusted metal at the edges, to f
 
 ## Stage 7 Room 2: Platform: The Bridge 
 
+The bridge is mostly made out of rusted metal with some presumed flesh used to keep a stable structure. 
+
+<img width="1000" height="800" alt="image" src="https://github.com/user-attachments/assets/be4df913-e923-4ecd-9595-35b45af46a57" />
+
+<img width="951" height="488" alt="image" src="https://github.com/user-attachments/assets/1e35be51-5d0c-4aa3-899b-818e2c38fd0d" />
+
+## Stage 7 Room 2: Background Object: Broken Test Tubes 
+Pieces of broken, discarded, or unused test tubes lie around in the background. In one of these tubes, Hestmor hides for the cutscene that takes place in this room. In terms of sprite for hiding, we may just re-use the crouch animation there. 
+
+## Stage 7 Room 3: Background: Tied Bodies Of Existing enemies 
+
+These are non-threatening pieces of enemies that tied one way in the background to show that the Priests have been experimenting on them. There are terra bischem that have strectched by hooks in the background, dead Euyor's whose stomach are open, as near them inside a smaller test tube lies a very small fungus of what we saw in stage 1. Further suggestions via discussion is also open. 
+
+## Stage 7 Room 3: New Game+ : Entryway
 
 
  
