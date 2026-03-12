@@ -1731,8 +1731,31 @@ Pieces of broken, discarded, or unused test tubes lie around in the background. 
 
 These are non-threatening pieces of enemies that tied one way in the background to show that the Priests have been experimenting on them. There are terra bischem that have strectched by hooks in the background, dead Euyor's whose stomach are open, as near them inside a smaller test tube lies a very small fungus of what we saw in stage 1. Further suggestions via discussion is also open. 
 
-## Stage 7 Room 3: New Game+ : Entryway
+## Stage 7 Room 3: New Game +: Book shelf + Entryway 
 
+So, the priests keep a lot of books around with them, and these book shelf could be seen in the background, and given the theme of this entire game, the bookshelf doesn't look like an ordinary book shelf, but instead is comprised of bones and rotten yellowish leathery skin for structure, on top of which are kept rows of book that are bounded fur or genuine flesh as book covers. One example I can use is that book from Harry Potter and The Prisoner Of Askaban. 
+
+<img width="1400" height="700" alt="image" src="https://github.com/user-attachments/assets/991764ea-4465-4de0-8c90-26e23766de07" />
+
+Now, this shelf actually leads to a secret room in New Game +. If you go near the shelf, and press the growl button, Hestmor, instead of growling, will pick out a particular book from the shelf, which would result in the shelf moving sideways, revealing a secret path downwards and Hestmor will enter it.
+
+The entry opens is reused assets of the stage, plus some reused torches from stage 1. (Lore idea: Since the priests are obviously very intelligence creatures, they also like to observe other creatures and the way they survive in the wild before they capture and experiment on them. So, they are aware of Hestmor, especially this Hestmor that was unintentionally responsible for the death of Zagara once, and they had secretly studied her habitat once, and looked at how she constructed torches, and found it convenient enough method to replicate it. Basically it is the same as how Human actually learned from beavers on how to make dams. We humans as a species owes a lot to beavers in introducing us to the idea of dam building, so yeah, it is kind of similar to that.) 
+
+## Stage 7 Room 5: Background: Two Waterfalls 
+
+Two diverging waterfalls can be seen behind in the background that are filled with nothing but blood. At the top of the waterfall is a weird organic and dirty looking pipe (Note for artist: make it look Giegerish if you can), from which the water flows down onto the water fall. Kind of like this reference image. 
+
+<img width="1240" height="698" alt="image" src="https://github.com/user-attachments/assets/035dea7a-6a85-4dda-b58e-686ba85f5853" />
+
+In case of waterfall divergence, the tranquil british waterfalls are a good reference, but you may need to make the diverging waterfall here high and more dramatic. 
+
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/c8cd0513-cdae-4174-b372-d7ac68256313" />
+
+## Stage 7 Room 5: Platform: Cylindrical Platform 
+
+I may need some artist input here, so feel free to discuss this with me when you reach this part. But here, I am thinking a giant cylindrical platform, that on its wall, has egyptian like hieroglyphics embedded in them telling the backstory of zagara, but it might too small to do it. So I am hoping for some sort of 8 bit pattern or some idea of a design, where maybe through, I don't know, what is it called, that military thing, and yes I am typing as I thinking, oh yes, uh, no I forgot again, oh yes, nah, still forgot. Let me google it. Ah yes, Morse code. For some reason I forgot the name, even though I have written four poems in morse code. True fact. Three of them are fucking shit, and only one of them made it into my horror poetry collection that I am still working. Someday, someday my dude. Anyway, yeah, so some sort of code with some 8-bit symbols maybe embedded in the cylindrical platform where an important cutscene happens. So, eh, we will discuss this in more detail and if you ideas of your own, then do pitch it. Anyway, about the placement of this cylindrical platform where a cutscene happens, is that it needs to be right in the centre of the two diverging waterfalls okay. So there should be a good ratio, and I think when the New Priest stabs the Old Priest, one being on one side while other being on the other side, will be cool...visually. Just saying. I should typing out my thoughts. Live action Nami in One Piece is so fucking hot though. I saw that bikini photo of her (which I guess is screenshot from an episode), and I jacked off to that shit five times already, in a single day. Oh shit I am still typing. 
+
+## Stage 7 Room 7 
 
  
 
