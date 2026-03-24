@@ -1755,7 +1755,30 @@ In case of waterfall divergence, the tranquil british waterfalls are a good refe
 
 I may need some artist input here, so feel free to discuss this with me when you reach this part. But here, I am thinking a giant cylindrical platform, that on its wall, has egyptian like hieroglyphics embedded in them telling the backstory of zagara, but it might too small to do it. So I am hoping for some sort of 8 bit pattern or some idea of a design, where maybe through, I don't know, what is it called, that military thing, and yes I am typing as I thinking, oh yes, uh, no I forgot again, oh yes, nah, still forgot. Let me google it. Ah yes, Morse code. For some reason I forgot the name, even though I have written four poems in morse code. True fact. Three of them are fucking shit, and only one of them made it into my horror poetry collection that I am still working. Someday, someday my dude. Anyway, yeah, so some sort of code with some 8-bit symbols maybe embedded in the cylindrical platform where an important cutscene happens. So, eh, we will discuss this in more detail and if you ideas of your own, then do pitch it. Anyway, about the placement of this cylindrical platform where a cutscene happens, is that it needs to be right in the centre of the two diverging waterfalls okay. So there should be a good ratio, and I think when the New Priest stabs the Old Priest, one being on one side while other being on the other side, will be cool...visually. Just saying. I should typing out my thoughts. Live action Nami in One Piece is so fucking hot though. I saw that bikini photo of her (which I guess is screenshot from an episode), and I jacked off to that shit five times already, in a single day. Oh shit I am still typing. 
 
-## Stage 7 Room 7 
+## Stage 7 Room 7: New Game+ : Gate 
+
+A rusted metallic sheet gate at top that is closed during the New Game mode but is open during the New Game + mode. 
+
+<img width="868" height="1390" alt="image" src="https://github.com/user-attachments/assets/fc94dd6f-d7a7-462b-b9ec-b4d8b1b0957a" />
+
+<img width="1063" height="1690" alt="image" src="https://github.com/user-attachments/assets/9c92f8c1-298c-4339-a354-2e2ce8569e71" />
+
+<img width="700" height="420" alt="image" src="https://github.com/user-attachments/assets/862875f0-1e79-4a1d-947f-fb84625352f8" />
+
+
+This metallic door is open during the New Game+ with blood dripping down from the entrance way it has created. Entering the entrance way lead to rusted stair cases, that lead to the new game+ room with the new game + story secret. 
+
+## Stage 7 Room 8: Background: Scratches 
+
+Just giant scratches of a claw against a rusted metallic surface can be seen in the background texture of the rooms. 
+
+## Stage 7 Room 9: Background: Extra Details 
+
+(as taken from the script) 
+
+This room is redder than before, and the lava flowing above is also redder. As soon as Hestmor enters, the soundtrack is replaced, by Yuna's Song Verse 7, and it plays to the walking length of the room. The platform below is a similar one we saw in Stage 6, forcing us to walk. As Hestmor goes forward, and crosses halfway of the room, there is a dead body of an Hestmor hanging from above. As she goes forward, and music start reaching its climax, we start seeing more and more piles of other Hestmor dead bodies, until by the end, it is just a pile of them. Cut open like any other. Though this time, they are just part of the background, and cannot be interacted with. There is a Tupois at the end of the room.
+
+## Stage 7 Room 10: Platform: Circular Lift 
 
  
 
