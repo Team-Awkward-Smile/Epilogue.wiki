@@ -1779,7 +1779,31 @@ Just giant scratches of a claw against a rusted metallic surface can be seen in 
 This room is redder than before, and the lava flowing above is also redder. As soon as Hestmor enters, the soundtrack is replaced, by Yuna's Song Verse 7, and it plays to the walking length of the room. The platform below is a similar one we saw in Stage 6, forcing us to walk. As Hestmor goes forward, and crosses halfway of the room, there is a dead body of an Hestmor hanging from above. As she goes forward, and music start reaching its climax, we start seeing more and more piles of other Hestmor dead bodies, until by the end, it is just a pile of them. Cut open like any other. Though this time, they are just part of the background, and cannot be interacted with. There is a Tupois at the end of the room.
 
 ## Stage 7 Room 10: Platform: Circular Lift 
+A circular half-sheet of metal and half-organic flesh kind of lift, that is attached to a pull system at its edges by a hook, from which strings of flesh passes. 
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/062981f3-e46c-43e0-9e7d-606f5d8f3364" />
+
+<img width="1024" height="661" alt="image" src="https://github.com/user-attachments/assets/4488e585-ee32-4532-a51c-0a9881370521" />
+
+This runs all the way to the top of the floor, where hooks and a pulley wheel is attached, and is rotated by a swinging axe Terra Bischem. 
+
+<img width="1600" height="1578" alt="image" src="https://github.com/user-attachments/assets/809ddc85-aa7d-4449-b695-f52509b78126" />
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a00005d3-ba4a-4fb6-bab4-13717c6c92e1" />
+
+
+## Stage 7 Boss Room 
+
+TBA 
+
+## Stage 7 Outline 
+
+TBA 
+
+
+# Stage 8 Colonies Of Saidarek-ge
+
+## Stage 8 Room 1
  
 
   
