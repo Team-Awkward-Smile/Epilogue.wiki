@@ -31,6 +31,14 @@ Each kind of sprite must follow the rules below, but regardless of type, all spr
 - Sprites must be saved in their appropriate folder. Characters have their own folders inside the `actors` folder. Objects are saved in the `props` folder. Backgrounds are saved in the `backgrounds` folder. Avoid saving all sprites at the root of the folder; instead, create new folders for each character/object/background, and group all of their sprites there
 - Since the sprites are separated in folders, their names do not need to reflect exactly what they are. Instead of naming sprites like `character_bob_walk_sheet`, you can just name it `bob_walk_sheet`, or even `walk_sheet`, since that Sprite Sheet will be placed inside `actors/bob`, and thus it's obvious which character it belongs to
 
+### Naming Convention when exporting Spritesheets
+- When sprite is exported in Aseprite/other art software, have it named as "(Number of Columns)x(Number of Rows)-hestmor.png"
+- An easy way to determine the number of columns/rows in the new sprite sheet is to check the canvas size. Each frame is 100px x 100px. Just divide by the column and row size by 100px. 
+Example: 
+> Canvas size is 1300px x 1200px, the spritesheet name should be named as "13x12-hestmor.png". 
+<img width="357" height="89" alt="image" src="https://github.com/user-attachments/assets/5d673d7d-e35b-4bff-814b-b83122eb0ab9" />
+
+
 ### Character Sprites 
 Sprite Sheets should be created with the following rules in mind:
 - The character must be facing RIGHT, unless the animation explicitly requires it to face left
