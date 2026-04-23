@@ -1803,7 +1803,15 @@ TBA
 
 # Stage 8 Colonies Of Saidarek-ge
 
-## Stage 8 Room 1
+## Stage 8 Room 1 - Set of Stairs from Stage 5 
+
+If you go to left from where the lift of Stage 7 lands you, then you will reach the broken set of stairs from Stage 7. 
+
+(Note: could not find a better reference image, but I hope this one gives the basic idea. Basically the set of stairs that broke in the middle of stage 5 are still broken, and you can make out where you were before the Blight-mantee attacked, but obviously can't backtrack to Stage 5.) 
+
+<img width="1300" height="1390" alt="image" src="https://github.com/user-attachments/assets/07014841-c285-447d-8100-42aea08fd882" />
+
+
  
 
   
