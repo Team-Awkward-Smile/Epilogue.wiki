@@ -1812,7 +1812,7 @@ If you go to left from where the lift of Stage 7 lands you, then you will reach 
 <img width="1300" height="1390" alt="image" src="https://github.com/user-attachments/assets/07014841-c285-447d-8100-42aea08fd882" />
 
 
- 
+## Stage 8 Room 1: Crystals 
 
   
   
