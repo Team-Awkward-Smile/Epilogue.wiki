@@ -1803,7 +1803,7 @@ TBA
 
 # Stage 8 Colonies Of Saidarek-ge
 
-## Stage 8 Room 1 - Set of Stairs from Stage 5 
+## Stage 8 Room 1 - Platforms: Set of Stairs from Stage 5 
 
 If you go to left from where the lift of Stage 7 lands you, then you will reach the broken set of stairs from Stage 7. 
 
@@ -1811,10 +1811,43 @@ If you go to left from where the lift of Stage 7 lands you, then you will reach 
 
 <img width="1300" height="1390" alt="image" src="https://github.com/user-attachments/assets/07014841-c285-447d-8100-42aea08fd882" />
 
+## Stage 8 Room 1 - Object: Wooden Log 
 
-## Stage 8 Room 1: Crystals 
+Just a wooden log covered in little maggots like creatures that float above the water. 
 
-  
+<img width="800" height="533" alt="image" src="https://github.com/user-attachments/assets/30d3730b-5b85-4667-b113-55f99a52e5fa" />
+
+
+## Stage 8 Room 1 - Background/platform: Water 
+
+Same clean water re-used as stage 3, at some point we can see it falling from similar lava tubes we saw in stage 7. 
+
+## Stage 8 Room 2: Background: Crystals 
+The crystals in this stage are much more dusty in comparison to stage 3, and also red in colored. 
+So, I want color of this. 
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/e9bd6cb6-a893-4834-a94e-e45831e3e9a5" />
+With texture of this.
+<img width="1445" height="1927" alt="image" src="https://github.com/user-attachments/assets/de9db962-a41c-413b-9d61-041da938b991" />
+These crystals also shine a bit by reflecting very thin rays of light onto the room, coloring the place in a thin red hue. 
+
+<img width="2026" height="777" alt="image" src="https://github.com/user-attachments/assets/f54f9126-3735-4ce7-a243-6d2396596fb0" />
+
+
+## Stage 8 Room 2: Background: Large statues of three sisters of Fate - Arekha, Sugawha, and Terrami 
+
+So, three broken statues of three almost human looking women with some form of deformity here and there, is floating in the water. We cannot make out their actual human features, mainly the parts with eyes and nose, and mouth look like a broken statue. Kind of like sphynx.  
+
+<img width="800" height="533" alt="image" src="https://github.com/user-attachments/assets/55990b5e-df8e-4a28-afb4-6132cd119a28" />
+
+I haven't determine their deformities yet, and would like to discuss it with the artist and get their feedback, but the point of said deformity is to make the unusual statue look like almost of a different creature than actual humans, and the missing detail is to aid in that. 
+
+<img width="1920" height="1290" alt="image" src="https://github.com/user-attachments/assets/2af810b2-0358-4ee2-9b1f-e845c1caeb07" />
+
+<img width="2667" height="2000" alt="image" src="https://github.com/user-attachments/assets/076cfd7c-8a26-427a-a1f4-ec404964debf" />
+
+Sugawha, the one in the middle has her hands outward towards the screen in a pseudo-3D effect, and on it roams dragonflies. 
+
+## Stage 8 Room 2  
   
 
  
