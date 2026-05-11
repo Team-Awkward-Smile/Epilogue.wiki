@@ -1847,7 +1847,76 @@ I haven't determine their deformities yet, and would like to discuss it with the
 
 Sugawha, the one in the middle has her hands outward towards the screen in a pseudo-3D effect, and on it roams dragonflies. 
 
-## Stage 8 Room 2  
+## Stage 8 Room 2: Background: Dragonflies 
+
+Just small little dragonflies that are exactly like the dragonflies of our world. Dragonflies, are one of the few creatures in this game to have survived the mutation effects after 2051, so they look exactly how they used to. 
+
+<img width="1568" height="1586" alt="image" src="https://github.com/user-attachments/assets/3414d67c-7969-4528-9916-5b5df6b78fc9" />
+  
+They are seen roaming around the location a bit, though they cannot be interacted with in any form. 
+
+## Stage 8 Room 3: Platform: Wet Mud Platform 
+
+Wet mud is bit of a theme for this stage, so the platforms, while sturdy, has that darker mud color you get when it has rained. 
+
+<img width="1568" height="1586" alt="image" src="https://github.com/user-attachments/assets/7471497b-9d6b-4bca-af9b-e97a76fa471c" />
+
+## Stage 8 Room 3: Background (+ additional platform layer): Mud covered in parasites 
+
+Like maggots on mud or a dead body, the background mud wall of this room is completely covered in swarms of parasites. 
+
+<img width="1152" height="2048" alt="image" src="https://github.com/user-attachments/assets/937452cb-c815-434f-8f7b-eaab54404739" />
+
+Funny little thing, the reason I have specified it as an additional layer as well, because if Hestmor aims the Blight Mantee gun at parasites on either ceiling or platforms, then the parasites would actually scatter away. 
+
+## Stage 8 Room 3: Lighting: Red Lighting 
+
+Due to the ornaments described for stage one being quite present and in fact, being in abundance here, we get red lighting all over the place. 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e3a23e1-c86a-44f3-a739-07fe023b7276" />
+
+## Stage 8 Room 3: Background/Objects: Dead body parts hanging from above the ceiling 
+
+I won't post dead body pictures here, but you get what I am going for I guess. Dead body parts soaked inside the mud of the ceiling and platform and certain parts of the background, poking out but never completely showing themselves as human. Skinned and bloodied all over the place and such. 
+I am thinking that in this stage in particular, if you shoot at these parts in ceiling, you can make them fall down on enemies and do a little damage if you wanna do some environmental play, but I will keep that thought on in play and not in practice until we have a discussion with the lead programmers. 
+
+## Stage 8 Room 6: New Game + Gate 
+
+In New Game+, there is a particular spot covered completely in parasites, and if you aim the blight-mantee gun at them, then they scatter to reveal the pathway to the secret room. 
+
+## Stage 8 Room 8: Background: Cliff of the Parasites Pit + Bridge  
+
+An edge of a cliff, and the only cliff-like area in this stage, which is connected by the bridge on the other side, and beneath it is the Parasite pit. The parasite pit is what it sounds like, a large pit of the Parasites swarming about beneath, as this pit is where they are breeded and farmed. As such this pit and also the bridge is quite large at size, and I am thinking that if the player dies, instead of just simply dying on the floor like any of the other stage, the player is knocked off the bridge and into the pit of the parasites, which results in Hestmor drowning and dying. 
+
+<img width="1277" height="715" alt="image" src="https://github.com/user-attachments/assets/19707021-bdef-4694-87f1-11671fc43ce8" />
+
+https://www.youtube.com/watch?v=MUd9k60lNx8
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/da19eab4-ddd0-442d-b690-7514783ece54" />
+
+In case of the bridge, you know what this game is about. If I could find a way to scream, "FLESH!" I would do it. So the suspension bridge across the two cliffs are quite the same. The platforms of the bridge are made with collected bones which are covered with thick meat over lays to provide flatter platform, while the string of the suspension bridge is basically long strings of flesh tied to each other. 
+
+## Stage 8 Room 9: Background: Impaled dead bodies of New Priests Of Zagara 
+
+So this background imagery kind of invokes the same kind of imagery as vlad the imapler's victims, with humans obviously being replaced for the New Priest of Zagara. 
+
+<img width="800" height="1175" alt="image" src="https://github.com/user-attachments/assets/9793325c-f789-438f-a72a-70ee4352c182" />
+
+## Stage 8 Boss Room 
+
+TBA 
+
+## Stage 8 Outlines 
+
+TBA 
+
+
+
+
+
+   
+
+
   
 
  
