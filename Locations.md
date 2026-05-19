@@ -1910,8 +1910,35 @@ TBA
 
 TBA 
 
+# Stage 9 - The Forest Of Veins 
 
+## Stage 9 Room 1 
+### Stage 9 Room 1: Cutscene Object: Flask 
 
+I think I mentioned this in stage 2 versions of the location wiki, but in case I missed it, which I very well could (don't trust me) and I hope I am not contradicting facts here because I lost my notes (because I very well could) and am trying to browse but can't seem to find it (which I very well could miss) but in case I am doing all that, stick closer to the description of stage 2 and if not, treat the description here in stage 9 as gospel. 
+So the player will see the priests carrying the blood-filled flask above them and it is kind of shaped like a round pot but with a flask's neck. 
+
+<img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/c7c87d7f-7061-48a9-b1d7-ed2277d7ccad" />
+
+<img width="1300" height="1300" alt="image" src="https://github.com/user-attachments/assets/c975bff1-530a-44fb-8124-d297e17dae66" />
+
+Since these flasks were molded and made by the priests, unlike human made flasks of the modern century, they have certain drawbacks to them. First of all there are deep scratches around it due to the priest's claws. 
+
+<img width="1000" height="560" alt="image" src="https://github.com/user-attachments/assets/56a4c396-6d29-4575-b044-ff37a412564f" />
+
+Second of all they are more primitive flasks in nature. So something closer to this actually. 
+
+<img width="550" height="850" alt="image" src="https://github.com/user-attachments/assets/3a2b40a7-edf3-480d-a730-0276ced7f5c5" />
+
+Considering these are old priests of Zagara, we can even have symbols of new priests engraved onto it. 
+
+## Stage 9 Room 1: Ceiling: Vein Branches 
+
+Like a banyan tree, sticky and thick flesh like veins dangles from an already fleshy look ceiling texture. 
+<img width="612" height="448" alt="Capture" src="https://github.com/user-attachments/assets/ecad074a-6af0-406b-9237-1d0503ddd5db" />
+<img width="2500" height="1667" alt="image" src="https://github.com/user-attachments/assets/64956284-2a6a-4831-823b-55a4f924f19e" />
+  
+The hanging flesh may also sometimes go up and down like an alive and stretching fleshy limb version of a yo-yo. It almost would like it is breathing but won't harm the player otherwise. 
 
 
    
