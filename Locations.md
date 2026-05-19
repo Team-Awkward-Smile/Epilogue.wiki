@@ -1932,13 +1932,107 @@ Second of all they are more primitive flasks in nature. So something closer to t
 
 Considering these are old priests of Zagara, we can even have symbols of new priests engraved onto it. 
 
-## Stage 9 Room 1: Ceiling: Vein Branches 
+### Stage 9 Room 1: Ceiling: Vein Branches and fleshy texture 
 
 Like a banyan tree, sticky and thick flesh like veins dangles from an already fleshy look ceiling texture. 
 <img width="612" height="448" alt="Capture" src="https://github.com/user-attachments/assets/ecad074a-6af0-406b-9237-1d0503ddd5db" />
 <img width="2500" height="1667" alt="image" src="https://github.com/user-attachments/assets/64956284-2a6a-4831-823b-55a4f924f19e" />
   
 The hanging flesh may also sometimes go up and down like an alive and stretching fleshy limb version of a yo-yo. It almost would like it is breathing but won't harm the player otherwise. 
+From these ceiling roots, blood also drips like a bleeding finger and forms puddles beneath. 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f242b506-a58a-49ae-94a8-aa32776425cb" />
+
+
+### Stage 9 Room 1: Platform: Rooted Veins and fleshy texture 
+
+So more fleshy texture beneath the feet as it is above the head. This one has some yellowish texture to it like that iconic Contra III stage alongside your regular red fleshy texture. 
+
+<img width="256" height="223" alt="image" src="https://github.com/user-attachments/assets/2aadef36-68a6-4bde-87cb-95b31f8b7e10" />
+
+<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/b53360fa-3ab9-46fe-8b73-9b4741cfe3a5" />
+
+There are also some rooted veins that will act as elevation to the platform. Kind of like how some trees have thick roots just jutting out of the ground but taking that to an entirely new degree. 
+
+<img width="474" height="316" alt="image" src="https://github.com/user-attachments/assets/5a7431ab-3f52-4a00-b372-a138703e79c7" />
+
+
+### Stage 9 Room 1: Platform: Small Blood Puddles 
+
+There will be small blood puddles and falling from the veins above. Outside of the enemy that creates quick sands, this would be a second part where blood puddles/quick sands would come into effect. 
+
+<img width="1650" height="825" alt="image" src="https://github.com/user-attachments/assets/4279e2c6-24b4-4305-a00f-118c5fabeeb9" />
+
+
+### Stage 9 Room 1: Background: Fleshy walls  
+
+Background fleshy texture kind of bending like this. 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f242b506-a58a-49ae-94a8-aa32776425cb" />
+
+## Stage 9 Room 2 
+
+### Stage 9 Room 2: Platform: Moving Platform 
+
+A left and right moving platform that is tied to the mechanics of flesh. A pulley system of guts and the platform itself has texture similar to the regular stage texture. 
+
+## Stage 9 Room 3
+Nothing new in Stage 9 Room 3. 
+
+## Stage 9 Room 4 
+### Stage 9 Room 4: Background: Waterfall Of Blood 
+
+In this room we see waterfalls of blood being routed all over the place with diverging paths and all. Some even hit the platforms that Hestmor is standing on, as if they were sea waves.
+
+<img width="1912" height="1440" alt="image" src="https://github.com/user-attachments/assets/50c22a8e-811f-423d-8979-2900bd0efdb9" />
+
+Note: This is inspired by a real life phenomenon called Blood Falls in Taylor Valley. https://en.wikipedia.org/wiki/Blood_Falls
+
+### Stage 9 Room 4: Background: River of Blood 
+
+In the background, sometimes we will see River of blood flowing side by side to the platform (aka shore) that we are walking on. 
+
+## Stage 9 Room 5 
+### Stage 9 Room 5: Background: Rows and Rows of Giant Pale Monster tubes 
+
+I am just going to be lazy here and copy paste what I wrote in the script. 
+
+* In the background is a giant pale monster (looks as same as Yugona, so basically his kind), whose bounded by roots and flesh ropes around his neck to the background. His head moves left and right constantly in agony, as tubes comes out of his body and are attached to a weird looking mechanism that is also attached to the network of tubes over the ceiling, and the river of blood that flows.  The old priest of Zagara then climb to his shoulder and put the flask inside his mouth, and then forcefully shut his mouth. This cracks the flask, and the blood flows inside him, and then out of the tubes. But it also stabs his lips and jaws, which now start bleeding. The old priest of Zagara then leave the room, leaving the giant pale monster crying in agony.
+
+We will need Yugona concept art for this to work better, so for now not attaching any reference images for this. 
+
+## Stage 9 Room 6
+
+### Stage 9 Room 6: Background: New Game +: Loose ground 
+
+A string of loose flesh lies on the ground. When the player triggers conditions of the accessing the new game + area ( If you shoot at one of the bounded pale monsters of Yugona's kind, it will trigger him to cry with red tears, and stomp his hand on the ground, breaking a lose ground to reveal a pathway.)
+
+Note: When you come to this, ask me for a sketch. 
+
+## Stage 9 Room 7 
+
+Nothing new. 
+
+## Stage 9 Room 8 
+
+### Stage 9 Room 8: See-saw platforms 
+
+Just see-saw platforms made out of dead body skins of Icarasias and Vafa Keleths. 
+
+<img width="474" height="266" alt="image" src="https://github.com/user-attachments/assets/f5fd8b0e-09ea-4054-a96e-a1972d6efc81" />
+
+### Stage 9 Room 8: Breakable Platforms 
+
+Really shakey and thin platforms that break when you stand on them too long. Will actually welcome some ideas from the artist on how we can pull this off with the current platform texture. 
+
+## Stage 9 Room 9 
+
+Nothing new. 
+
+## Stage 9 Boss Room 
+
+TBA  
+
 
 
    
