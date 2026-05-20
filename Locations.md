@@ -2033,8 +2033,44 @@ Nothing new.
 
 TBA  
 
+## Stage 9 Outlines
+TBA 
 
+# Stage 10 - Esophagus Climb 
+(Note: This stage is quite short but also quite unique as Hestmor is always on a moving platform here. Most of the stage's assets are what we see on Room 1 because this stage is more about testing the player's combat ability in a moving platform more of less.) 
 
+## Stage 10 Room 1 
+
+### Stage 10 Room 1: Background: Innard looking walls 
+
+Basically the background shapes of the walls in the background look like someone's innards or even intestinal cavity. (I have a more specific look in mind, but that can only be find in Hentai. So google hentai X-ray shots to get what kind of "tunnels" I want). 
+
+<img width="1600" height="1690" alt="image" src="https://github.com/user-attachments/assets/0bc1a2db-c047-49a1-8f6b-2895d2b0623c" />
+
+Basically a few things are to be kept in mind.
+
+* The entire stage is like a really tight tunnel where the moving platform moves. 
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/ccfd21d0-d1ff-4c4e-b3c3-aea521ed97c2" />
+
+* Wherever there is no gap of tunnel, there is complicated amagalmations of flesh. 
+* The background has an outwardly appearance, with edges of tunnels feeling bit more clearer than the middle parts. 
+
+### Stage 10 Room 1: Platform: Moving Platform plus handle 
+
+The moving platform is somewhat similar to what we saw in Stage 8 in terms of appearance, with similar mechanism to the moving platforms in Stage 5, with the only exception being that it is uni-directional, in that it all moves in one direction and then breaks at certain points. 
+
+I am thinking of re-using just previously used assets here, but if we wish to give it a bit of difference, we can brainstorm some things. 
+
+There is one thing new in these moving platforms and its handles. Whether hestmor shoots or punches the handle, it tilts and breaks, and starts moving. This would be used to jump from one moving platform to other.  
+
+### Stage 10 Room 1: Background: Holes from where enemies may pop out
+
+Since this is a long drawn out combat stage, there will be holes in the background and parts of tunnel from where enemies, mainly regular enemies with a few exceptions of environmental enemies like Terra Bischem and Moss Plant, showing up to fight. Some holes will allow a plausible explanation and a visual indication to the player on where the enemies are popping out from. 
+
+## Stage 10 Room 2 - 10
+
+Nothing else new in this stage and there is no boss fight in this stage either. The only thing different in Room 10 is that the platform is a little bigger and at the end of the room 10 scenario, after the player has fought a few enemies for a while or even seemingly die by the hands of the enemies, the lift will snap and fall to the ground, allowing Hestmor to be captured by the priests. 
    
 
 
