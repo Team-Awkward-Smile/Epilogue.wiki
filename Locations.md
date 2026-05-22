@@ -2071,6 +2071,9 @@ Since this is a long drawn out combat stage, there will be holes in the backgrou
 ## Stage 10 Room 2 - 10
 
 Nothing else new in this stage and there is no boss fight in this stage either. The only thing different in Room 10 is that the platform is a little bigger and at the end of the room 10 scenario, after the player has fought a few enemies for a while or even seemingly die by the hands of the enemies, the lift will snap and fall to the ground, allowing Hestmor to be captured by the priests. 
+
+## Stage 10 Outline 
+TBA 
    
 
 
