@@ -2075,6 +2075,8 @@ Nothing else new in this stage and there is no boss fight in this stage either. 
 ## Stage 10 Outline 
 TBA 
    
+# Stage 11 - The Temple Of Zagara Part 1 - Old Testament 
+
 
 
   
