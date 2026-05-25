@@ -2077,6 +2077,23 @@ TBA
    
 # Stage 11 - The Temple Of Zagara Part 1 - Old Testament 
 
+## Stage 11 Room 1 
+
+### Stage 11 Room 1: Background: Colosseum like hallways 
+
+So while technically through this stage we will be moving forward, the background would have this curve like arc to it, making it look almost like a colosseum. Through gaps of the colosseum domes on the front end we can make out the colosseum halls on the back end, and sunlight falls completely in middle of the entire structure. It is high enough as well, that no other thing on ground is needed to be shown, just the fact that there are colosseum like structure inside these caves. 
+
+<img width="1200" height="686" alt="image" src="https://github.com/user-attachments/assets/f0873594-6da6-4119-8dae-ae59a7993f55" />
+
+<img width="1024" height="682" alt="image" src="https://github.com/user-attachments/assets/2fa6fe77-5e19-4c4c-b63c-7684ff9c36bd" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/628e4b81-ceb4-40b4-a934-e86203d4dc27" />
+
+<img width="474" height="316" alt="image" src="https://github.com/user-attachments/assets/1ea1e456-d59e-4c12-90a1-efab60f1c7db" />
+
+We may need to include some parallax scrolling the background to give an effect that we are going "round" the colosseum of this stage. 
+
+
 
 
   
