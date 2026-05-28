@@ -2093,6 +2093,28 @@ So while technically through this stage we will be moving forward, the backgroun
 
 We may need to include some parallax scrolling the background to give an effect that we are going "round" the colosseum of this stage. 
 
+### Stage 11 Room 1: Cutscene Object: Bones & Ropes 
+During the cutscene that takes place in this room, Hestmor's hands are tied to two poles via rope. The two poles are just long bones of unknown creatures that are joint together by some melted squishy liquid, and the ropes are not fleshy, but actual tight ropes like the ones we find in real life. 
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/ac369b07-c3d8-4e58-a266-f4060ec5363b" />
+<img width="1500" height="866" alt="image" src="https://github.com/user-attachments/assets/9e9824f3-3ce5-4df7-acab-3d529780a0a2" />
+<img width="677" height="709" alt="image" src="https://github.com/user-attachments/assets/7c2f9a52-795b-4e37-9a05-b3d7e101023b" />
+<img width="1963" height="2048" alt="image" src="https://github.com/user-attachments/assets/e1ac8350-b4b3-416e-b9a5-3f6fcfaedbf0" />
+
+### Stage 11 Room 1: Platform + Background + Ceiling: Stone Steps 
+
+The ground beneath are line that of a stone temple. Since this is the "old temple of Zagara", the stones are bit more white and a bit more dated looking in color. 
+
+<img width="1600" height="1157" alt="image" src="https://github.com/user-attachments/assets/ec8d25ec-261b-4094-89b8-12c257dc664c" />
+
+<img width="1675" height="1200" alt="image" src="https://github.com/user-attachments/assets/8a319095-f957-454b-98fc-aed0aa85e405" />
+
+Regardless to say, the color of the pillars and walls of the Colosseum resemble that of the platform. Though on the pillars, we can have those linings that monument pillars usually have, however, since the priests who constructed them lack the tools that even medieval humans had when it came to construction lines, and also since they have claws for fingers, the lines of these pillars are bit more zig zaggy and a bit more deep than what a normal human constructed pillars would like. 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ee14e7c0-62cb-4440-9022-296b3a636122" />
+
+
+ 
 
 
 
