@@ -2113,7 +2113,66 @@ Regardless to say, the color of the pillars and walls of the Colosseum resemble 
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ee14e7c0-62cb-4440-9022-296b3a636122" />
 
+## Stage 11 Room 2
+### Stage 11 Room 2: Intractable Background Object: The Statue Of Tuyab-faya 
 
+Now, for this one we may need the concept art of Tuyab-faya to make a proper statue of him. Though for details, since the stones here are more old whitish and worn out in nature, the texture of the Tuyab-faya statue also is kind of faded in nature. 
+<img width="393" height="300" alt="image" src="https://github.com/user-attachments/assets/88b64bd6-f5c2-418f-b49c-84d9fa2dacc0" />
+
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/753e77b7-4749-4e66-b3f5-6e071049b665" />
+
+<img width="1000" height="667" alt="image" src="https://github.com/user-attachments/assets/4ade50c2-bce0-4bee-aee2-37f8c55cdc8b" />
+
+Now, here's where the intractable part of this statue comes in. Let me just be lazy and copy paste what I wrote in the script: 
+here is a huge statue of Zagara's Tuyab-faya form, which also holds a spear. You can literally break the giant ass statue, and all the running Priests will be smashed under the statue's giant ass spear. Some of them may even survive, and try to struggle out of said spears. 
+
+### Stage 11 Room 2: Intractable Background Object: Artist Choice #1-#4 
+
+Now the thing with Stage 11 Room 2 is that I wish to have some more funny and creative ways to kill the priests. The above example of Statue of Tuyab-faya is one of them and one related to the lore of the game, however, I am allowing the artists themselves to chime in and give their creative and gorey suggestions on having some fun and feel a bit of power fantasy when it comes to slaughtering a huge number of enemies that are frankly running away from you like the cowards they are. I would genuinely appreciate any chiming in. 
+
+## Stage 11 Room 3 - 8 
+
+Same story here, I believe I have defined all the basic platform and background sprites of the stage that can be repeated and such. The main thing is, I want some artist and other team members feedback on what kind of gorey intractable objects can be placed and what ways we can place it to make it more fun for the player to partake in the slaughter. That's why I am keeping this place blank, and allowing artist and fellow members of the dev group to chime in with this. 
+
+## Stage 11 Room 9 
+
+### Stage 11 Room 9: Platform: Long set of stairs 
+
+The stairs of this place resemble that of the stairs of some old faded temple. 
+
+<img width="1024" height="623" alt="image" src="https://github.com/user-attachments/assets/325fb632-df0a-43d9-adf5-0773c71c95c4" />
+
+
+## Stage 11 Boss Room(s) 
+
+There are five boss rooms in Stage 11 and each one is unique to Zagara's form and everything. We may need to wait on concept art of the boss forms before creating any concept for the background of said characters. This location wiki will be updated with specifications once those concepts are done. These five forms of Zagara combine to make the 'Old Testament'. 
+
+### Stage 11 Boss Room 1 - Zagara Phase 1 – Hiuta Masuma
+
+TBA 
+
+### Stage 11 Boss Room 2 - Zagara Phase 2 – Kirogura The Great One
+
+TBA 
+
+### Stage 11 Boss Room 3 - Zagara Phase 3 – Fellus The Holy One
+
+TBA 
+
+### Stage 11 Boss Room 4 - Zagara Phase 4 – Tuyab-faya
+
+TBA 
+
+### Stage 11 Boss Room 5 -  Zagara Phase 5 – Rumaki Karana
+
+TBA 
+
+## Stage 11 Outline: 
+
+TBA 
+
+
+# Stage 12 - Temple Of Zagara Part 2, The New Testament      
  
 
 
