@@ -2173,6 +2173,7 @@ TBA
 
 
 # Stage 12 - Temple Of Zagara Part 2, The New Testament      
+## Stage 12 Room 1 
  
 
 
