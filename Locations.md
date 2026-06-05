@@ -2174,6 +2174,81 @@ TBA
 
 # Stage 12 - Temple Of Zagara Part 2, The New Testament      
 ## Stage 12 Room 1 
+### Stage 12 Room 1 - Platform: Stone cut platform (fresher than stone cut platform of Stage 11) 
+
+Since this is the temple of the new testament of Zagara and is from freshly made, the stone patterns beneath, while made in similar patterns to the ones from Stage 11, have a more fresher feel to their stone, with less fade out white and more darker and wetter looker in color. 
+
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/a0eed9eb-08de-4ad7-9e8b-b086428c7d81" />
+
+I am also thinking of having algae or some sort of greenery growing on the stone to indicate some sort of deliberate decoration from the new priests. Basically these algae or green stuff or plants did not grow naturally between these rocks, but were planted there by the new priests after they were inspired by the sea side rocks with actually growing algae onto them. This kind of suggest the newer priests also gaining ideas of exotic decorations and maybe reveling a bit in arts or home decor of sorts. Considering the newer priests relies on books and actual mathematical records in comparison to old priests who only follow oral passing of knowledge. So, this in a way would create a good contrast between the traditionalism of the old priest and the vanity of the new priests. 
+
+<img width="1300" height="956" alt="image" src="https://github.com/user-attachments/assets/d9ff19d1-4588-492f-8222-4a2afed7339c" />
+
+<img width="1024" height="680" alt="image" src="https://github.com/user-attachments/assets/df5698cc-d5fe-4b9a-a4a3-3b37abdc79ae" />
+
+
+### Stage 12 Room 1: Ceiling: Dripping wet stones 
+
+While it is a similar concept here, taking the ceiling creation methods of Stage 11 and making them a bit more good looking, one thing need to be made sure is that this ceiling will drip from fluids whenever Zagara's basic form passes by. Basically, when all of Zagara's old testament forms are defeat, his inner flesh crawls from the ceiling and makes his way to the new temple, so as it crawls from the ceiling it leaves it slimey fluid behind like a snail, so the slime drips a little from the ceiling. 
+
+<img width="850" height="1276" alt="image" src="https://github.com/user-attachments/assets/8ae09bec-4b54-40bb-9cbe-c3091b12df5f" />
+
+
+### Stage 12 Room 1: New Game + : The cliff 
+
+In new game +, the player can exit from a gate to look at the cliff like balcony that is both stone like but also has the mountain's cliff rocks on it. Just like a regular balcony, a giant railing prevents the player from jumping off. 
+
+<img width="474" height="316" alt="image" src="https://github.com/user-attachments/assets/5d5f88f2-d9cd-45ad-bb51-1eba8eeb20cf" />
+
+<img width="1600" height="1243" alt="image" src="https://github.com/user-attachments/assets/6abfdae2-99de-4f41-8202-03d0b55bd2de" />
+
+<img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/c21d5dbd-3e55-4695-b6d6-4f61f62cfff5" />
+
+In the background of the cliff, we can make out the beach from the final cutscene. 
+The player will find the last diary entry of Captain Ahab here. 
+
+### Stage 12 Room 1: Background: Rocks 
+
+Just plain old cave like rocks texture behind before we exit onto the proper temples in room 2. 
+
+## Stage 12 Room 2 
+
+### Stage 12 Room 2: Background: Golden Plates with Zagara forms made on it 
+
+Works kind of like those buddhist rotation devices, but instead of going on a 3 dimensional space, they rotate 2 dimensionally and resemble more like an eating plate. 
+
+<img width="768" height="768" alt="image" src="https://github.com/user-attachments/assets/98bd0b33-9ca7-46db-b297-0808fa5126db" />
+
+All these plates have a new form of Zagara marked and designed on it, and they have two hands poking out of them, suggesting the outer golden frames of these plates are usually rotated. The player can probably even shoot these outer frames to actually make them rotate (can possibly even be utilized in using to kill some enemies). 
+
+### Stage 12 Room 2: Platform: Shiny Floor 
+
+While the texture of the floor is the same, they are more shiny and slippery here, suggesting that the new priests often water their platforms to keep them clean. 
+
+## Stage 12 Room 3 - 9 
+
+While the textures are all the same, each room has one statue of new form of Zagara and also the core Zagara flesh. At Room 9 there is an unmade statue with only a platform and empty nameplate at the bottom but no statue put upon it. Suggesting a newer form of Zagara is awaited or prophecised sometime in the future. 
+
+## Stage 12 Boss Room (s) 
+
+### Stage 12 Boss Room 1: Zagara Phase 6 – Hokara Kamitsu
+TBA
+
+### Stage 12 Boss Room 2: Zagara Phase 7 – Diwarah Tamirami E' Kosaka
+TBA 
+
+### Stage 12 Boss Room 3: Zagara Phase 8 – Tuwafakha Gitami
+TBA 
+
+### Stage 12 Boss Room 4: Zagara Phase 9 – Bin' Cutimits
+TBA 
+
+### Stage 12 Boss Room 5: Zagara Phase 10 – ULTIMA ZAGARA
+TBA 
+
+## Stage 12 Outlines 
+
+TBA 
  
 
 
