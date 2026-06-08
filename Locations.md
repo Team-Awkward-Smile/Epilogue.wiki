@@ -2250,10 +2250,126 @@ TBA
 
 TBA 
  
+# Bonus Stages 
+
+## Bonus Stage 1 - The Webs Of Spider-mother (or Patch's Domain) 
+
+This place takes place between stage 5 and 6, and the player access this via new game+ by burning down the vines/roots in Stage 5.  
+
+### Patch's Room 
+
+#### Patch's Room - Lighting
+
+The lighting of patch's room is quite dark. So dark in fact, there is no background except for pitch black. The only thing we can see are the ceiling and the platform, and in the middle of the room there is a torch grounded between two rocks lighting the area. (we can reuse the torch from Stage 1 for this to save time). 
+
+#### Patch's Room - Platform and ceiling: Rocks
+
+Just plain old cave like looking rocks. In fact, I found an image online that kind of summarized everything from lighting to platform. 
+
+<img width="1288" height="786" alt="Screenshot 2026-06-08 at 14-44-36 light-night-sunlight-dark-formation-cave-subterranean-darkness-candles-gallery-quarry-screenshot-1287303-1979426633 jpg (JPEG Image 5184 × 3456 pixels) — Scaled (20%)" src="https://github.com/user-attachments/assets/8a274b76-1bea-41bb-9b34-87d3325d8918" />
+
+There is even raised rock like that in which someone might sit. There is also a cliff at the edge of the room, which if the player decides to peek into instead of just plainly killing patches, would lead further into the stage. 
 
 
+#### Spider-mother's bonus stage 
 
-  
+##### Room 1 - 19 
+
+Most of the rooms are on repeating assets, since I don't want to use too many unique assets to construct this stage. 
+
+#### Webs of Spider-mother - Lighting 
+
+The lighting of this stage is very purplish, and dark. Black and purple are constant companions of the color palette alongside silver strings of webs all over the place. 
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/5f6086de-203d-48fb-b320-9eb936c2ec52" />
+
+There is one special thing about the silver strings of webs, in that they have visible droplets on them, as if a pearl decoration. These droplets are actually bubbles in which Spider-mother and her kind store information about the different dimensions. 
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/481a36ab-ece4-4c2a-b6ac-ccb3a7ef83af" />
+
+The closest comparison I can think of the look and lighting of this stage, is imagine if this hollow knight stage was a little bit more purplish instead of blue. 
+
+<img width="600" height="337" alt="image" src="https://github.com/user-attachments/assets/6b9a622f-806f-40c8-baff-066a9f1fa3e1" />
+
+There are ocassional red lighting in certain areas to show danger. 
+
+
+#### Webs of Spider-mother - Platform: Dark purplish and gooey 
+
+Dark, purplish, and gooey is a perfect way to describe the stage to be honest. Kind of like certain platform almost have a bubble like shape to them or if not they are not bubbly in shape, they still look a bit rigid but gooey.    
+Basically try to imagine if this food was a ground texture instead and also had shades of both dark puple and black. 
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/8206b716-823c-4c5c-9b2a-96b8cbc637ee" />
+
+
+#### Webs of Spider-mother - Ceiling: Same gooey like platforms but with lots and lots of webs 
+
+I think title describes it the best, but just to be clear, lots and lots of webs are needed to decorate the ceiling, and maybe we can even have small hatchlings sprites of spider-babies roaming around, who are even smaller than the actual spider-babies in the game. 
+
+#### Webs of Spider-mother - Background: Hatchling Eggs 
+
+Lots of eggs can be seen in the background from which spider-mother's children are hatched. 
+
+<img width="1920" height="2215" alt="image" src="https://github.com/user-attachments/assets/8a3492a5-89fd-499d-8797-eb69b0466ec9" />
+
+<img width="953" height="767" alt="image" src="https://github.com/user-attachments/assets/e790a8b0-7ef6-487e-ac68-0098e134db89" />
+
+#### Webs of Spider-mother - Background: Strings of webs from which red lights appear 
+
+There is a certain section in the game where suspicious string of webs wrapped around each other are seen atop a ceiling and from them some red light seems to be coming in. This is an indicative suggestion of the portal webs through spider-mother travels through multiple dimensions. 
+
+#### Webs of Spider-mother- Platforming: Tilting platform 
+
+Basically these platforms are connected to web mechanism that makes them tilt left and right like clockwork. 
+
+#### Webs of Spider-mother - Traps: Spider-webs and other stuff 
+
+This needs further discussion and brain storming with the artist, but I am thinking of there being some webs and traps beneath the ground or even some platforms that can act like traps. Further discussion needed. 
+
+#### Webs of Spider-mother - Platform: Pulley Lift 
+
+This room introduces the pulley lift. Basically, the platform is connected with a pulley of webs, and you will have to go strike the lift again and again, to make the wheel rotate in the middle, and when that happens, the lift goes up. 
+
+#### Webs of Spider-mother - Background: Dead bodies wrapped in webs 
+
+This room has plenty of dead humans wrapped around in the web. There are also carcasses of enemies you have seen previously. At the centre of the background of the room, is a dead Euyor, wrapped around in a giant web.
+
+#### Webs of Spider-mother - Platform: Bridge of Webs 
+
+Just what it says. A bridge between two platforms constructed with webs. 
+
+#### Webs of Spider-mother - Boss Room: Spider-mother boss Room 
+
+TBA 
+
+#### Spider mother bonus stage outline 
+TBA 
+
+
+## Bonus Stage 2 - Stomach Of Morrikan 
+### Stomach Of Morrikan - Bridge betweeen Stage 8 and 9 + Boss 
+
+This entire stage takes place between Stage 8 and 9 on a bridge then in the stomach of the boss then back on the bridge again. The bridge is both the opening section of this stage, but also the boss room if it makes sense. 
+
+The bridge is in a lower open space of the caves, with a thin rocky bridge right above the water of the sea side passing beneath it and the moon at the centre of it all. 
+On the extreme left is the exit of Stage 8 and on the extreme right is the entry to stage 9. In the normal game, this bridge is just that, a bridge. In New Game + though, this bridge becomes a boss room the moment you get a certain item to initiate the boss fight. 
+
+<img width="474" height="355" alt="image" src="https://github.com/user-attachments/assets/65935eb0-8295-43cf-b534-fda451c225d7" />
+
+#### Stomach Of Morrikan - Actual stomach of Morrikan Room 1 to 5 
+
+Now this will require concept of the morrikan itself how its insides may look like. The initial idea is to have the platform be the tongue of the Morrikan, and the rest also resembling different body points. Some reference images from Gears of War 2 I can add. 
+
+<img width="622" height="480" alt="image" src="https://github.com/user-attachments/assets/954bf6f1-31a2-44ce-9b6e-20cb681ccb3e" />
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1e2fa4bb-e226-4814-b995-0ab668a6d968" />
+
+<img width="280" height="193" alt="image" src="https://github.com/user-attachments/assets/256d83e7-549e-4c1c-8463-9a0e4b5b05e5" />
+
+<img width="768" height="431" alt="image" src="https://github.com/user-attachments/assets/ba270033-9adf-4b84-90f7-d71ec70eb0ca" />
+
+<img width="768" height="431" alt="image" src="https://github.com/user-attachments/assets/75557c80-9788-4e85-ad64-117672e6ef50" />
+
+
 
  
 
