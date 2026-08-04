@@ -529,6 +529,8 @@ Tadaki Ei' Tsko (for easy speaking purposes, you can abbreviate it to TET)
 ### Idle [required]
 - [ ] When player is not detected, it would be sleeping on the ground OR a water body if its nearby. 
 
+- [ ] They are capable of swimming across water bodies. 
+
 - [ ] Some of them maybe running back and forth, in such case there might be a dead body nearby to suggest a freshly eaten corpse. 
 
 - [ ] **Detection:** When player is detected while it is sleeping, it will first get on its feet and throw projectile at it. 
@@ -558,6 +560,8 @@ Tadaki Ei' Tsko (for easy speaking purposes, you can abbreviate it to TET)
 - [ ] At level 3 growl, they will run away in the opposite direction of Hestmor for good 5 seconds. When they regain composure instead of going near Hestmor, they will stay at whatever position they stopped to. 
 
 - [ ] In case they hit a wall while running away, they will stop running regardless of time. 
+
+- [ ] If they are on a water body though, they will hide inside the water for a few seconds. 
 
 - [ ] If Hestmor gets in their detection range again, combat resumes as normal.  
 
